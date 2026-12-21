@@ -1,0 +1,33 @@
+# Star Radar
+
+Find new GitHub projects, compare their Star growth and follow AI news in one Chinese-language dashboard.
+
+[Live dashboard](https://krrish127.github.io/star-radar/) · [Fastest growing](https://krrish127.github.io/star-radar/#growth) · [Weekly AI digest](https://krrish127.github.io/star-radar/#news) · [中文](README.md)
+
+![Star gains and percentage growth over a measured interval](docs/growth.png)
+
+## What the numbers mean
+
+The daily sample includes the 30 most starred public repositories created in the past seven UTC calendar days with more than five stars. A second sample covers smaller projects with 10–499 stars. Star Radar matches repository IDs across both lists.
+
+The growth view ranks positive gains against the previous day, three days ago, or the first observation on the same day. Only available intervals appear. Missing observations are excluded. A project growing from 10 to 20 stars has gained 10 stars and grown by 100%. Small starting counts can exaggerate percentage gains.
+
+## How it runs
+
+GitHub Actions collects public data daily at approximately 08:17 Beijing time. It builds a standalone HTML file and publishes it to GitHub Pages. Optional CPU translation uses a checksum-verified English-to-Chinese Argos model based on OPUS-MT. Translations are cached by input text. The original stays available when translation fails. No paid inference API, Codex credentials or personal computer is required for updates.
+
+Open `index.html` offline to explore up to 30 snapshots. Bookmarks, preferences and study notes stay in the current browser. Export a backup before changing devices.
+
+## Local checks
+
+The core build needs Python 3.9+ and curl. JavaScript tests run with Node.js.
+
+```sh
+python3 tracker.py --offline
+python3 -m unittest -q
+node test_growth.js
+node test_match.js
+node test_study.js
+```
+
+The repository currently has no open-source license. Linked projects, news and third-party models retain their own terms.

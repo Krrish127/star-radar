@@ -1,8 +1,36 @@
-# ✦ Star Radar · GitHub 新项目追踪器
+<img src="docs/radar.svg" width="60" alt="Star Radar">
 
-每天从 GitHub 公开仓库中筛选最近 7 个 UTC 自然日内创建且超过 5 Star 的项目，按 Star 总数取前 30 名。可以按语言、关键词和昨日净增筛选，展开单个仓库的 Star 走势，或导出当前列表为 JSON。
+# Star Radar · GitHub 新项目追踪器
 
-**[打开在线榜单 ↗](https://krrish127.github.io/star-radar/)**　或下载 [index.html](index.html) 并在浏览器中打开。页面内含最近 30 份快照，无需服务器或第三方脚本。试试搜索仓库名称，点击「走势」，然后用日期菜单回看往期榜单。
+**今天哪些新项目涨得快？** 先看净增，再切换到增长率。点开一个项目，查看每次采集的 Star 数、仓库用途和许可证，或选两三个项目并排比较。
+
+[打开榜单](https://krrish127.github.io/star-radar/) · [飙升榜](https://krrish127.github.io/star-radar/#growth) · [AI 周报](https://krrish127.github.io/star-radar/#news) · [English](README.en.md) · [版本记录](CHANGELOG.md)
+
+[![Star Radar 飙升榜，展示同一时段前三名的净增、增幅和走势](docs/growth.png)](https://krrish127.github.io/star-radar/#growth)
+
+| 想了解什么 | 从这里开始 |
+| --- | --- |
+| 哪些项目最受关注 | [发现项目](https://krrish127.github.io/star-radar/#explore) 按 Star 排列最近 7 个 UTC 自然日创建、超过 5 Star 的前 30 个公开仓库 |
+| 哪些项目增长最快 | [飙升榜](https://krrish127.github.io/star-radar/#growth) 合并热门与新秀样本，支持按区间净增、增长率排序 |
+| 有什么小项目适合练手 | [新秀推荐](https://krrish127.github.io/star-radar/#picks) 按兴趣筛选 10–499 Star 的项目，在本机记录学习进度 |
+| 这一周 AI 有哪些变化 | [AI 资讯](https://krrish127.github.io/star-radar/#news) 汇集 8 个来源，每周精选最多 5 篇 |
+
+下载 [index.html](index.html) 即可离线浏览最近 30 份快照。无需登录，收藏和笔记只保存在浏览器。
+
+## 数据流
+
+```mermaid
+flowchart LR
+    GH[GitHub 公开仓库] --> P[每日采集]
+    RSS[公告、媒体和论文] --> P
+    P --> J[JSON 快照]
+    J --> T[可选的 CPU 翻译]
+    T --> C[译文缓存]
+    C --> B[生成单页]
+    J --> B
+    B --> W[GitHub Pages]
+    W --> L[浏览器本地筛选和收藏]
+```
 
 ## 在本机更新
 
@@ -19,9 +47,10 @@ python3 -m unittest -v         # 离线测试
 ## 如何读懂增长数据
 
 - [GitHub Search API](https://docs.github.com/en/rest/search/search#search-repositories) 提供仓库资料。这里按新建日期和总 Star 选取项目，与 GitHub Trending 的排序不同。热度不代表质量，请自行核实项目功能和安全性。
-- [history](history/) 按北京时间保存每日快照，同一天重复采集只保留最后一份。网页显示最近 30 份，原始历史继续保留。
+- [history](history/) 按北京时间保存每日快照，每个日期以最后一次采集为准。若当天多次采集，另存首个时点与最近 10 个较早时点的 Star 数。网页显示最近 30 份，原始历史继续保留。
 - 昨日净增按仓库 ID 匹配，等于当日快照的 Star 数减去前一天的 Star 数，采集间隔不一定恰好 24 小时。缺记录时显示「—」，不会用零代替。
-- 只记录入榜时的数字。超出七天窗口或跌出前 30 名后不再采集该项目。走势按日历时间绘制，缺失日期不连线。
+- 飙升榜按所选日期与前一天或三天前的实际记录比较。当天有多次采集时也可比较日内首末两次。只有两个时点都出现且净增为正的项目参与排名。增长率等于净增除以起始 Star 数，起始值为零时不计算。小项目更容易出现高增长率。
+- 只记录热门榜和新秀样本内的项目。趋势图按实际时间绘制，选中日期会展开日内采样，缺失日期不连线。首日的日内记录来自仓库已有的历史提交。
 
 ## AI 资讯如何更新
 
@@ -34,15 +63,23 @@ python3 -m unittest -v         # 离线测试
 
 ## 自动更新与测试
 
-[每日工作流](.github/workflows/daily.yml) 计划在北京时间每天 08:17 执行，实际时间可能延迟。它在默认分支运行测试，获取榜单并提交 history、news.json 和 index.html 的变化。需要允许 GitHub Actions 运行且允许工作流写入默认分支。也可以在 Actions → Refresh Star Radar → Run workflow 手动运行。采集成功后，同一次工作流会把 index.html 发布到 GitHub Pages。刷新在线榜单即可查看，本机旧副本不会自动同步。推送 index.html 或更改每日工作流也会触发部署，不重复采集。
+[每日工作流](.github/workflows/daily.yml) 计划在北京时间每天 08:17 执行，实际时间可能延迟。它在默认分支运行测试，获取榜单并提交 history、news.json、translations.json 和 index.html 的变化。需要允许 GitHub Actions 运行且允许工作流写入默认分支。也可以在 Actions → Refresh Star Radar → Run workflow 手动运行。采集成功后，同一次工作流会把 index.html 发布到 GitHub Pages。刷新在线榜单即可查看，本机旧副本不会自动同步。推送 index.html 或更改每日工作流也会触发部署，不重复采集。
 
 如果你 Fork 这个项目，请先在 Settings → Pages 选择 GitHub Actions 作为发布源，再手动运行一次工作流。
 
 [测试工作流](.github/workflows/tests.yml) 在推送和拉取请求时只读运行，检查单元测试及离线重建结果。GitHub 匿名搜索遇到限流时，稍后再试即可。
 
+## 自动英译中
+
+[translate.py](translate.py) 在 GitHub Actions 的 CPU 上翻译没有中文说明的英文简介和资讯标题，每次最多尝试 100 条。原文保留，点击「查看中文机译」展开译文。术语和专有名词可能有误，需以原文为准。
+
+- 从 [Argos Translate 模型索引](https://github.com/argosopentech/argospm-index) 获取的英译中 1.9 模型基于 Jörg Tiedemann 和 Santhosh Thottingal 的 OPUS-MT（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。仓库未分发模型权重。依赖和模型均校验 SHA-256。
+- 原文摘要值作为缓存键，修改文本后会重新翻译。检测到数字不符、明显重复或截断时保留原文，空字符串记录被过滤的译文。清除相应缓存项可重新尝试。
+- 翻译失败时沿用已有缓存和原文。访问页面不会请求翻译服务。离线重建页面无需安装翻译依赖。
+
 ## 可选中文摘要
 
-[notes.json](notes.json) 存放以仓库全名为键的中文说明，首批 30 个项目已配有简介。新项目默认显示原文。若已安装并启动 Ollama，执行 `python3 tracker.py --offline --ollama 模型名`，将模型名换成本机已安装的名称。只有缺少摘要的公开仓库名称和简介会发送给本机模型。请核对模型输出后再分享。每日云端任务默认不调用 AI。
+[notes.json](notes.json) 存放以仓库全名为键的中文说明，首批 30 个项目已配有简介。新项目默认显示原文。若已安装并启动 Ollama，执行 `python3 tracker.py --offline --ollama 模型名`，将模型名换成本机已安装的名称。只有缺少摘要的公开仓库名称和简介会发送给本机模型。请核对模型输出后再分享。每日工作流不会调用 Ollama。
 
 ## 根据 README 生成解读
 
@@ -54,7 +91,7 @@ python3 -m unittest -v         # 离线测试
 python3 tracker.py --offline --readme-model MODEL --limit 5
 ```
 
-此处 --offline 只跳过榜单抓取。脚本仍会向 GitHub 请求最多 5 个未缓存项目的公开 README，将每份开头最多 6000 个字符交给本机模型。没有 README 或遇到限流时保留现有内容。只读取文本，不执行仓库代码。请核对结果，修改 insights.json 后运行 `python3 tracker.py --offline`，再一起提交 insights.json 和 index.html。定时工作流会沿用这些解读，不会启动模型。
+此处 --offline 只跳过榜单抓取。脚本仍会向 GitHub 请求最多 5 个未缓存项目的公开 README，将每份开头最多 6000 个字符交给本机模型。没有 README 或遇到限流时保留现有内容。只读取文本，不执行仓库代码。请核对结果，修改 insights.json 后运行 `python3 tracker.py --offline`，再一起提交 insights.json 和 index.html。定时工作流会沿用这些解读。
 
 ## 浏览和收藏
 
@@ -78,7 +115,7 @@ python3 tracker.py --offline --readme-model MODEL --limit 5
 
 ## 开发
 
-修改 template.html、style.css、app.js、details.js、study.js 或 chart.js 后运行 `python3 tracker.py --offline`。生成器将样式、脚本、项目数据和资讯内嵌到一个 HTML 文件中。提交源文件时请一并提交更新后的 index.html。主题分类规则在 app.js 的 rules 中。新闻来源及允许的域名在 news.py 的 FEEDS 中。更新新闻时无需 AI 密钥。
+修改 template.html、style.css、app.js、details.js、study.js、growth.js 或 chart.js 后运行 `python3 tracker.py --offline`。生成器将样式、脚本、项目数据和资讯内嵌到一个 HTML 文件中。提交源文件时请一并提交更新后的 index.html。主题分类规则在 app.js 的 rules 中。新闻来源及允许的域名在 news.py 的 FEEDS 中。更新新闻时无需 AI 密钥。
 
 ## [新秀推荐](https://krrish127.github.io/star-radar/#picks)
 
@@ -86,6 +123,10 @@ python3 tracker.py --offline --readme-model MODEL --limit 5
 
 每天从最近 7 个 UTC 自然日创建的项目中，按最近更新分别取 10–79、80–499 Star 两组，每组最多 60 个。去除热门榜重复项、Fork、归档仓库、缺少语言、简介、代码体积或明确 SPDX 许可证的仓库，并按关键词过滤部分推广内容。某组获取失败会在页面提示。这里只是抽样，未审计项目代码或验证 Star 来源。
 
-推荐排序优先考虑所选主题，再参考已收藏项目的主分类（可关闭），最后按新鲜度、较小的 Star 规模、相邻快照的净增长和 Fork 数综合排序。规则见 match.js。没有前日记录时不推测增长。上榜记录可跨新秀和热门榜追踪。每日云端采集不调用模型，未配中文简介的项目展示原文。
+推荐排序优先考虑所选主题，再参考已收藏项目的主分类（可关闭），最后按新鲜度、较小的 Star 规模、相邻快照的净增长和 Fork 数综合排序。规则见 match.js。没有前日记录时不推测增长。上榜记录可跨新秀和热门榜追踪。未配中文简介的项目默认展示原文，有机译时可展开。
 
-开发时可运行 `node test_match.js` 检查排序，运行 `python3 -m unittest -v` 检查采集和页面生成。
+开发时运行 `node test_growth.js`、`node test_match.js`、`node test_study.js` 和 `python3 -m unittest -v` 检查趋势、排序、学习库和采集流程。
+
+## 许可状态
+
+本仓库尚未指定开源许可证。展示的第三方项目和资讯各自适用原有的许可与使用条款。
