@@ -1,0 +1,327 @@
+const $ = id => document.getElementById(id);
+const dates = Object.keys(historyData).sort().reverse();
+const icons = {
+  compass:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0 M16 8l-2.5 5.5L8 16l2.5-5.5Z',
+  spark:'M10 3Q10 12 2 12Q10 12 10 21Q10 12 18 12Q10 12 10 3ZM19 2v6m-3-3h6',
+  paper:'M5 18V4h16v15a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7h2M9 8h8M9 12h8M9 16h5',
+  bookmark:'M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z',
+  github:'M9 22v-4q-4 1-5-2l-1-1m12 7v-4q0-1-.8-2c6-.5 7-4 7-7q0-2-2-4 .6-2 0-4-2 0-4 2-3-1-6 0-2-2-4-2-.6 2 0 4-2 2-2 4c0 3 1 6.5 7 7q-1 1-1.2 2',
+  moon:'M21 14a9.5 9.5 0 0 1-11-11 9.5 9.5 0 1 0 11 11Z',
+  sun:'M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0 M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2',
+  search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6',
+  calendar:'M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM7 3v4m10-4v4M3 10h18M7 15h3',
+  code:'M7 7l-5 5 5 5M17 7l5 5-5 5M14 4l-4 16',
+  sort:'M4 6h11M4 11h8M4 16h5M18 7v13l-3-3m3 3 3-3',
+  rise:'M2 17l7-7 4 4 9-9m-7 0h7v7',
+  download:'M12 3v12m-5-5 5 5 5-5M3 15v5h18v-5',
+  list:'M8 6h13M8 12h13M8 18h13M3 6h1M3 12h1M3 18h1',
+  grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
+  reset:'M4 10a8 8 0 1 1 1 7M4 4v6h6',
+  external:'M6 18L18 6M7 6h11v11',
+  star:'M12 2l3.2 6.4 7.1 1-5.2 5 1.3 7L12 18l-6.4 3.4 1.3-7-5.2-5 7.1-1z',
+  chart:'M3 3v18h18M7 16v-4m5 4V6m5 10V9'
+};
+function icon(name){
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('class','icon');
+  svg.setAttribute('viewBox','0 0 24 24');
+  svg.setAttribute('aria-hidden','true');
+  const path=document.createElementNS(svg.namespaceURI,'path');
+  for(const [key,val] of Object.entries({d:icons[name],fill:'none',stroke:'currentColor','stroke-width':1.8,'stroke-linecap':'round','stroke-linejoin':'round'}))path.setAttribute(key,val);
+  svg.append(path);
+  return svg
+}
+document.querySelectorAll('[data-icon]').forEach(el=>el.prepend(icon(el.dataset.icon)));
+function node(parent,tag,cls='',text=''){
+  const el=document.createElement(tag);
+  el.className=cls;
+  el.textContent=text;
+  parent.append(el);
+  return el
+}
+function link(parent,cls,url,text){
+  const el=node(parent,'a',cls,text);
+  el.target='_blank';el.rel='noopener noreferrer';el.href=url;
+  return el
+}
+function button(parent,cls,name,label){
+  const el=node(parent,'button',cls,label);
+  el.prepend(icon(name));
+  return el
+}
+function notice(message){
+  $('toast').textContent=message;
+  clearTimeout(notice.timer);
+  notice.timer=setTimeout(()=>$('toast').textContent='',2800)
+}
+function load(key,fallback){
+  try{return JSON.parse(localStorage.getItem('radar.'+key))??fallback}catch{return fallback}
+}
+function store(key,value){
+  try{localStorage.setItem('radar.'+key,JSON.stringify(value));return true}
+  catch{notice('浏览器无法保存，本次设置只在当前页面生效');return false}
+}
+function theme(dark){
+  document.documentElement.classList.toggle('dark',dark);
+  $('theme').replaceChildren(icon(dark?'sun':'moon'));
+  $('theme').setAttribute('aria-label',$('theme').title=dark?'切换浅色模式':'切换深色模式')
+}
+theme(load('dark',matchMedia('(prefers-color-scheme: dark)').matches));
+$('theme').onclick=()=>{
+  const dark=!document.documentElement.classList.contains('dark');
+  theme(dark);store('dark',dark)
+};
+
+// Generate a deterministic star field and radar on the right of the banner.
+function drawSky(){
+  const canvas=$('sky'),ctx=canvas.getContext('2d');
+  const w=canvas.clientWidth,h=canvas.clientHeight,d=Math.min(devicePixelRatio,2);
+  canvas.width=w*d;canvas.height=h*d;ctx.scale(d,d);
+  let seed=903;
+  const random=()=> (seed=seed*16807%2147483647)/2147483647;
+  const x=w*(w<620?.88:.79),y=h*.56,r=h*.84;
+  const tau=Math.PI*2;
+  function line(ax,ay,bx,by,color){
+    ctx.strokeStyle=color;ctx.beginPath();ctx.moveTo(ax,ay);ctx.lineTo(bx,by);ctx.stroke()
+  }
+  function star(a,b,size){
+    ctx.fillStyle='#dbf6ff';ctx.shadowColor='#80a8ff';ctx.shadowBlur=8;
+    ctx.beginPath();ctx.moveTo(a-size,b);
+    for(let i=0;i<4;i++){
+      const t=(i-1)*tau/4;
+      ctx.quadraticCurveTo(a,b,a+size*Math.cos(t),b+size*Math.sin(t))
+    }
+    ctx.fill();ctx.shadowBlur=0
+  }
+  for(let i=0;i<w*.36;i++){
+    const a=w*random(),b=h*random();
+    ctx.globalAlpha=Math.min(1,a/w*1.25)*random();
+    ctx.fillStyle='white';ctx.fillRect(a,b,1.5,1.5)
+  }
+  ctx.globalAlpha=1;
+  for(let j=0;j<24;j++){
+    ctx.strokeStyle='rgba(146,139,255,'+(0.12+j*.004)+')';
+    ctx.beginPath();ctx.moveTo(w*.25,h+22);
+    ctx.bezierCurveTo(w*.49,h+30-j*5,w*.60,-h*.26+j*10,w*.73,h*.73+j*2);
+    ctx.bezierCurveTo(w*.84,h*1.13,w*.91,h*.01+j*6,w+4,h*.38+j*2);
+    ctx.stroke()
+  }
+  ctx.globalAlpha=w<620?.58:1;
+  ctx.translate(x,y);
+  for(let i=1;i<=6;i++){
+    ctx.strokeStyle=i===3?'#a3d5ff9a':'#b8c2ff47';
+    ctx.beginPath();ctx.arc(0,0,i*r/4,0,tau);ctx.stroke()
+  }
+  for(let i=0;i<120;i++){
+    const t=tau*i/120,dx=Math.cos(t),dy=Math.sin(t);
+    line(dx*r*.75,dy*r*.75,dx*r*(i%5?.77:.805),dy*r*(i%5?.77:.805),'#c0d5ff80');
+    if(i%15===0)line(0,0,dx*r*1.5,dy*r*1.5,'#b2ccff38')
+  }
+  const angle=-.58;
+  const beam=ctx.createConicGradient(angle,0,0);
+  beam.addColorStop(0,'#6dfff000');beam.addColorStop(.83,'#6dfff000');beam.addColorStop(1,'#79faecc9');
+  ctx.fillStyle=beam;ctx.beginPath();ctx.arc(0,0,r*.75,0,tau);ctx.fill();
+  line(0,0,r*.75*Math.cos(angle),r*.75*Math.sin(angle),'#9fffff');
+  for(const [a,b,s] of [[0,0,12],[.37,-.34,8],[-.52,.17,6],[-.29,-.43,4],[.65,.19,4],[-1.2,-.25,7],[1.22,-.45,6],[-1.8,.21,4],[.31,.33,6]])star(a*r,b*r,s);
+  ctx.setTransform(1,0,0,1,0,0)
+}
+new ResizeObserver(drawSky).observe($('sky'));
+
+const rules=[
+  ['创意设计',/3d|blender|video|photo|image|drawing|动画|图像|绘图|设计|渲染|建模/i],
+  ['AI 智能体',/\bagents?\b|skydive|siri|智能体|操作电脑|桌面助手|\bmcp\b/i],
+  ['AI 模型',/\b(ai|llm|gpt|model|models|inference|transformer|ollama)\b|训练|模型|推理/i],
+  ['开发工具',/coding|programming|compiler|framework|sdk|debug|developer|编程|开发|代码|脚本|编译/i],
+  ['系统硬件',/macos|linux|ios|esp32|android|hardware|windows|硬件|设备|驱动/i],
+];
+function classify(row){
+  const text=[row.name,row.summary,row.description].join(' ');
+  return rules.find(([,pattern])=>pattern.test(text))?.[0]||'其他'
+}
+const colors={Python:'#3776ab',Rust:'#da7646',JavaScript:'#efc42a',TypeScript:'#3686d1',HTML:'#eb6742',Go:'#16a9bd',C:'#8091a6','C++':'#dc5482',Java:'#bd6229',Swift:'#f55d35',Kotlin:'#9272ed',PowerShell:'#427fc4'};
+const latest=new Map();
+for(const date of dates){
+  $('date').add(new Option(date,date));
+  for(const r of historyData[date].rows){
+    r.asOf=date;r.category=classify(r);
+    if(!latest.has(r.id))latest.set(r.id,r)
+  }
+}
+const bookmarks=new Map();
+for(const row of load('saved',[])){
+  if(Number.isInteger(row?.id)&&/^[\w-]+\/[\w.-]+$/.test(row.name))bookmarks.set(row.id,latest.get(row.id)||row)
+}
+if(bookmarks.size)store('saved',[...bookmarks.values()]);
+let tab,category='',rising=false,grid=load('grid',false),selection=[];
+function markState(el,r){
+  const marked=bookmarks.has(r.id);
+  el.setAttribute('aria-pressed',String(marked));
+  el.setAttribute('aria-label',el.title=(marked?'取消收藏 ':'收藏 ')+r.name)
+}
+function toggleMark(el,r){
+  const removing=bookmarks.has(r.id);
+  if(removing)bookmarks.delete(r.id);
+  else bookmarks.set(r.id,latest.get(r.id)||r);
+  if(store('saved',[...bookmarks.values()]))notice(removing?'已取消收藏':'已收藏到当前浏览器');
+  markState(el,r);$('count').textContent=bookmarks.size;
+  if(tab==='saved'){
+    const selected=$('lang').value;
+    languages();
+    if(dataset().some(r=>r.language===selected))$('lang').value=selected;
+    render()
+  }
+}
+function project(row,i,list){
+  const card=node(list,'article','projectRow');
+  node(card,'span','rank'+(i<3?' top3':''),String(i+1).padStart(2,'0'));
+  const info=node(card,'div','desc');
+  const url='https://github.com/'+row.name;
+  const title=link(info,'projectName',url);
+  const [owner,repo]=row.name.split('/');
+  const name=node(title,'span');
+  node(name,'span','owner',owner+' / ');
+  name.append(repo);title.append(icon('external'));
+  node(info,'p','',row.summary||row.description||'暂无简介');
+  const meta=node(info,'div','meta');
+  node(meta,'span','tag',row.category);
+  node(meta,'span','',tab==='saved'?'最后上榜 '+row.asOf:row.created+' 创建');
+  const trend=button(meta,'','chart','走势');
+  trend.setAttribute('aria-expanded','false');
+  trend.onclick=()=>showHistory(card,row,trend);
+  let reveal;
+  if(row.insight){
+    const more=button(meta,'insight','spark','AI 解读');
+    more.setAttribute('aria-expanded','false');
+    more.onclick=()=>{
+      const open=card.querySelector('.analysis');
+      more.setAttribute('aria-expanded',String(!open));
+      if(open){open.remove();return}
+      const panel=node(card,'div','analysis',row.insight);
+      link(panel,'',url+'#readme','核对 README ↗')
+    };
+    if(tab==='insights')reveal=more
+  }
+  const language=node(card,'span','language',row.language);
+  const dot=document.createElement('i');dot.className='dot';
+  dot.style.background=colors[row.language]||'#9098ae';language.prepend(dot);
+  node(card,'span','stars metric',row.stars.toLocaleString('en-US')).prepend(icon('star'));
+  const delta=row.delta;
+  const change=node(card,'span','metric change '+(delta>0?'pos':delta<0?'neg':''),
+    delta==null?'—':(delta>0?'+':'')+delta.toLocaleString('en-US'));
+  change.title=delta==null?'缺少前一日记录':'与前一日相比';
+  const mark=button(card,'mark','bookmark','');
+  markState(mark,row);
+  mark.onclick=()=>toggleMark(mark,row)
+  if(reveal)reveal.click()
+}
+function newsItem(item,list){
+  const a=link(list,'newsItem',item.url,'');
+  const top=node(a,'div','newsTop');
+  node(top,'strong','',item.source);
+  node(top,'time','',item.date.slice(0,10));
+  top.append(icon('external'));
+  node(a,'h2','',item.zh||item.title);
+  if(item.zh)node(a,'p','',item.title)
+}
+function dataset(){
+  if(tab==='news')return headlines;
+  if(tab==='saved')return [...bookmarks.values()];
+  const rows=historyData[$('date').value].rows;
+  return tab==='insights'?rows.filter(row=>row.insight):rows
+}
+function render(){
+  const articles=tab==='news',items=dataset();
+  const q=$('query').value.trim().toLowerCase(),lang=$('lang').value,sort=$('order').value;
+  const comparable=items.some(r=>r.delta!=null);
+  if(!comparable)rising=false;
+  $('rising').disabled=!comparable;
+  $('rising').setAttribute('aria-pressed',String(rising));
+  $('rising').title=comparable?'仅显示昨日净增大于零的项目':'连续两天上榜后可筛选增长';
+  const tags=articles?items.map(a=>a.source):items.map(r=>r.category);
+  const categories=articles?[...new Set(tags)]:[...rules.map(([tag])=>tag),'其他'].filter(t=>tags.includes(t));
+  if(!categories.includes(category))category='';
+  $('categories').replaceChildren();
+  for(const tag of ['',...categories]){
+    const btn=node($('categories'),'button','',tag||'全部');
+    btn.setAttribute('aria-pressed',String(category===tag));
+    btn.onclick=()=>{category=tag;render();$('categories').querySelector('[aria-pressed=true]').focus({preventScroll:true})}
+  }
+  const visible=items.filter(r=>{
+    const fields=articles?[r.title,r.zh,r.source]:[r.name,r.summary,r.description,r.insight,r.language,r.category];
+    return (!category||category===(articles?r.source:r.category))&&
+      (articles||((!lang||lang===r.language)&&(!rising||r.delta>0)))&&
+      fields.join(' ').toLowerCase().includes(q)
+  });
+  if(!articles)visible.sort((a,b)=>sort==='created'?b.created.localeCompare(a.created):
+    (b[sort]??-Infinity)-(a[sort]??-Infinity)||b.stars-a.stars);
+  selection=visible;
+  $('count').textContent=bookmarks.size;
+  $('board').className=articles?'news':grid?'grid':'';
+  $('columns').hidden=articles||grid;
+  $('listMode').setAttribute('aria-pressed',String(!grid));
+  $('gridMode').setAttribute('aria-pressed',String(grid));
+  $('download').disabled=!visible.length;
+  const time=historyData[$('date').value].time;
+  $('stamp').textContent=(tab==='saved'?'榜单更新 ':articles?'榜单更新 ':'榜单采集 ')+time.slice(0,16).replace('T',' ')+'  北京时间';
+  $('status').textContent='显示 '+visible.length+' / '+items.length+(articles?' 条资讯': ' 个项目')+
+    (!articles&&items.length&&!comparable?' · 暂无昨日可比数据':'');
+  $('hint').textContent=articles?'查看来源发布的原文。每个来源最多保留 8 条，来源更新失败时保留旧条目。':
+    tab==='saved'?'收藏仅保存在此浏览器。离榜后显示最后一次记录，清除浏览器数据会删除收藏。':
+    '净增按相邻两天的快照计算，缺少记录时显示「—」。分类由关键词匹配，项目功能请以原仓库为准。';
+  const list=$('rows');list.replaceChildren();
+  if(!visible.length)node(list,'div','empty',items.length?'没有匹配的结果，试试重置筛选。':
+    tab==='saved'?'还没有收藏。在发现项目中点击书签即可保存。':articles?'暂无资讯，请稍后查看。':'当日暂无解读，试试其他日期。');
+  visible.forEach((r,i)=>articles?newsItem(r,list):project(r,i,list))
+}
+function languages(){
+  const options=[...new Set(dataset().map(r=>r.language).filter(Boolean))].sort();
+  $('lang').replaceChildren(new Option('全部语言',''));
+  for(const l of options)$('lang').add(new Option(l,l))
+}
+function reset(){
+  category='';rising=false;$('query').value='';$('order').value='stars';$('date').value=dates[0];
+  languages();render()
+}
+function navigate(){
+  const pages={
+    explore:['GitHub 新项目榜','近 7 个 UTC 自然日创建的公开仓库，按 Star 总数选取前 30 名。'],
+    insights:['AI 项目解读','从 README 了解使用场景、上手门槛和项目局限。'],
+    saved:['我的收藏','随时回看收藏的仓库，数据更新至项目最后一次上榜。'],
+    news:['AI 资讯','来自 OpenAI、Google AI 和 GitHub 的官方消息，按发布时间排列。']
+  };
+  const hash=location.hash.slice(1);
+  tab=Object.hasOwn(pages,hash)?hash:'explore';
+  const news=tab==='news';
+  for(const a of document.querySelectorAll('nav a')){
+    if(a.hash==='#'+tab)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')
+  }
+  $('heading').textContent=pages[tab][0];$('sub').textContent=pages[tab][1];
+  document.title=pages[tab][0]+' · Star Radar';
+  $('date').parentElement.hidden=news||tab==='saved';
+  for(const id of ['lang','order'])$(id).parentElement.hidden=news;
+  $('rising').hidden=news;document.querySelector('.view').hidden=news;
+  $('query').placeholder=news?'搜索标题或来源':'搜索项目名称、作者或关键词';
+  document.querySelector('.filters').classList.toggle('articles',news);
+  reset()
+}
+$('date').onchange=()=>{languages();rising=false;render()};
+$('rising').onclick=()=>{rising=!rising;render()};
+$('query').oninput=$('lang').onchange=$('order').onchange=render;
+$('reset').onclick=reset;
+for(const id of ['listMode','gridMode'])$(id).onclick=()=>{
+  grid=id==='gridMode';store('grid',grid);render()
+};
+$('download').onclick=()=>{
+  const output={time:historyData[$('date').value].time,rows:selection};
+  const blob=new Blob([JSON.stringify(output,null,2)],{type:'application/json'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);a.download='star-radar-'+tab+'-'+$('date').value+'.json';
+  a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+};
+window.addEventListener('keydown',event=>{
+  if(event.key==='/'&&!event.ctrlKey&&!event.metaKey&&!event.altKey&&document.activeElement!==$('query')){
+    event.preventDefault();$('query').focus()
+  }
+});
+window.addEventListener('hashchange',navigate);
+navigate();

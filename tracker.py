@@ -90,6 +90,10 @@ def main():
         result = read(args.import_file, {}) if args.import_file else fetch(now.astimezone(timezone.utc).date())
         record = dict(time=now.isoformat(timespec="minutes"), rows=extract(result))
         save(DATA / f"{day}.json", json.dumps(record, ensure_ascii=False, indent=2))
+        from news import refresh
+        news_path = ROOT / "news.json"
+        articles = refresh(read(news_path, []))
+        save(news_path, json.dumps(articles, ensure_ascii=False, indent=2) + "\n")
     paths = sorted(DATA.glob("????-??-??.json"))
     if not paths:
         raise ValueError("还没有数据，请先联网更新")
@@ -120,8 +124,19 @@ def render(paths, notes):
             row["insight"] = insights.get(str(row["id"]), "")
         history[path.stem] = dict(time=item["time"], rows=rows)
     template = (ROOT / "template.html").read_text(encoding="utf-8")
-    payload = json.dumps(history, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
-    save(PAGE, template.replace("__HISTORY__", payload))
+    def inline(value):
+        return json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
+
+    translations = read(ROOT / "headlines.json", {})
+    articles = [dict(a, zh=translations.get(a["url"], "")) for a in read(ROOT / "news.json", [])]
+    parts = {
+        "STYLE": (ROOT / "style.css").read_text(encoding="utf-8"),
+        "APP": (ROOT / "app.js").read_text(encoding="utf-8"),
+        "CHART": (ROOT / "chart.js").read_text(encoding="utf-8"),
+        "HISTORY": inline(history),
+        "NEWS": inline(articles),
+    }
+    save(PAGE, re.sub(r"__([A-Z]+)__", lambda match: parts[match[1]], template))
     print(f"已生成 {PAGE}，共 {len(item['rows'])} 个项目")
 
 

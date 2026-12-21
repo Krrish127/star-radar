@@ -28,5 +28,6 @@
   "fundotinc/joyride": "为原生 Android 探索 AI 前台操作的原型。",
   "soci-art/3uFPSync-iOS": "面向 iOS 的第三方应用签名相关工具。",
   "LEXUGE/robotic": "按已知网络来源过滤 Anthropic 流量。",
-  "jd-opensource/AnyDive": "京东开源的实时交互框架，探索可随时打断的 AI 操作助手。"
+  "jd-opensource/AnyDive": "京东开源的实时交互框架，探索可随时打断的 AI 操作助手。",
+  "jasersandi/AI-Girlfriend-Photo-Video-Generator": "虚拟伴侣聊天与图片、短视频生成工具。"
 }

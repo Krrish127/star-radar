@@ -1,67 +1,205 @@
 <!doctype html>
-<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="每天发现 GitHub 近七天的新仓库，查看 Star 走势、中文解读和 AI 资讯。">
 <title>Star Radar · GitHub 新项目榜</title>
-<style>
-*{box-sizing:border-box}body{margin:0;background:#f5f6f9;color:#142039;font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}main{width:min(1090px,93%);margin:26px auto}
-header{background:#112340;color:white;border-radius:20px;padding:30px 36px;position:relative;overflow:hidden}
-header:after{content:"";position:absolute;right:-30px;top:-140px;width:450px;height:450px;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 35px,#a1f9d729 36px 37px),conic-gradient(from 205deg,transparent,#5be0bb66 84deg,transparent 85deg);pointer-events:none}
-header>*{position:relative;z-index:1}b{color:#84f4c7;letter-spacing:3px;font-size:13px}
-h1{font-size:clamp(25px,4vw,38px);margin:14px 0 4px}header span{color:#d5dfef;font-size:14px}
-nav{display:flex;gap:10px;margin:21px 0;flex-wrap:wrap}input,select,button{border:1px solid #d7dee8;border-radius:10px;background:white;font:inherit;padding:10px 13px;color:inherit;min-width:0}input{flex:1;min-width:180px}select,button{cursor:pointer}
-button{background:#1857ca;color:white;border:none}section{background:white;border:1px solid #e0e6ed;border-radius:16px;overflow:hidden}
-article,.head{display:grid;grid-template-columns:36px minmax(0,1fr) 110px 116px 95px;align-items:center;gap:15px;padding:18px 23px;border-bottom:1px solid #edf0f5}article:last-child{border:0}article:hover{background:#f9fbff}.head{font-size:13px;background:#edf1f6;color:#586681;padding-block:12px}
-a{font-weight:650;text-decoration:none;color:#1654b2;font-size:17px;overflow-wrap:anywhere}a:hover{text-decoration:underline}
-small,footer,.rank{color:#64738d;font-size:13px}.num{text-align:right;font-variant-numeric:tabular-nums}
-.lang{font-size:13px}.stars{font-weight:620}.bar{height:4px;background:#e1e9f3;border-radius:5px;margin-top:6px}.bar div{background:#447fe5;height:100%;border-radius:5px}.positive{color:#007852}
-p{margin:4px 0;overflow-wrap:anywhere}footer{margin:16px 4px}#status{margin:0 3px 10px;color:#596983;font-size:14px}
-@media(max-width:760px){header{padding:22px}nav>*{flex:auto}article{grid-template-columns:1fr 1fr 1fr;gap:7px;padding:15px}.rank,.head{display:none}.desc{grid-column:1/-1}.num:before{content:attr(data-label);font-size:12px;color:#728098}.bar{display:none}header:after{opacity:.4}}
-.tools{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:12px 0}
-#status{margin:0}.tools button,.chartBtn{font-size:13px;padding:6px 11px;border:1px solid #d1ddec;background:#fff;color:#1753a8}
-button[aria-pressed=true],.chartBtn:hover{background:#e7f1ff;border-color:#90b4eb}
-.controls{display:flex;gap:8px}.chartBtn{margin-left:10px}
-.chart{grid-column:1/-1;background:#f6f9fc;padding:16px;border-radius:12px;font-size:14px}
-.chart svg{display:block;width:100%;max-width:700px;margin:auto;height:auto}
-.chart strong{color:#17477e}.chart p{color:#52637a}.chart details{margin-top:8px}
-summary{cursor:pointer;color:#1556a5}
-.labels{display:flex;justify-content:space-between;font-size:12px;margin:0 auto;max-width:700px}
-.stat{color:#84f4c7;margin-top:14px;font-size:14px}
-@media(max-width:760px){.chart{padding:10px}.chartBtn{font-size:12px}.tools{gap:8px}}
-.project{float:right;font-size:14px;color:#e6f8ff;letter-spacing:0}
-.desc details{margin:7px 0;font-size:14px;color:#405373}
-.desc summary{font-size:13px}
-button:disabled{cursor:default;opacity:.5}</style>
-<main><header><a class="project" href="https://github.com/Krrish127/star-radar" target="_blank" rel="noopener noreferrer">GitHub 源码 ↗</a><b>✦ STAR RADAR</b><h1>GitHub 新项目榜</h1><span>近 7 个 UTC 自然日内创建 · 按 Star 总量选取前 30 名</span><div class="stat" id="overview"></div></header>
-<nav><input id="query" aria-label="搜索" placeholder="搜索仓库或用途，如 桌面助手"><select id="lang" aria-label="编程语言"></select><select id="order" aria-label="排序"><option value="stars">Star 总数 ↓</option><option value="delta">昨日净增 ↓</option><option value="created">最近创建 ↓</option></select><select id="date" aria-label="快照日期"></select><button id="reset">重置</button></nav>
-<div class="tools"><div id="status" aria-live="polite"></div>
-<div class="controls"><button id="rising" aria-pressed="false">只看增长</button><button id="download">导出 JSON ↓</button></div></div>
-<section><div class="head"><span>#</span><span>仓库与用途</span><span>语言</span><span class="num">★ Star 总数</span><span class="num">昨日净增</span></div><div id="rows"></div></section>
-<footer>净增 = 当日快照 − 前一日快照。缺少任一记录时显示「—」。仅跟踪每天入榜的项目。<br>计划每天北京时间 08:17 更新，实际时间以采集记录为准。简介仅供发现项目，未逐一验证其功能或安全性。</footer></main>
+<style>:root{color-scheme:light;--bg:#f6f7fb;--surface:white;--text:#18213a;--muted:#65718a;--soft:#f8f9fc;--line:#e3e7f0;--accent:#5945da;--tint:#edeaff;--green:#088360;--red:#bd4355;--shade:0 2px 5px #18245a04}
+:root.dark{color-scheme:dark;--bg:#0e1120;--surface:#171b2d;--text:#f1f2fb;--muted:#acb5cf;--soft:#1d2237;--line:#2d344c;--accent:#b4a6ff;--tint:#322c58;--green:#56d4ac;--red:#ff9898}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+.wrap{width:min(1160px,92%);margin:auto}
+a,button{cursor:pointer;color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit;background:none;border:none;padding:0;min-width:0}
+button,a,.top,nav,.actions,.filters,label,.switches,#categories,.view,.line,.updated,footer,.meta,.language,.projectName,.metric,.newsTop{display:flex;align-items:center;gap:8px}
+button{justify-content:center;white-space:nowrap}
+[hidden]{display:none!important}
+:focus-visible,.search:focus-within,.select:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+.icon{width:18px;height:18px;flex:none}
+header{background:var(--surface);border-bottom:1px solid var(--line)}
+.top{height:70px;gap:56px}
+.logo{font-size:22px;font-weight:760;letter-spacing:-.8px}
+.logo svg{color:var(--accent)}
+nav{height:100%;gap:32px}
+nav a{height:100%;color:var(--muted);font-weight:550;position:relative}
+nav a[aria-current],nav a:hover,.actions>*:hover,.meta button:hover,.projectName:hover,#reset:hover,.newsItem:hover h2,footer a:hover{color:var(--accent)}
+nav a[aria-current]:after{content:"";position:absolute;bottom:-1px;width:100%;height:3px;background:var(--accent);border-radius:4px}
+#count{border-radius:6px;background:var(--tint);color:var(--accent);padding:0 6px;font-size:12px}
+.actions{margin-left:auto}.actions>*{width:36px;height:36px;justify-content:center}.actions .icon{width:21px;height:21px}
+.hero{position:relative;isolation:isolate;background:radial-gradient(ellipse at 78% 80%,#3b3394,transparent 48%),linear-gradient(110deg,#101830,#1a214d 60%,#151831);color:white;margin:28px 0 24px;border-radius:20px;overflow:hidden}
+#sky{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.intro{padding:32px 40px 34px}
+.updated{color:#c5cafa;font-size:13px;letter-spacing:.3px}
+.updated span{width:7px;height:7px;background:#69ecc6;box-shadow:0 0 0 4px #69ecc61a,0 0 12px #66ffd3aa;border-radius:50%;margin-right:4px}
+h1{margin:10px 0 4px;font-size:36px;line-height:1.4;letter-spacing:-1px}
+.intro p{color:#d1d8f4;font-size:15px;margin:0}
+.filters{gap:12px}
+.filters label,.control{background:var(--surface);border:1px solid var(--line);border-radius:10px;height:43px;box-shadow:var(--shade);padding:0 14px;position:relative}
+.filters .icon{color:var(--muted)}
+input::placeholder{color:var(--muted)}
+.search{flex:1;min-width:150px}
+.search input{width:100%;outline:none}
+kbd{font:13px system-ui;color:var(--muted);border:1px solid var(--line);border-radius:5px;padding:0 6px}
+.select{padding:0!important}.select>.icon{position:absolute;left:12px;pointer-events:none}
+select{appearance:none;padding:0 32px 0 38px;height:100%;cursor:pointer;outline:none;max-width:165px}
+.select:after{content:"";position:absolute;right:14px;width:6px;height:6px;border:solid var(--muted);border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg);pointer-events:none}
+.control:hover,.filters label:hover{border-color:var(--accent)}
+#download{padding:0;width:43px}
+.switches,.line,footer,.newsTop,.labels{justify-content:space-between}
+.switches{margin-top:20px}
+#categories{flex-wrap:wrap;gap:6px}
+#categories button{color:var(--muted);font-weight:540;padding:7px 14px;border-radius:9px}
+#categories button:hover,#categories button[aria-pressed=true],.control[aria-pressed=true],.control[aria-pressed=true] .icon{background:var(--tint);color:var(--accent)}
+.view{padding:3px;border-radius:10px;background:var(--surface);border:1px solid var(--line);gap:2px}
+.view button{width:32px;height:29px;color:var(--muted);border-radius:7px}
+.view button[aria-pressed=true]{color:var(--accent);background:var(--tint)}
+.line{color:var(--muted);font-size:13px;margin:16px 2px 11px}
+#reset .icon,.meta .icon,.newsTop .icon{width:15px;height:15px}
+#board:not(.grid,.news),.grid article,.newsItem,.empty{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shade)}
+.projectRow{display:grid;align-items:center;grid-template-columns:36px minmax(0,1fr) 116px 116px 96px 40px;gap:20px;padding:19px 24px}
+#columns{background:var(--soft);color:var(--muted);font-size:13px;padding-block:13px}
+#columns span:first-child,.rank{text-align:center}
+article{border-top:1px solid var(--line)}
+article:hover{background:var(--soft)}
+.rank{font-size:15px;font-weight:600;color:var(--muted)}
+.rank.top3{border-radius:9px;color:var(--accent);background:var(--tint);width:30px;line-height:30px;justify-self:center}
+.desc{min-width:0}.projectName{font-size:17px;font-weight:670;overflow-wrap:anywhere;line-height:1.4;width:fit-content}
+.projectName .owner{font-weight:450;color:var(--muted)}
+.projectName .icon{color:var(--muted);width:15px;height:15px}
+.desc p{margin:6px 0 10px;overflow-wrap:anywhere;color:var(--text);opacity:.87}
+.meta{color:var(--muted);font-size:12px;gap:16px;flex-wrap:wrap;row-gap:6px}
+.meta button{gap:4px;font-size:13px}.meta .insight,.meta button[aria-expanded=true]{color:var(--accent)}
+.tag{background:var(--bg);border:1px solid var(--line);padding:1px 7px;border-radius:6px}
+.language{font-size:13px;overflow-wrap:anywhere}
+.dot{width:10px;height:10px;border-radius:50%;flex:none}
+.metric{justify-content:flex-end;gap:6px}
+.stars,.change{font-size:16px;font-weight:630}
+.stars .icon{color:#edaa29;fill:#fbbd49;stroke:#ecac34;width:17px}
+.change{color:var(--muted);font-weight:500;font-size:14px}.pos{color:var(--green)}.neg{color:var(--red)}
+.mark{color:var(--muted);width:36px;height:36px;border-radius:10px;justify-self:end}
+.mark:hover,.mark[aria-pressed=true]{color:var(--accent);background:var(--tint)}
+.mark[aria-pressed=true] .icon{fill:currentColor}
+.chart,.analysis{grid-column:2/-2;color:var(--text);background:var(--bg);padding:18px;border-radius:12px}
+.analysis{line-height:1.85;border-left:3px solid var(--accent);overflow-wrap:anywhere}
+.analysis a,summary{color:var(--accent);font-size:13px;cursor:pointer;width:fit-content;margin-top:8px}
+.chart svg{display:block;max-width:640px;width:100%;margin:auto}
+.chart p{margin:4px 0;color:var(--muted)}.labels{display:flex;color:var(--muted);font-size:12px;max-width:640px;margin:auto}
+.grid #rows,.news #rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.grid .projectRow{grid-template-columns:1fr auto auto;gap:14px;padding:20px;position:relative}
+.grid .desc{grid-column:1/-1}.grid .projectName{padding-right:38px}
+.grid .mark{position:absolute;top:15px;right:12px}.grid .rank{display:none}
+.grid .chart,.grid .analysis,.empty{grid-column:1/-1}
+.grid .change:before{content:"净增";font-size:12px}
+.newsItem{display:block;padding:22px;align-self:stretch}.newsItem h2{font-size:18px;margin:15px 0 0;overflow-wrap:anywhere}
+.newsTop{color:var(--muted);font-size:13px}.newsTop strong{color:var(--accent);margin-right:auto}
+.empty{text-align:center;padding:55px 15px;color:var(--muted);border:none}
+footer{color:var(--muted);font-size:13px;align-items:flex-start;margin:20px 0 40px;gap:14px}footer a{white-space:nowrap}
+#toast{position:fixed;left:50%;bottom:25px;transform:translateX(-50%);padding:10px 18px;background:var(--text);color:var(--surface);border-radius:10px;max-width:96%;width:max-content;box-shadow:var(--shade)}#toast:empty{display:none}
+@media(max-width:1040px){
+ .filters{flex-wrap:wrap;gap:8px}.filters .search{flex-basis:100%}
+ .projectRow{grid-template-columns:30px minmax(0,1fr) 90px 94px 76px 36px;gap:12px;padding-inline:14px}
+ .top{gap:26px}nav{gap:18px}#categories button{padding:6px 9px}
+}
+@media(max-width:820px){
+ .top{height:auto;flex-wrap:wrap;gap:0;padding-top:10px}.logo{font-size:20px}nav{order:3;width:100%;height:47px;justify-content:space-between;gap:0}
+ nav a{font-size:13px;gap:4px}.top nav .icon{display:none}
+ .hero{margin:18px 0;border-radius:16px}.intro{padding:23px 20px}h1{font-size:28px}.intro p{font-size:13px;max-width:74%}
+ .switches{align-items:flex-start}.view{display:none}
+ #columns,.rank{display:none}.grid #rows,.news #rows{grid-template-columns:1fr}
+ #board:not(.news){background:none;border:none;box-shadow:none}
+ #board #rows{display:grid;gap:12px}
+ #board .projectRow{background:var(--surface);grid-template-columns:minmax(0,1fr) auto auto;gap:14px;position:relative;padding:16px;border:1px solid var(--line);border-radius:15px}
+ .desc,.analysis,.chart{grid-column:1/-1}.mark{position:absolute;right:10px;top:10px}
+ .projectName{font-size:16px;padding-right:32px}.meta{column-gap:12px}.change:before{content:"净增";font-size:12px}
+ .control{font-size:13px}.labels{flex-wrap:wrap}
+}
+@media(max-width:560px){
+ .filters{display:grid;grid-template-columns:1fr 1fr 42px;gap:8px}
+ .filters .search{grid-column:1/-1}.search input{font-size:16px}kbd{display:none}
+ .filters label:has(#lang){grid-column:2/4}
+ select{font-size:13px;width:100%;max-width:none;padding-left:32px;padding-right:22px}
+ .select>.icon{left:9px;width:15px}.select:after{right:10px}
+ .updated{font-size:11px}.intro p{max-width:82%}.intro{padding:21px 16px}
+ .filters .control{padding:0}.intro h1{font-size:25px}.hero canvas{opacity:.75}
+ #categories{gap:3px}#categories button{font-size:13px;padding:6px 8px}
+ #status{max-width:70%}.meta{font-size:11px}.meta button{font-size:12px}
+ .language,.change{font-size:12px}.stars{font-size:14px}
+}
+.newsItem p{color:var(--muted);font-size:13px;margin-bottom:0}
+.mark[aria-pressed=true] path,.stars path{fill:currentColor}
+@media(max-width:560px){
+ .filters.articles{grid-template-columns:1fr auto}.articles .search{grid-column:1}
+ .filters:has(label[hidden]):not(.articles) label:has(#lang){grid-column:1/2}
+ .filters:has(label[hidden]):not(.articles) label:has(#order){grid-column:2/4}
+ .filters:has(label[hidden]):not(.articles) #rising{grid-column:1/3;grid-row:3}
+ .filters:has(label[hidden]):not(.articles) #download{grid-row:3;grid-column:3}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap top">
+  <a class="logo" href="#explore"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M35 17a16 16 0 1 1-13-13M29 20a9 9 0 1 1-9-9M20 20l11-11"/></g><path fill="currentColor" d="M31 0q1 7 8 8-7 1-8 8-1-7-8-8 7-1 8-8"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg>Star Radar</a>
+  <nav aria-label="栏目">
+   <a href="#explore" data-icon="compass">发现项目</a>
+   <a href="#insights" data-icon="spark">AI 解读</a>
+   <a href="#news" data-icon="paper">AI 资讯</a>
+   <a href="#saved" data-icon="bookmark">我的收藏 <span id="count">0</span></a>
+  </nav>
+  <div class="actions">
+   <button id="theme" aria-label="切换深色模式" title="切换深色模式"></button>
+   <a href="https://github.com/Krrish127/star-radar" aria-label="在 GitHub 查看源码" title="GitHub 源码" target="_blank" rel="noopener noreferrer" data-icon="github"></a>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <section class="hero">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="intro">
+   <div class="updated"><span></span><time id="stamp"></time></div>
+   <h1 id="heading">GitHub 新项目榜</h1>
+   <p id="sub"></p>
+  </div>
+ </section>
+ <section aria-label="筛选与排序">
+  <div class="filters">
+   <label class="search" data-icon="search"><input id="query" type="search" aria-label="搜索" autocomplete="off" placeholder="搜索项目名称、作者或关键词"><kbd>/</kbd></label>
+   <label class="select" data-icon="calendar"><select aria-label="快照日期" id="date"></select></label>
+   <label class="select" data-icon="code"><select aria-label="编程语言" id="lang"></select></label>
+   <label class="select" data-icon="sort"><select aria-label="排序" id="order"><option value="stars">Star 总数</option><option value="delta">昨日净增</option><option value="created">最新创建</option></select></label>
+   <button id="rising" class="control" aria-pressed="false" data-icon="rise">只看增长</button>
+   <button id="download" class="control" data-icon="download" title="导出当前结果为 JSON" aria-label="导出 JSON"></button>
+  </div>
+  <div class="switches">
+   <div id="categories" aria-label="分类"></div>
+   <div class="view"><button id="listMode" data-icon="list" title="列表" aria-label="列表视图"></button><button id="gridMode" data-icon="grid" title="卡片" aria-label="卡片视图"></button></div>
+  </div>
+ </section>
+ <div class="line"><span id="status" role="status"></span><button id="reset" data-icon="reset">重置筛选</button></div>
+ <section id="board" aria-label="项目">
+  <div id="columns" class="projectRow"><span>#</span><span>仓库与用途</span><span>语言</span><span class="metric">Star 总数</span><span class="metric">昨日净增</span><span></span></div>
+  <div id="rows"></div>
+ </section>
+ <footer><div id="hint"></div><a href="https://github.com/Krrish127/star-radar#readme" target="_blank" rel="noopener noreferrer">数据说明 ↗</a></footer>
+</main>
+<div id="toast" role="status"></div>
 <script>
-const historyData={"2026-12-21":{"time":"2026-12-21T16:01+08:00","rows":[{"id":1497050842,"name":"walidboulanouar/freefall","stars":37039,"language":"Python","created":"2026-12-15","description":"The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.","summary":"用语音指挥 AI 看屏幕、点按钮，支持本地模型和只预演不点击的模式。","delta":null,"insight":"想让 AI 帮你操作 Mac，可以先用 Freefall 的预演模式。它会展示打算点击的位置，方便你检查它有没有理解指令。正式使用前，先确认屏幕画面和语音会发往哪个模型服务，并关闭不想分享的窗口。"},{"id":1500835946,"name":"anthropics/rattle","stars":27185,"language":"Rust","created":"2026-12-17","description":"","summary":"Anthropic 的实验性编程语言，探索如何用数学证明验证程序的行为。仅供研究。","delta":null,"insight":"如果你想弄懂“程序通过了测试”和“程序符合规格”有什么区别，可以从 Rattle 的示例入手。它尝试把正确性验证延伸到处理器执行的机器码。团队将它列为研究预览，暂不维护，也未做安全审计。"},{"id":1503277210,"name":"the-shop/mitnc","stars":15974,"language":"其他","created":"2026-12-19","description":"MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC","summary":"基于 MIT 条款修改的许可证，限制 Anthropic 使用，并非标准 MIT 许可。","delta":null,"insight":""},{"id":1500399727,"name":"jonathanmuller/NoModem","stars":8263,"language":"C","created":"2026-12-17","description":"LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.","summary":"用 ESP32-S3 探索软件无线电和 LTE 通信的硬件实验。","delta":null,"insight":""},{"id":1498030094,"name":"azakhary/humanoit","stars":5715,"language":"JavaScript","created":"2026-12-15","description":"Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.","summary":"在浏览器中雕刻 3D 人物、打理发型、设计服装和动画。","delta":null,"insight":"做游戏原型时，可以先在桌面浏览器里调整角色的脸型、头发和衣服，再观察动作下的效果。基础预览可以独立运行，布料模拟等功能还需要配套的 Companion 程序。"},{"id":1497571407,"name":"lymvista/DeskDive","stars":4661,"language":"Rust","created":"2026-12-15","description":"Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. \u003c6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.","summary":"用 Rust 编写的跨平台桌面助手，可连接多种模型来操作屏幕。","delta":null,"insight":""},{"id":1502548912,"name":"Bndrwe/bob","stars":2570,"language":"Python","created":"2026-12-18","description":"3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies.","summary":"让 AI 通过代码搭建三维场景、设置光线并生成渲染图。","delta":null,"insight":"如果你想看 AI 怎样检查自己生成的 3D 模型，可以读 README 里的杯子示例。工具会给出几何结构信息，帮助 AI 发现杯柄没有连接到杯身这类问题。Mac 上需要准备 Docker 环境。"},{"id":1499319429,"name":"SirilLM/siri-llm","stars":2435,"language":"JavaScript","created":"2026-12-16","description":"Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型","summary":"尝试用自选模型处理 Siri 的问答与绘图请求。","delta":null,"insight":""},{"id":1499823223,"name":"emberian/swarmholler","stars":2127,"language":"Python","created":"2026-12-16","description":"Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.","summary":"在本地离线搜索书目和论文索引。","delta":null,"insight":""},{"id":1503106147,"name":"khanhduytran0/3uFPSync","stars":1793,"language":"Python","created":"2026-12-19","description":"Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps","summary":"与 iOS 应用签名有关的第三方脚本，涉及凭据，需谨慎评估。","delta":null,"insight":""},{"id":1499238862,"name":"TiElixir/blender-anything","stars":1698,"language":"Python","created":"2026-12-16","description":"Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.","summary":"用手机拍摄空间，让 AI 辅助在 Blender 中按真实尺寸重建场景。","delta":null,"insight":""},{"id":1499332805,"name":"GuangYiDing/OPPO-Pad-Mini-macOS-Release","stars":1572,"language":"C++","created":"2026-12-16","description":"Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides","summary":"记录在 OPPO Pad Mini 上运行 macOS 的实验。","delta":null,"insight":""},{"id":1503435991,"name":"tiestorekeeperclient/Lossless-Scaling-Desktop","stars":1531,"language":"HTML","created":"2026-12-19","description":"Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms","summary":"提供图像缩放和画面处理功能的桌面项目。","delta":null,"insight":""},{"id":1501017030,"name":"51bodila/101-percent-of-astra-6.3","stars":1468,"language":"PowerShell","created":"2026-12-17","description":"unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install","summary":"汇集 GPT-6.3 Astra 的指令文件和配置建议，效果需自行验证。","delta":null,"insight":""},{"id":1502267087,"name":"stefaniaeth2/uncensored-ai-photo-video-generator","stars":1448,"language":"其他","created":"2026-12-18","description":"Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com","summary":"图像和视频生成工具的相关资料。","delta":null,"insight":""},{"id":1503702522,"name":"Sudhendra/pretrain-index","stars":1300,"language":"TypeScript","created":"2026-12-19","description":"Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP","summary":"整理语言模型预训练资料，通过关联图连接不同技术主题。","delta":null,"insight":""},{"id":1500150563,"name":"web-casa/divemakeup","stars":1220,"language":"Go","created":"2026-12-17","description":"Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.","summary":"用 Go 编写的跨平台桌面 AI 助手，探索实时电脑操作。","delta":null,"insight":""},{"id":1498891528,"name":"yushu-ing/MacOverseas","stars":1187,"language":"Swift","created":"2026-12-16","description":"【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）","summary":"检查 Mac 上与地区和设备配置有关的功能状态。","delta":null,"insight":""},{"id":1503565304,"name":"RitOnchain/opentick","stars":1097,"language":"HTML","created":"2026-12-19","description":"Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.","summary":"用 Rattle 编写的原生行情图表工具。","delta":null,"insight":""},{"id":1499845223,"name":"xzx34/PaperDraw","stars":1023,"language":"Python","created":"2026-12-16","description":"PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex","summary":"辅助研究者绘制论文中的图表。","delta":null,"insight":""},{"id":1497848432,"name":"MURAD135/AgeBloom","stars":956,"language":"HTML","created":"2026-12-15","description":"A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.","summary":"支持多种语言和日历的年龄计算器，可实时显示生日倒计时。","delta":null,"insight":""},{"id":1498974460,"name":"huizhi-ai/AI-IAM","stars":900,"language":"Java","created":"2026-12-16","description":"Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)","summary":"为用户与 AI 智能体管理身份、权限和网关访问规则。","delta":null,"insight":""},{"id":1501796371,"name":"TestingSpecialist999/Global-AI-API-Gateway-Rankings","stars":892,"language":"其他","created":"2026-12-18","description":"关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · ","summary":"整理第三方 AI API 服务的比较信息，排名未经独立验证。","delta":null,"insight":""},{"id":1499377149,"name":"xuliang2024/lowb","stars":875,"language":"TypeScript","created":"2026-12-16","description":"AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.","summary":"跟踪 AI 订阅及相关平台的价格和行情。","delta":null,"insight":""},{"id":1497081023,"name":"IdentityCop/car-negotiation-skill","stars":845,"language":"其他","created":"2026-12-15","description":"","summary":"暂无公开简介，需进一步阅读仓库文档。","delta":null,"insight":""},{"id":1498042957,"name":"jasersandi/AI-Girlfriend-Photo-Video-Generator","stars":843,"language":"其他","created":"2026-12-15","description":"AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn","summary":"","delta":null,"insight":""},{"id":1498578373,"name":"naklecha/caramel-2","stars":814,"language":"Python","created":"2026-12-16","description":"Caramel-2, a voice model that runs on your MacBook","summary":"能在 MacBook 上运行的语音模型。","delta":null,"insight":""},{"id":1498552509,"name":"fundotinc/joyride","stars":757,"language":"Kotlin","created":"2026-12-16","description":"Skydive foreground prototype for stock Android","summary":"为原生 Android 探索 AI 前台操作的原型。","delta":null,"insight":""},{"id":1503632356,"name":"soci-art/3uFPSync-iOS","stars":751,"language":"Swift","created":"2026-12-19","description":"移植上游3uFPSync项目，可以在iOS上永久性安装LocalDevVPN，内置回环，安装的时候需要WIFI，连接内置回环 Ported from the upstream 3uFPSync project: permanently install LocalDevVPN on iOS with a built-in loopback; Wi-Fi is required during installation, then connect the built-in loopback.","summary":"面向 iOS 的第三方应用签名相关工具。","delta":null,"insight":""},{"id":1504282385,"name":"LEXUGE/robotic","stars":735,"language":"其他","created":"2026-12-20","description":"Block known Anthropic source networks","summary":"按已知网络来源过滤 Anthropic 流量。","delta":null,"insight":""}]}};
-const $=id=>document.getElementById(id);
-const dates=Object.keys(historyData).sort().reverse();
-for(const d of dates) $('date').add(new Option(d,d));
-function node(parent,tag,cls,value){
- const el=document.createElement(tag);el.className=cls;el.textContent=value??'';parent.append(el);return el
-}
-function chooseDate(){
- $('lang').replaceChildren(new Option('全部语言',''));
- for(const l of [...new Set(historyData[$('date').value].rows.map(r=>r.language))].sort()) $('lang').add(new Option(l,l));
- render()
-}
+const historyData={"2026-12-21":{"time":"2026-12-21T16:01+08:00","rows":[{"id":1497050842,"name":"walidboulanouar/freefall","stars":37039,"language":"Python","created":"2026-12-15","description":"The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.","summary":"用语音指挥 AI 看屏幕、点按钮，支持本地模型和只预演不点击的模式。","delta":null,"insight":"想让 AI 帮你操作 Mac，可以先用 Freefall 的预演模式。它会展示打算点击的位置，方便你检查它有没有理解指令。正式使用前，先确认屏幕画面和语音会发往哪个模型服务，并关闭不想分享的窗口。"},{"id":1500835946,"name":"anthropics/rattle","stars":27185,"language":"Rust","created":"2026-12-17","description":"","summary":"Anthropic 的实验性编程语言，探索如何用数学证明验证程序的行为。仅供研究。","delta":null,"insight":"如果你想弄懂“程序通过了测试”和“程序符合规格”有什么区别，可以从 Rattle 的示例入手。它尝试把正确性验证延伸到处理器执行的机器码。团队将它列为研究预览，暂不维护，也未做安全审计。"},{"id":1503277210,"name":"the-shop/mitnc","stars":15974,"language":"其他","created":"2026-12-19","description":"MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC","summary":"基于 MIT 条款修改的许可证，限制 Anthropic 使用，并非标准 MIT 许可。","delta":null,"insight":""},{"id":1500399727,"name":"jonathanmuller/NoModem","stars":8263,"language":"C","created":"2026-12-17","description":"LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.","summary":"用 ESP32-S3 探索软件无线电和 LTE 通信的硬件实验。","delta":null,"insight":""},{"id":1498030094,"name":"azakhary/humanoit","stars":5715,"language":"JavaScript","created":"2026-12-15","description":"Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.","summary":"在浏览器中雕刻 3D 人物、打理发型、设计服装和动画。","delta":null,"insight":"做游戏原型时，可以先在桌面浏览器里调整角色的脸型、头发和衣服，再观察动作下的效果。基础预览可以独立运行，布料模拟等功能还需要配套的 Companion 程序。"},{"id":1497571407,"name":"lymvista/DeskDive","stars":4661,"language":"Rust","created":"2026-12-15","description":"Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. \u003c6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.","summary":"用 Rust 编写的跨平台桌面助手，可连接多种模型来操作屏幕。","delta":null,"insight":""},{"id":1502548912,"name":"Bndrwe/bob","stars":2570,"language":"Python","created":"2026-12-18","description":"3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies.","summary":"让 AI 通过代码搭建三维场景、设置光线并生成渲染图。","delta":null,"insight":"如果你想看 AI 怎样检查自己生成的 3D 模型，可以读 README 里的杯子示例。工具会给出几何结构信息，帮助 AI 发现杯柄没有连接到杯身这类问题。Mac 上需要准备 Docker 环境。"},{"id":1499319429,"name":"SirilLM/siri-llm","stars":2435,"language":"JavaScript","created":"2026-12-16","description":"Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型","summary":"尝试用自选模型处理 Siri 的问答与绘图请求。","delta":null,"insight":""},{"id":1499823223,"name":"emberian/swarmholler","stars":2127,"language":"Python","created":"2026-12-16","description":"Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.","summary":"在本地离线搜索书目和论文索引。","delta":null,"insight":""},{"id":1503106147,"name":"khanhduytran0/3uFPSync","stars":1793,"language":"Python","created":"2026-12-19","description":"Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps","summary":"与 iOS 应用签名有关的第三方脚本，涉及凭据，需谨慎评估。","delta":null,"insight":""},{"id":1499238862,"name":"TiElixir/blender-anything","stars":1698,"language":"Python","created":"2026-12-16","description":"Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.","summary":"用手机拍摄空间，让 AI 辅助在 Blender 中按真实尺寸重建场景。","delta":null,"insight":""},{"id":1499332805,"name":"GuangYiDing/OPPO-Pad-Mini-macOS-Release","stars":1572,"language":"C++","created":"2026-12-16","description":"Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides","summary":"记录在 OPPO Pad Mini 上运行 macOS 的实验。","delta":null,"insight":""},{"id":1503435991,"name":"tiestorekeeperclient/Lossless-Scaling-Desktop","stars":1531,"language":"HTML","created":"2026-12-19","description":"Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms","summary":"提供图像缩放和画面处理功能的桌面项目。","delta":null,"insight":""},{"id":1501017030,"name":"51bodila/101-percent-of-astra-6.3","stars":1468,"language":"PowerShell","created":"2026-12-17","description":"unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install","summary":"汇集 GPT-6.3 Astra 的指令文件和配置建议，效果需自行验证。","delta":null,"insight":""},{"id":1502267087,"name":"stefaniaeth2/uncensored-ai-photo-video-generator","stars":1448,"language":"其他","created":"2026-12-18","description":"Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com","summary":"图像和视频生成工具的相关资料。","delta":null,"insight":""},{"id":1503702522,"name":"Sudhendra/pretrain-index","stars":1300,"language":"TypeScript","created":"2026-12-19","description":"Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP","summary":"整理语言模型预训练资料，通过关联图连接不同技术主题。","delta":null,"insight":""},{"id":1500150563,"name":"web-casa/divemakeup","stars":1220,"language":"Go","created":"2026-12-17","description":"Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.","summary":"用 Go 编写的跨平台桌面 AI 助手，探索实时电脑操作。","delta":null,"insight":""},{"id":1498891528,"name":"yushu-ing/MacOverseas","stars":1187,"language":"Swift","created":"2026-12-16","description":"【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）","summary":"检查 Mac 上与地区和设备配置有关的功能状态。","delta":null,"insight":""},{"id":1503565304,"name":"RitOnchain/opentick","stars":1097,"language":"HTML","created":"2026-12-19","description":"Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.","summary":"用 Rattle 编写的原生行情图表工具。","delta":null,"insight":""},{"id":1499845223,"name":"xzx34/PaperDraw","stars":1023,"language":"Python","created":"2026-12-16","description":"PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex","summary":"辅助研究者绘制论文中的图表。","delta":null,"insight":""},{"id":1497848432,"name":"MURAD135/AgeBloom","stars":956,"language":"HTML","created":"2026-12-15","description":"A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.","summary":"支持多种语言和日历的年龄计算器，可实时显示生日倒计时。","delta":null,"insight":""},{"id":1498974460,"name":"huizhi-ai/AI-IAM","stars":900,"language":"Java","created":"2026-12-16","description":"Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)","summary":"为用户与 AI 智能体管理身份、权限和网关访问规则。","delta":null,"insight":""},{"id":1501796371,"name":"TestingSpecialist999/Global-AI-API-Gateway-Rankings","stars":892,"language":"其他","created":"2026-12-18","description":"关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · ","summary":"整理第三方 AI API 服务的比较信息，排名未经独立验证。","delta":null,"insight":""},{"id":1499377149,"name":"xuliang2024/lowb","stars":875,"language":"TypeScript","created":"2026-12-16","description":"AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.","summary":"跟踪 AI 订阅及相关平台的价格和行情。","delta":null,"insight":""},{"id":1497081023,"name":"IdentityCop/car-negotiation-skill","stars":845,"language":"其他","created":"2026-12-15","description":"","summary":"暂无公开简介，需进一步阅读仓库文档。","delta":null,"insight":""},{"id":1498042957,"name":"jasersandi/AI-Girlfriend-Photo-Video-Generator","stars":843,"language":"其他","created":"2026-12-15","description":"AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn","summary":"虚拟伴侣聊天与图片、短视频生成工具。","delta":null,"insight":""},{"id":1498578373,"name":"naklecha/caramel-2","stars":814,"language":"Python","created":"2026-12-16","description":"Caramel-2, a voice model that runs on your MacBook","summary":"能在 MacBook 上运行的语音模型。","delta":null,"insight":""},{"id":1498552509,"name":"fundotinc/joyride","stars":757,"language":"Kotlin","created":"2026-12-16","description":"Skydive foreground prototype for stock Android","summary":"为原生 Android 探索 AI 前台操作的原型。","delta":null,"insight":""},{"id":1503632356,"name":"soci-art/3uFPSync-iOS","stars":751,"language":"Swift","created":"2026-12-19","description":"移植上游3uFPSync项目，可以在iOS上永久性安装LocalDevVPN，内置回环，安装的时候需要WIFI，连接内置回环 Ported from the upstream 3uFPSync project: permanently install LocalDevVPN on iOS with a built-in loopback; Wi-Fi is required during installation, then connect the built-in loopback.","summary":"面向 iOS 的第三方应用签名相关工具。","delta":null,"insight":""},{"id":1504282385,"name":"LEXUGE/robotic","stars":735,"language":"其他","created":"2026-12-20","description":"Block known Anthropic source networks","summary":"按已知网络来源过滤 Anthropic 流量。","delta":null,"insight":""}]}};
+const headlines=[{"title":"Google’s 2026 year in review: Research breakthroughs for the agentic era","url":"https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/","source":"Google AI","date":"2026-12-19T00:00+08:00","zh":"Google 2026 年研究回顾：为智能体时代铺路的技术突破"},{"title":"Staying in the loop: Measuring human oversight of agent-mediated AI research","url":"https://openai.com/index/human-oversight-of-ai-research","source":"OpenAI","date":"2026-12-18T19:30+08:00","zh":"如何衡量人类对 AI 智能体参与科研的监督效果"},{"title":"How we built Intelligent UI in ChatGPT","url":"https://openai.com/index/how-we-built-intelligent-ui","source":"OpenAI","date":"2026-12-18T16:00+08:00","zh":"ChatGPT 的智能界面是怎样构建的"},{"title":"Introducing GPT-Live-1.2 with full-duplex video","url":"https://openai.com/index/introducing-gpt-live-1-2","source":"OpenAI","date":"2026-12-18T16:00+08:00","zh":"GPT-Live-1.2 发布，支持全双工视频交互"},{"title":"How a small wealth firm puts ChatGPT, Codex, and dots to work","url":"https://openai.com/business/customer-stories/abundance-wealth-counselors","source":"OpenAI","date":"2026-12-18T08:00+08:00","zh":"一家小型财富管理公司如何使用 ChatGPT、Codex 和 dots"},{"title":"Qodo reviews code 1.5x as fast with 50% fewer tokens","url":"https://openai.com/business/customer-stories/qodo","source":"OpenAI","date":"2026-12-18T08:00+08:00","zh":"Qodo 案例：代码审查速度提升至 1.5 倍，Token 消耗减半"},{"title":"Market beyond your means","url":"https://openai.com/index/market-beyond-your-means","source":"OpenAI","date":"2026-12-18T08:00+08:00","zh":"用有限预算扩大营销覆盖面"},{"title":"From better models to faster inference with Etched","url":"https://openai.com/index/faster-inference-with-etched","source":"OpenAI","date":"2026-12-18T08:00+08:00","zh":"OpenAI 与 Etched 如何加速模型推理"},{"title":"How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day","url":"https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/","source":"GitHub","date":"2026-12-18T07:34+08:00","zh":"GitHub Copilot Fusion 如何选择模型？开发者问答"},{"title":"Global post-election report","url":"https://openai.com/index/global-post-election-report","source":"OpenAI","date":"2026-12-18T01:00+08:00","zh":"OpenAI 发布全球选举后评估报告"},{"title":"Introducing EmbeddingGemma for Biomedicine","url":"https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/","source":"Google AI","date":"2026-12-18T01:00+08:00","zh":"Google 推出生物医学领域的 EmbeddingGemma"},{"title":"Try the new Google Finance app on iOS for real-time market data and instant insights.","url":"https://blog.google/products-and-platforms/products/search/google-finance-ios-app/","source":"Google AI","date":"2026-12-18T01:00+08:00","zh":"新版 Google Finance 登陆 iOS，提供实时市场数据"},{"title":"What artists taught us about creative tools in 2026","url":"https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/","source":"Google AI","date":"2026-12-17T22:00+08:00","zh":"2026 年创作者对 AI 创意工具的反馈"},{"title":"How to use evals to make GitHub Copilot more effective","url":"https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/","source":"GitHub","date":"2026-12-17T01:31+08:00","zh":"如何用评估测试改进 GitHub Copilot 的表现"},{"title":"Advancing frontier cyber defense with Gemini Titanium","url":"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/","source":"Google AI","date":"2026-12-17T00:00+08:00","zh":"Google 介绍 Gemini Titanium 在网络防御中的应用"},{"title":"A more helpful creative agent in Google Flow","url":"https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/","source":"Google AI","date":"2026-12-16T02:00+08:00","zh":"Google Flow 更新创意智能体"},{"title":"How Gemini 4 is helping scientists accelerate their research","url":"https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/","source":"Google AI","date":"2026-12-16T01:30+08:00","zh":"科学家如何借助 Gemini 4 加速研究"},{"title":"How GitHub Copilot Fusion can save energy on coding agent tasks","url":"https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/","source":"GitHub","date":"2026-12-16T00:00+08:00","zh":"GitHub Copilot Fusion 如何减少编程任务的能耗"},{"title":"How scientists really use AI, according to new data","url":"https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/","source":"Google AI","date":"2026-12-15T23:00+08:00","zh":"最新调查：科学家实际如何使用 AI"},{"title":"Creative coding from algoraves to quantum computing","url":"https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/","source":"GitHub","date":"2026-12-10T02:29+08:00","zh":"创意编程：从现场编程音乐到量子计算"},{"title":"Copilot Fusion: #1 among coding agents, at one-third the cost","url":"https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/","source":"GitHub","date":"2026-12-08T00:54+08:00","zh":"GitHub 公布 Copilot Fusion 编程评测与成本数据"}];
 // 只显示选中日期及以前的快照。中途未上榜时不连接两个数据点。
 function showHistory(card,r,btn){
  const old=card.querySelector('.chart');
  btn.setAttribute('aria-expanded',String(!old));
  if(old){old.remove();return}
  const panel=node(card,'div','chart');
- const points=dates.filter(d=>d<=$('date').value).reverse().map(d=>({
+ const points=dates.filter(d=>d<=r.asOf).reverse().map(d=>({
    day:d, stars:historyData[d].rows.find(row=>row.id===r.id)?.stars
  })).filter(p=>p.stars!==undefined);
  const first=points[0],last=points[points.length-1],diff=last.stars-first.stars;
  node(panel,'strong','',points.length+' 次记录 · '+(points.length===1?'首次记录 '+first.stars.toLocaleString()+' Star':'观测期净变化 '+(diff>0?'+':'')+diff.toLocaleString()));
  if(points.length===1){
-   node(panel,'p','','再记录一天且项目仍在榜时，这里会出现增长曲线。');
+   node(panel,'p','','只有一次上榜记录，暂时无法绘制曲线。');
    return
  }
  const counts=points.map(p=>p.stars),low=Math.min(...counts),high=Math.max(...counts);
@@ -74,13 +212,13 @@ function showHistory(card,r,btn){
    for(const [k,v] of Object.entries(attrs))el.setAttribute(k,v);
    svg.append(el);return el
  }
- for(const y of [20,72,124])draw('line',{x1:12,x2:607,y1:y,y2:y,stroke:'#d5e0ed'});
+ for(const y of [20,72,124])draw('line',{x1:12,x2:607,y1:y,y2:y,stroke:'var(--line)'});
  let previous;
  for(const p of points){
    const t=Date.parse(p.day),x=12+595*(t-Date.parse(first.day))/(Date.parse(last.day)-Date.parse(first.day));
    const y=low===high?72:124-104*(p.stars-low)/(high-low);
-   if(previous&&t-previous.t===86400000)draw('line',{x1:previous.x,x2:x,y1:previous.y,y2:y,stroke:'#2868c9','stroke-width':3});
-   const circle=draw('circle',{cx:x,cy:y,r:5,fill:'#1658b5'});
+   if(previous&&t-previous.t===86400000)draw('line',{x1:previous.x,x2:x,y1:previous.y,y2:y,stroke:'var(--accent)','stroke-width':3});
+   const circle=draw('circle',{cx:x,cy:y,r:5,fill:'var(--accent)'});
    const title=document.createElementNS(svg.namespaceURI,'title');
    title.textContent=p.day+' · '+p.stars+' Star';circle.append(title);
    previous={x,y,t}
@@ -90,51 +228,335 @@ function showHistory(card,r,btn){
  const details=node(panel,'details','');node(details,'summary','','逐日数据（缺失日期不连线）');
  for(const p of points)node(details,'p','',p.day+'　'+p.stars.toLocaleString()+' ★');
 }
-let rising=false, selection=[];
-function render(){
- const {rows,time}=historyData[$('date').value], q=$('query').value.trim().toLowerCase(), language=$('lang').value, sort=$('order').value;
- const visible=rows.filter(r=>(!rising||r.delta>0)&&(!language||language===r.language)&&[r.name,r.language,r.description,r.summary,r.insight].join(' ').toLowerCase().includes(q));
- visible.sort((a,b)=>sort==='created'?b.created.localeCompare(a.created):(b[sort]??-Infinity)-(a[sort]??-Infinity)||b.stars-a.stars);
- selection=visible;
- const comparable=rows.filter(r=>r.delta!==null);
- $('overview').textContent=dates.length+' 天快照　/　'+new Set(rows.map(r=>r.language)).size+' 种语言分类　/　'+(comparable.length?comparable.filter(r=>r.delta>0).length+' 个项目增长':'正在建立增长基线');
- $('rising').disabled=!comparable.length;
- $('rising').setAttribute('aria-pressed',String(rising));
- $('download').disabled=!visible.length;
- $('status').textContent='显示 '+visible.length+' / '+rows.length+' 个项目　·　采集于 '+time.replace('T',' ')+(rows.every(r=>r.delta===null)?'　·　暂无昨日可比数据':'');
- const list=$('rows'); list.replaceChildren();
- if(!visible.length)node(list,'p','num','没有匹配的项目，试试重置筛选。').style.padding='30px';
- const max=Math.max(...rows.map(r=>r.stars));
- visible.forEach((r,i)=>{
-  const card=node(list,'article','');node(card,'span','rank',String(i+1).padStart(2,'0'));
-  const info=node(card,'div','desc'), link=node(info,'a','',r.name+' ↗');
-  link.href='https://github.com/'+r.name;link.target='_blank';link.rel='noopener noreferrer';
-  node(info,'p','',r.summary||r.description||'暂无简介');
-  if(r.insight){
-   const more=node(info,'details','');
-   node(more,'summary','','AI 解读 · 基于 README');
-   node(more,'p','',r.insight);
-   const source=node(more,'a','chartBtn','核对 README ↗');
-   source.href=link.href+'#readme';source.target='_blank';source.rel='noopener noreferrer';
-  }
-  node(info,'small','',r.created+' 创建');
-  const btn=node(info,'button','chartBtn','查看走势');
-  btn.setAttribute('aria-expanded','false');
-  btn.onclick=()=>{showHistory(card,r,btn);btn.textContent=card.querySelector('.chart')?'收起走势':'查看走势'};
-  node(card,'div','lang',r.language);
-  const count=node(card,'div','num stars',r.stars.toLocaleString('en-US'));count.dataset.label='★ ';
-  node(node(count,'div','bar'),'div','').style.width=(100*r.stars/max)+'%';
-  const change=node(card,'div','num'+(r.delta>0?' positive':''),r.delta===null?'—':(r.delta>0?'+':'')+r.delta.toLocaleString('en-US'));change.dataset.label='净增 ';
- })
-}
-$('date').onchange=()=>{rising=false;chooseDate()};
-$('rising').onclick=()=>{rising=!rising;render()};
-$('download').onclick=()=>{
- const blob=new Blob([JSON.stringify({time:historyData[$('date').value].time,rows:selection},null,2)],{type:'application/json'});
- const a=document.createElement('a');a.href=URL.createObjectURL(blob);
- a.download='star-radar-'+$('date').value+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+
+const $ = id => document.getElementById(id);
+const dates = Object.keys(historyData).sort().reverse();
+const icons = {
+  compass:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0 M16 8l-2.5 5.5L8 16l2.5-5.5Z',
+  spark:'M10 3Q10 12 2 12Q10 12 10 21Q10 12 18 12Q10 12 10 3ZM19 2v6m-3-3h6',
+  paper:'M5 18V4h16v15a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7h2M9 8h8M9 12h8M9 16h5',
+  bookmark:'M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z',
+  github:'M9 22v-4q-4 1-5-2l-1-1m12 7v-4q0-1-.8-2c6-.5 7-4 7-7q0-2-2-4 .6-2 0-4-2 0-4 2-3-1-6 0-2-2-4-2-.6 2 0 4-2 2-2 4c0 3 1 6.5 7 7q-1 1-1.2 2',
+  moon:'M21 14a9.5 9.5 0 0 1-11-11 9.5 9.5 0 1 0 11 11Z',
+  sun:'M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0 M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2',
+  search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6',
+  calendar:'M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM7 3v4m10-4v4M3 10h18M7 15h3',
+  code:'M7 7l-5 5 5 5M17 7l5 5-5 5M14 4l-4 16',
+  sort:'M4 6h11M4 11h8M4 16h5M18 7v13l-3-3m3 3 3-3',
+  rise:'M2 17l7-7 4 4 9-9m-7 0h7v7',
+  download:'M12 3v12m-5-5 5 5 5-5M3 15v5h18v-5',
+  list:'M8 6h13M8 12h13M8 18h13M3 6h1M3 12h1M3 18h1',
+  grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
+  reset:'M4 10a8 8 0 1 1 1 7M4 4v6h6',
+  external:'M6 18L18 6M7 6h11v11',
+  star:'M12 2l3.2 6.4 7.1 1-5.2 5 1.3 7L12 18l-6.4 3.4 1.3-7-5.2-5 7.1-1z',
+  chart:'M3 3v18h18M7 16v-4m5 4V6m5 10V9'
 };
+function icon(name){
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('class','icon');
+  svg.setAttribute('viewBox','0 0 24 24');
+  svg.setAttribute('aria-hidden','true');
+  const path=document.createElementNS(svg.namespaceURI,'path');
+  for(const [key,val] of Object.entries({d:icons[name],fill:'none',stroke:'currentColor','stroke-width':1.8,'stroke-linecap':'round','stroke-linejoin':'round'}))path.setAttribute(key,val);
+  svg.append(path);
+  return svg
+}
+document.querySelectorAll('[data-icon]').forEach(el=>el.prepend(icon(el.dataset.icon)));
+function node(parent,tag,cls='',text=''){
+  const el=document.createElement(tag);
+  el.className=cls;
+  el.textContent=text;
+  parent.append(el);
+  return el
+}
+function link(parent,cls,url,text){
+  const el=node(parent,'a',cls,text);
+  el.target='_blank';el.rel='noopener noreferrer';el.href=url;
+  return el
+}
+function button(parent,cls,name,label){
+  const el=node(parent,'button',cls,label);
+  el.prepend(icon(name));
+  return el
+}
+function notice(message){
+  $('toast').textContent=message;
+  clearTimeout(notice.timer);
+  notice.timer=setTimeout(()=>$('toast').textContent='',2800)
+}
+function load(key,fallback){
+  try{return JSON.parse(localStorage.getItem('radar.'+key))??fallback}catch{return fallback}
+}
+function store(key,value){
+  try{localStorage.setItem('radar.'+key,JSON.stringify(value));return true}
+  catch{notice('浏览器无法保存，本次设置只在当前页面生效');return false}
+}
+function theme(dark){
+  document.documentElement.classList.toggle('dark',dark);
+  $('theme').replaceChildren(icon(dark?'sun':'moon'));
+  $('theme').setAttribute('aria-label',$('theme').title=dark?'切换浅色模式':'切换深色模式')
+}
+theme(load('dark',matchMedia('(prefers-color-scheme: dark)').matches));
+$('theme').onclick=()=>{
+  const dark=!document.documentElement.classList.contains('dark');
+  theme(dark);store('dark',dark)
+};
+
+// Generate a deterministic star field and radar on the right of the banner.
+function drawSky(){
+  const canvas=$('sky'),ctx=canvas.getContext('2d');
+  const w=canvas.clientWidth,h=canvas.clientHeight,d=Math.min(devicePixelRatio,2);
+  canvas.width=w*d;canvas.height=h*d;ctx.scale(d,d);
+  let seed=903;
+  const random=()=> (seed=seed*16807%2147483647)/2147483647;
+  const x=w*(w<620?.88:.79),y=h*.56,r=h*.84;
+  const tau=Math.PI*2;
+  function line(ax,ay,bx,by,color){
+    ctx.strokeStyle=color;ctx.beginPath();ctx.moveTo(ax,ay);ctx.lineTo(bx,by);ctx.stroke()
+  }
+  function star(a,b,size){
+    ctx.fillStyle='#dbf6ff';ctx.shadowColor='#80a8ff';ctx.shadowBlur=8;
+    ctx.beginPath();ctx.moveTo(a-size,b);
+    for(let i=0;i<4;i++){
+      const t=(i-1)*tau/4;
+      ctx.quadraticCurveTo(a,b,a+size*Math.cos(t),b+size*Math.sin(t))
+    }
+    ctx.fill();ctx.shadowBlur=0
+  }
+  for(let i=0;i<w*.36;i++){
+    const a=w*random(),b=h*random();
+    ctx.globalAlpha=Math.min(1,a/w*1.25)*random();
+    ctx.fillStyle='white';ctx.fillRect(a,b,1.5,1.5)
+  }
+  ctx.globalAlpha=1;
+  for(let j=0;j<24;j++){
+    ctx.strokeStyle='rgba(146,139,255,'+(0.12+j*.004)+')';
+    ctx.beginPath();ctx.moveTo(w*.25,h+22);
+    ctx.bezierCurveTo(w*.49,h+30-j*5,w*.60,-h*.26+j*10,w*.73,h*.73+j*2);
+    ctx.bezierCurveTo(w*.84,h*1.13,w*.91,h*.01+j*6,w+4,h*.38+j*2);
+    ctx.stroke()
+  }
+  ctx.globalAlpha=w<620?.58:1;
+  ctx.translate(x,y);
+  for(let i=1;i<=6;i++){
+    ctx.strokeStyle=i===3?'#a3d5ff9a':'#b8c2ff47';
+    ctx.beginPath();ctx.arc(0,0,i*r/4,0,tau);ctx.stroke()
+  }
+  for(let i=0;i<120;i++){
+    const t=tau*i/120,dx=Math.cos(t),dy=Math.sin(t);
+    line(dx*r*.75,dy*r*.75,dx*r*(i%5?.77:.805),dy*r*(i%5?.77:.805),'#c0d5ff80');
+    if(i%15===0)line(0,0,dx*r*1.5,dy*r*1.5,'#b2ccff38')
+  }
+  const angle=-.58;
+  const beam=ctx.createConicGradient(angle,0,0);
+  beam.addColorStop(0,'#6dfff000');beam.addColorStop(.83,'#6dfff000');beam.addColorStop(1,'#79faecc9');
+  ctx.fillStyle=beam;ctx.beginPath();ctx.arc(0,0,r*.75,0,tau);ctx.fill();
+  line(0,0,r*.75*Math.cos(angle),r*.75*Math.sin(angle),'#9fffff');
+  for(const [a,b,s] of [[0,0,12],[.37,-.34,8],[-.52,.17,6],[-.29,-.43,4],[.65,.19,4],[-1.2,-.25,7],[1.22,-.45,6],[-1.8,.21,4],[.31,.33,6]])star(a*r,b*r,s);
+  ctx.setTransform(1,0,0,1,0,0)
+}
+new ResizeObserver(drawSky).observe($('sky'));
+
+const rules=[
+  ['创意设计',/3d|blender|video|photo|image|drawing|动画|图像|绘图|设计|渲染|建模/i],
+  ['AI 智能体',/\bagents?\b|skydive|siri|智能体|操作电脑|桌面助手|\bmcp\b/i],
+  ['AI 模型',/\b(ai|llm|gpt|model|models|inference|transformer|ollama)\b|训练|模型|推理/i],
+  ['开发工具',/coding|programming|compiler|framework|sdk|debug|developer|编程|开发|代码|脚本|编译/i],
+  ['系统硬件',/macos|linux|ios|esp32|android|hardware|windows|硬件|设备|驱动/i],
+];
+function classify(row){
+  const text=[row.name,row.summary,row.description].join(' ');
+  return rules.find(([,pattern])=>pattern.test(text))?.[0]||'其他'
+}
+const colors={Python:'#3776ab',Rust:'#da7646',JavaScript:'#efc42a',TypeScript:'#3686d1',HTML:'#eb6742',Go:'#16a9bd',C:'#8091a6','C++':'#dc5482',Java:'#bd6229',Swift:'#f55d35',Kotlin:'#9272ed',PowerShell:'#427fc4'};
+const latest=new Map();
+for(const date of dates){
+  $('date').add(new Option(date,date));
+  for(const r of historyData[date].rows){
+    r.asOf=date;r.category=classify(r);
+    if(!latest.has(r.id))latest.set(r.id,r)
+  }
+}
+const bookmarks=new Map();
+for(const row of load('saved',[])){
+  if(Number.isInteger(row?.id)&&/^[\w-]+\/[\w.-]+$/.test(row.name))bookmarks.set(row.id,latest.get(row.id)||row)
+}
+if(bookmarks.size)store('saved',[...bookmarks.values()]);
+let tab,category='',rising=false,grid=load('grid',false),selection=[];
+function markState(el,r){
+  const marked=bookmarks.has(r.id);
+  el.setAttribute('aria-pressed',String(marked));
+  el.setAttribute('aria-label',el.title=(marked?'取消收藏 ':'收藏 ')+r.name)
+}
+function toggleMark(el,r){
+  const removing=bookmarks.has(r.id);
+  if(removing)bookmarks.delete(r.id);
+  else bookmarks.set(r.id,latest.get(r.id)||r);
+  if(store('saved',[...bookmarks.values()]))notice(removing?'已取消收藏':'已收藏到当前浏览器');
+  markState(el,r);$('count').textContent=bookmarks.size;
+  if(tab==='saved'){
+    const selected=$('lang').value;
+    languages();
+    if(dataset().some(r=>r.language===selected))$('lang').value=selected;
+    render()
+  }
+}
+function project(row,i,list){
+  const card=node(list,'article','projectRow');
+  node(card,'span','rank'+(i<3?' top3':''),String(i+1).padStart(2,'0'));
+  const info=node(card,'div','desc');
+  const url='https://github.com/'+row.name;
+  const title=link(info,'projectName',url);
+  const [owner,repo]=row.name.split('/');
+  const name=node(title,'span');
+  node(name,'span','owner',owner+' / ');
+  name.append(repo);title.append(icon('external'));
+  node(info,'p','',row.summary||row.description||'暂无简介');
+  const meta=node(info,'div','meta');
+  node(meta,'span','tag',row.category);
+  node(meta,'span','',tab==='saved'?'最后上榜 '+row.asOf:row.created+' 创建');
+  const trend=button(meta,'','chart','走势');
+  trend.setAttribute('aria-expanded','false');
+  trend.onclick=()=>showHistory(card,row,trend);
+  let reveal;
+  if(row.insight){
+    const more=button(meta,'insight','spark','AI 解读');
+    more.setAttribute('aria-expanded','false');
+    more.onclick=()=>{
+      const open=card.querySelector('.analysis');
+      more.setAttribute('aria-expanded',String(!open));
+      if(open){open.remove();return}
+      const panel=node(card,'div','analysis',row.insight);
+      link(panel,'',url+'#readme','核对 README ↗')
+    };
+    if(tab==='insights')reveal=more
+  }
+  const language=node(card,'span','language',row.language);
+  const dot=document.createElement('i');dot.className='dot';
+  dot.style.background=colors[row.language]||'#9098ae';language.prepend(dot);
+  node(card,'span','stars metric',row.stars.toLocaleString('en-US')).prepend(icon('star'));
+  const delta=row.delta;
+  const change=node(card,'span','metric change '+(delta>0?'pos':delta<0?'neg':''),
+    delta==null?'—':(delta>0?'+':'')+delta.toLocaleString('en-US'));
+  change.title=delta==null?'缺少前一日记录':'与前一日相比';
+  const mark=button(card,'mark','bookmark','');
+  markState(mark,row);
+  mark.onclick=()=>toggleMark(mark,row)
+  if(reveal)reveal.click()
+}
+function newsItem(item,list){
+  const a=link(list,'newsItem',item.url,'');
+  const top=node(a,'div','newsTop');
+  node(top,'strong','',item.source);
+  node(top,'time','',item.date.slice(0,10));
+  top.append(icon('external'));
+  node(a,'h2','',item.zh||item.title);
+  if(item.zh)node(a,'p','',item.title)
+}
+function dataset(){
+  if(tab==='news')return headlines;
+  if(tab==='saved')return [...bookmarks.values()];
+  const rows=historyData[$('date').value].rows;
+  return tab==='insights'?rows.filter(row=>row.insight):rows
+}
+function render(){
+  const articles=tab==='news',items=dataset();
+  const q=$('query').value.trim().toLowerCase(),lang=$('lang').value,sort=$('order').value;
+  const comparable=items.some(r=>r.delta!=null);
+  if(!comparable)rising=false;
+  $('rising').disabled=!comparable;
+  $('rising').setAttribute('aria-pressed',String(rising));
+  $('rising').title=comparable?'仅显示昨日净增大于零的项目':'连续两天上榜后可筛选增长';
+  const tags=articles?items.map(a=>a.source):items.map(r=>r.category);
+  const categories=articles?[...new Set(tags)]:[...rules.map(([tag])=>tag),'其他'].filter(t=>tags.includes(t));
+  if(!categories.includes(category))category='';
+  $('categories').replaceChildren();
+  for(const tag of ['',...categories]){
+    const btn=node($('categories'),'button','',tag||'全部');
+    btn.setAttribute('aria-pressed',String(category===tag));
+    btn.onclick=()=>{category=tag;render();$('categories').querySelector('[aria-pressed=true]').focus({preventScroll:true})}
+  }
+  const visible=items.filter(r=>{
+    const fields=articles?[r.title,r.zh,r.source]:[r.name,r.summary,r.description,r.insight,r.language,r.category];
+    return (!category||category===(articles?r.source:r.category))&&
+      (articles||((!lang||lang===r.language)&&(!rising||r.delta>0)))&&
+      fields.join(' ').toLowerCase().includes(q)
+  });
+  if(!articles)visible.sort((a,b)=>sort==='created'?b.created.localeCompare(a.created):
+    (b[sort]??-Infinity)-(a[sort]??-Infinity)||b.stars-a.stars);
+  selection=visible;
+  $('count').textContent=bookmarks.size;
+  $('board').className=articles?'news':grid?'grid':'';
+  $('columns').hidden=articles||grid;
+  $('listMode').setAttribute('aria-pressed',String(!grid));
+  $('gridMode').setAttribute('aria-pressed',String(grid));
+  $('download').disabled=!visible.length;
+  const time=historyData[$('date').value].time;
+  $('stamp').textContent=(tab==='saved'?'榜单更新 ':articles?'榜单更新 ':'榜单采集 ')+time.slice(0,16).replace('T',' ')+'  北京时间';
+  $('status').textContent='显示 '+visible.length+' / '+items.length+(articles?' 条资讯': ' 个项目')+
+    (!articles&&items.length&&!comparable?' · 暂无昨日可比数据':'');
+  $('hint').textContent=articles?'查看来源发布的原文。每个来源最多保留 8 条，来源更新失败时保留旧条目。':
+    tab==='saved'?'收藏仅保存在此浏览器。离榜后显示最后一次记录，清除浏览器数据会删除收藏。':
+    '净增按相邻两天的快照计算，缺少记录时显示「—」。分类由关键词匹配，项目功能请以原仓库为准。';
+  const list=$('rows');list.replaceChildren();
+  if(!visible.length)node(list,'div','empty',items.length?'没有匹配的结果，试试重置筛选。':
+    tab==='saved'?'还没有收藏。在发现项目中点击书签即可保存。':articles?'暂无资讯，请稍后查看。':'当日暂无解读，试试其他日期。');
+  visible.forEach((r,i)=>articles?newsItem(r,list):project(r,i,list))
+}
+function languages(){
+  const options=[...new Set(dataset().map(r=>r.language).filter(Boolean))].sort();
+  $('lang').replaceChildren(new Option('全部语言',''));
+  for(const l of options)$('lang').add(new Option(l,l))
+}
+function reset(){
+  category='';rising=false;$('query').value='';$('order').value='stars';$('date').value=dates[0];
+  languages();render()
+}
+function navigate(){
+  const pages={
+    explore:['GitHub 新项目榜','近 7 个 UTC 自然日创建的公开仓库，按 Star 总数选取前 30 名。'],
+    insights:['AI 项目解读','从 README 了解使用场景、上手门槛和项目局限。'],
+    saved:['我的收藏','随时回看收藏的仓库，数据更新至项目最后一次上榜。'],
+    news:['AI 资讯','来自 OpenAI、Google AI 和 GitHub 的官方消息，按发布时间排列。']
+  };
+  const hash=location.hash.slice(1);
+  tab=Object.hasOwn(pages,hash)?hash:'explore';
+  const news=tab==='news';
+  for(const a of document.querySelectorAll('nav a')){
+    if(a.hash==='#'+tab)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')
+  }
+  $('heading').textContent=pages[tab][0];$('sub').textContent=pages[tab][1];
+  document.title=pages[tab][0]+' · Star Radar';
+  $('date').parentElement.hidden=news||tab==='saved';
+  for(const id of ['lang','order'])$(id).parentElement.hidden=news;
+  $('rising').hidden=news;document.querySelector('.view').hidden=news;
+  $('query').placeholder=news?'搜索标题或来源':'搜索项目名称、作者或关键词';
+  document.querySelector('.filters').classList.toggle('articles',news);
+  reset()
+}
+$('date').onchange=()=>{languages();rising=false;render()};
+$('rising').onclick=()=>{rising=!rising;render()};
 $('query').oninput=$('lang').onchange=$('order').onchange=render;
-$('reset').onclick=()=>{rising=false;$('date').value=dates[0];$('query').value='';$('order').value='stars';chooseDate()};
-chooseDate();
-</script></html>
+$('reset').onclick=reset;
+for(const id of ['listMode','gridMode'])$(id).onclick=()=>{
+  grid=id==='gridMode';store('grid',grid);render()
+};
+$('download').onclick=()=>{
+  const output={time:historyData[$('date').value].time,rows:selection};
+  const blob=new Blob([JSON.stringify(output,null,2)],{type:'application/json'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);a.download='star-radar-'+tab+'-'+$('date').value+'.json';
+  a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+};
+window.addEventListener('keydown',event=>{
+  if(event.key==='/'&&!event.ctrlKey&&!event.metaKey&&!event.altKey&&document.activeElement!==$('query')){
+    event.preventDefault();$('query').focus()
+  }
+});
+window.addEventListener('hashchange',navigate);
+navigate();
+
+</script>
+</body>
+</html>

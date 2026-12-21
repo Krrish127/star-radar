@@ -1,0 +1,41 @@
+// 只显示选中日期及以前的快照。中途未上榜时不连接两个数据点。
+function showHistory(card,r,btn){
+ const old=card.querySelector('.chart');
+ btn.setAttribute('aria-expanded',String(!old));
+ if(old){old.remove();return}
+ const panel=node(card,'div','chart');
+ const points=dates.filter(d=>d<=r.asOf).reverse().map(d=>({
+   day:d, stars:historyData[d].rows.find(row=>row.id===r.id)?.stars
+ })).filter(p=>p.stars!==undefined);
+ const first=points[0],last=points[points.length-1],diff=last.stars-first.stars;
+ node(panel,'strong','',points.length+' 次记录 · '+(points.length===1?'首次记录 '+first.stars.toLocaleString()+' Star':'观测期净变化 '+(diff>0?'+':'')+diff.toLocaleString()));
+ if(points.length===1){
+   node(panel,'p','','只有一次上榜记录，暂时无法绘制曲线。');
+   return
+ }
+ const counts=points.map(p=>p.stars),low=Math.min(...counts),high=Math.max(...counts);
+ const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+ svg.setAttribute('viewBox','0 0 620 145');
+ svg.setAttribute('role','img');svg.setAttribute('aria-label','Star 走势，最低 '+low+'，最高 '+high);
+ panel.append(svg);
+ function draw(tag,attrs){
+   const el=document.createElementNS(svg.namespaceURI,tag);
+   for(const [k,v] of Object.entries(attrs))el.setAttribute(k,v);
+   svg.append(el);return el
+ }
+ for(const y of [20,72,124])draw('line',{x1:12,x2:607,y1:y,y2:y,stroke:'var(--line)'});
+ let previous;
+ for(const p of points){
+   const t=Date.parse(p.day),x=12+595*(t-Date.parse(first.day))/(Date.parse(last.day)-Date.parse(first.day));
+   const y=low===high?72:124-104*(p.stars-low)/(high-low);
+   if(previous&&t-previous.t===86400000)draw('line',{x1:previous.x,x2:x,y1:previous.y,y2:y,stroke:'var(--accent)','stroke-width':3});
+   const circle=draw('circle',{cx:x,cy:y,r:5,fill:'var(--accent)'});
+   const title=document.createElementNS(svg.namespaceURI,'title');
+   title.textContent=p.day+' · '+p.stars+' Star';circle.append(title);
+   previous={x,y,t}
+ }
+ const labels=node(panel,'div','labels');
+ for(const p of [first,last])node(labels,'span','',p.day+' · '+p.stars.toLocaleString()+' ★');
+ const details=node(panel,'details','');node(details,'summary','','逐日数据（缺失日期不连线）');
+ for(const p of points)node(details,'p','',p.day+'　'+p.stars.toLocaleString()+' ★');
+}
