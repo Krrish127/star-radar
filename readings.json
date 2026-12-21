@@ -1,0 +1,32 @@
+{
+  "https://openai.com/index/introducing-gpt-live-1-2": {
+    "topic": "多模态",
+    "event": "GPT-Live-1.2 能一边听你说话，一边看摄像头或共享屏幕里的变化，同时给出口头指导。摄像头由用户主动开启。",
+    "impact": "做远程教学时，用户可以在操作中随时追问。能看懂画面和能直接操作设备是两种不同的能力。",
+    "action": "用一段不含隐私的界面演示，测试中途换页面、打断和纠错时，助手能否跟上。"
+  },
+  "https://openai.com/index/human-oversight-of-ai-research": {
+    "topic": "安全治理",
+    "event": "OpenAI 让研究人员回顾近期的智能体会话，测试他们能否说清智能体在实验设计中做过的决定。",
+    "impact": "智能体选择的数据和对照组会改变实验结论。只检查最终报告，容易漏掉这些选择。这项研究来自 OpenAI 内部，不能直接代表所有团队。",
+    "action": "下次交给智能体做分析时，让它列出三个关键决定、备选方案和依据。试着独立复述其中一个。"
+  },
+  "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/": {
+    "topic": "开发工具",
+    "event": "GitHub 分享了用评估测试改进 Copilot 表现的方法。可以把常见编程任务和验收条件保存下来，重复测试。",
+    "impact": "改了提示词之后，同一批任务能帮你看出哪些问题真的修好了，以及哪些原本能通过的场景出现了退步。",
+    "action": "用新闻采集器做练习，准备重复链接、日期缺失和断网三组输入，改代码前后各跑一次。"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/": {
+    "topic": "智能体",
+    "event": "Google 在 Flow 中预览了能规划分镜、剪辑和安排配乐的创作智能体。首批体验面向符合条件的桌面端 Google AI Ultra 用户。",
+    "impact": "创作者可以把多镜头草稿交给工具，再集中修改叙事节奏。预览演示很难反映反复修改的成本。",
+    "action": "拿同一段脚本做两版分镜，记录角色连续性出错的次数，以及每次修正需要多少步。"
+  },
+  "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-更新": {
+    "topic": "模型发布",
+    "event": "DeepSeek 更新了 V4.1 Flash，重点改进连续操作电脑的能力。官方说明 deepseek-flash 的调用方式和价格保持不变。",
+    "impact": "同一个模型名也可能指向新版本。接入它的应用即使没改代码，执行多步任务时的表现也可能变化。",
+    "action": "选几条过去失败的任务，在不含敏感数据的测试环境中重跑，比较完成率和需要人工接手的次数。"
+  }
+}

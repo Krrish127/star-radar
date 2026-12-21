@@ -336,3 +336,34 @@ dd{margin:0}
  #noteStages{gap:6px}#noteStages button{padding:9px 5px;font-size:13px}
  .studyLine small{font-size:11px}
 }
+
+/* Weekly news reader */
+.issue{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:24px 0 14px;scroll-margin:20px}
+.issue h2{font-size:21px;margin:0}
+.issue span,#reading small,#delayed{color:var(--muted);font-size:13px}
+.issue button,.original{margin-left:auto;font-weight:600;color:var(--accent)}
+#stories{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);border:1px solid var(--line);background:var(--surface);border-radius:18px;overflow:hidden}
+#topics{display:flex;flex-direction:column;gap:5px;padding:14px;background:var(--soft);border-right:1px solid var(--line)}
+#topics button{flex:1;display:flex;align-items:baseline;gap:13px;text-align:left;justify-content:flex-start;padding:14px;white-space:normal;overflow-wrap:anywhere;border-radius:10px;font-size:15px;font-weight:550}
+#topics b{font-size:13px;color:var(--muted)}
+#topics button:hover{color:var(--accent)}
+#topics button[aria-pressed=true],#topics button[aria-pressed=true] b{color:var(--accent);background:var(--tint)}
+#reading{padding:25px 30px;overflow-wrap:anywhere;line-height:1.75}
+#reading h3{font-size:21px;line-height:1.45;margin:13px 0 10px}
+#reading h4{font-size:14px;margin:12px 0 2px}
+#reading p{margin:0}
+.practice{display:flex;gap:12px;padding:12px 15px;background:var(--soft);border-radius:10px;margin:15px 0}
+.practice strong{color:var(--green);flex:none}
+.original{width:fit-content;margin:0}
+.original .icon{width:15px;height:15px}
+@media(max-width:760px){
+ .issue{gap:5px 10px;margin:18px 0 12px}.issue h2{font-size:18px}
+ .issue:first-child span{order:3;width:100%}
+ #stories{grid-template-columns:1fr}
+ #topics{padding:8px;gap:1px;border-right:none;border-bottom:1px solid var(--line)}
+ #topics button{padding:9px;gap:8px;font-size:14px}
+ #topics button span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+ #reading{padding:16px}#reading h3{font-size:18px}
+ .practice{display:block}.practice strong{display:block}
+ .newsTop{flex-wrap:wrap;font-size:12px}
+}

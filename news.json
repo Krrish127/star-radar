@@ -1,128 +1,386 @@
-[
-  {
-    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-    "source": "Google AI",
-    "date": "2026-12-19T00:00+08:00"
-  },
-  {
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "url": "https://openai.com/index/human-oversight-of-ai-research",
-    "source": "OpenAI",
-    "date": "2026-12-18T19:30+08:00"
-  },
-  {
-    "title": "How we built Intelligent UI in ChatGPT",
-    "url": "https://openai.com/index/how-we-built-intelligent-ui",
-    "source": "OpenAI",
-    "date": "2026-12-18T16:00+08:00"
-  },
-  {
-    "title": "Introducing GPT-Live-1.2 with full-duplex video",
-    "url": "https://openai.com/index/introducing-gpt-live-1-2",
-    "source": "OpenAI",
-    "date": "2026-12-18T16:00+08:00"
-  },
-  {
-    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-    "source": "OpenAI",
-    "date": "2026-12-18T08:00+08:00"
-  },
-  {
-    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-    "url": "https://openai.com/business/customer-stories/qodo",
-    "source": "OpenAI",
-    "date": "2026-12-18T08:00+08:00"
-  },
-  {
-    "title": "Market beyond your means",
-    "url": "https://openai.com/index/market-beyond-your-means",
-    "source": "OpenAI",
-    "date": "2026-12-18T08:00+08:00"
-  },
-  {
-    "title": "From better models to faster inference with Etched",
-    "url": "https://openai.com/index/faster-inference-with-etched",
-    "source": "OpenAI",
-    "date": "2026-12-18T08:00+08:00"
-  },
-  {
-    "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-    "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-    "source": "GitHub",
-    "date": "2026-12-18T07:34+08:00"
-  },
-  {
-    "title": "Global post-election report",
-    "url": "https://openai.com/index/global-post-election-report",
-    "source": "OpenAI",
-    "date": "2026-12-18T01:00+08:00"
-  },
-  {
-    "title": "Introducing EmbeddingGemma for Biomedicine",
-    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "source": "Google AI",
-    "date": "2026-12-18T01:00+08:00"
-  },
-  {
-    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-    "source": "Google AI",
-    "date": "2026-12-18T01:00+08:00"
-  },
-  {
-    "title": "What artists taught us about creative tools in 2026",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-    "source": "Google AI",
-    "date": "2026-12-17T22:00+08:00"
-  },
-  {
-    "title": "How to use evals to make GitHub Copilot more effective",
-    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-    "source": "GitHub",
-    "date": "2026-12-17T01:31+08:00"
-  },
-  {
-    "title": "Advancing frontier cyber defense with Gemini Titanium",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "source": "Google AI",
-    "date": "2026-12-17T00:00+08:00"
-  },
-  {
-    "title": "A more helpful creative agent in Google Flow",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-    "source": "Google AI",
-    "date": "2026-12-16T02:00+08:00"
-  },
-  {
-    "title": "How Gemini 4 is helping scientists accelerate their research",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-    "source": "Google AI",
-    "date": "2026-12-16T01:30+08:00"
-  },
-  {
-    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-    "source": "GitHub",
-    "date": "2026-12-16T00:00+08:00"
-  },
-  {
-    "title": "How scientists really use AI, according to new data",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-    "source": "Google AI",
-    "date": "2026-12-15T23:00+08:00"
-  },
-  {
-    "title": "Creative coding from algoraves to quantum computing",
-    "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-    "source": "GitHub",
-    "date": "2026-12-10T02:29+08:00"
-  },
-  {
-    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-    "source": "GitHub",
-    "date": "2026-12-08T00:54+08:00"
-  }
-]
+{
+  "checked": "2026-12-21T16:58+08:00",
+  "failed": [
+    "arXiv"
+  ],
+  "articles": [
+    {
+      "title": "中国银联启动智能体支付开放合作计划，APOP 框架进入商业落地阶段",
+      "url": "https://www.ithome.com/1/045/177.htm",
+      "source": "IT之家",
+      "date": "2026-12-21T16:45+08:00"
+    },
+    {
+      "title": "ChatGPT 订阅忠诚计划曝光，取消将失去奖励",
+      "url": "https://www.ithome.com/1/045/165.htm",
+      "source": "IT之家",
+      "date": "2026-12-21T16:06+08:00"
+    },
+    {
+      "title": "美媒民调：71% 美国人担心 AI 明年引发重大危机，68% 认为政府监管不足",
+      "url": "https://www.ithome.com/1/045/160.htm",
+      "source": "IT之家",
+      "date": "2026-12-21T15:54+08:00"
+    },
+    {
+      "title": "首款“纯血豆包车型”来了：赛力斯赛豆科技 AIVA ME7 开启预订，预售价 25-35 万元",
+      "url": "https://www.ithome.com/1/045/159.htm",
+      "source": "IT之家",
+      "date": "2026-12-21T15:53+08:00"
+    },
+    {
+      "title": "“纯血豆包汽车”AIVA ME7 官宣座舱拥有游戏专属位，可放下 PS5 游戏机和手柄配件",
+      "url": "https://www.ithome.com/1/045/157.htm",
+      "source": "IT之家",
+      "date": "2026-12-21T15:49+08:00"
+    },
+    {
+      "title": "英伟达开源电脑操作智能体框架 NOCA：从模型外部限制 AI 权限",
+      "url": "https://www.ithome.com/1/045/055.htm",
+      "source": "IT之家",
+      "date": "2026-12-21T15:14+08:00"
+    },
+    {
+      "title": "曝 OpenAI 为三星 Galaxy 手机开发 Hey ChatGPT 语音唤醒功能，将与多款原生应用深度整合",
+      "url": "https://www.ithome.com/1/045/036.htm",
+      "source": "IT之家",
+      "date": "2026-12-21T14:44+08:00"
+    },
+    {
+      "title": "打通比价 / 下单 / 履约全流程：美团推出全新“小美”App，同步上线“AI 钱包”功能",
+      "url": "https://www.ithome.com/1/044/998.htm",
+      "source": "IT之家",
+      "date": "2026-12-21T13:40+08:00"
+    },
+    {
+      "title": "玩家耗时三年打造《荒野大镖客：救赎》高清重制 Mod：4K 材质、动态天气、AI 新增剧情对话",
+      "url": "https://www.ithome.com/1/044/992.htm",
+      "source": "IT之家",
+      "date": "2026-12-21T13:02+08:00"
+    },
+    {
+      "title": "两款 PS1 老游戏悄然现身 Steam：原开发商不见踪影，玩家质疑有人用 AI 重编译制作",
+      "url": "https://www.ithome.com/1/044/985.htm",
+      "source": "IT之家",
+      "date": "2026-12-21T12:08+08:00"
+    },
+    {
+      "title": "Anthropic 旗下 Bun 1.5 发布：新增提前编译，Claude Code 内存和 CPU 占用均大降 40%",
+      "url": "https://www.ithome.com/1/044/931.htm",
+      "source": "IT之家",
+      "date": "2026-12-21T11:14+08:00"
+    },
+    {
+      "title": "耗时 5 年开发的赛车游戏被人用 ChatGPT 花 20 分钟仿制，一独立开发者宣布退出游戏行业",
+      "url": "https://www.ithome.com/1/044/927.htm",
+      "source": "IT之家",
+      "date": "2026-12-21T11:02+08:00"
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch",
+      "date": "2026-12-21T09:00+08:00"
+    },
+    {
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch",
+      "date": "2026-12-21T05:48+08:00"
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch",
+      "date": "2026-12-21T05:05+08:00"
+    },
+    {
+      "title": "通义千问编程工具 Qwen Code v0.30.9 发布",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+      "source": "Qwen Code",
+      "date": "2026-12-21T02:54+08:00"
+    },
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch",
+      "date": "2026-12-21T01:26+08:00"
+    },
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch",
+      "date": "2026-12-21T00:10+08:00"
+    },
+    {
+      "title": "通义千问编程工具 Qwen Code v0.30.8 发布",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8",
+      "source": "Qwen Code",
+      "date": "2026-12-20T07:28+08:00"
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch",
+      "date": "2026-12-20T04:43+08:00"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
+      "date": "2026-12-20T04:05+08:00"
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch",
+      "date": "2026-12-19T07:43+08:00"
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch",
+      "date": "2026-12-19T06:19+08:00"
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch",
+      "date": "2026-12-19T04:48+08:00"
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "date": "2026-12-19T00:00+08:00"
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch",
+      "date": "2026-12-19T00:00+08:00"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "date": "2026-12-18T19:30+08:00"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "date": "2026-12-18T16:00+08:00"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "date": "2026-12-18T16:00+08:00"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "date": "2026-12-18T09:32+08:00"
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI",
+      "date": "2026-12-18T08:00+08:00"
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI",
+      "date": "2026-12-18T08:00+08:00"
+    },
+    {
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "date": "2026-12-18T08:00+08:00"
+    },
+    {
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
+      "date": "2026-12-18T08:00+08:00"
+    },
+    {
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "source": "GitHub",
+      "date": "2026-12-18T07:34+08:00"
+    },
+    {
+      "title": "通义千问编程工具 Qwen Code v0.30.6 发布",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6",
+      "source": "Qwen Code",
+      "date": "2026-12-18T01:30+08:00"
+    },
+    {
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI",
+      "date": "2026-12-18T01:00+08:00"
+    },
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI",
+      "date": "2026-12-18T01:00+08:00"
+    },
+    {
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source": "Google AI",
+      "date": "2026-12-18T01:00+08:00"
+    },
+    {
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "source": "Google AI",
+      "date": "2026-12-17T22:00+08:00"
+    },
+    {
+      "title": "通义千问编程工具 Qwen Code v0.30.5 发布",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5",
+      "source": "Qwen Code",
+      "date": "2026-12-17T09:19+08:00"
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI",
+      "date": "2026-12-17T08:00+08:00"
+    },
+    {
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "source": "GitHub",
+      "date": "2026-12-17T01:31+08:00"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google AI",
+      "date": "2026-12-17T00:00+08:00"
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI",
+      "date": "2026-12-16T08:00+08:00"
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "OpenAI",
+      "date": "2026-12-16T08:00+08:00"
+    },
+    {
+      "title": "通义千问编程工具 Qwen Code v0.30.3 发布",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.3",
+      "source": "Qwen Code",
+      "date": "2026-12-16T03:20+08:00"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "date": "2026-12-16T02:00+08:00"
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI",
+      "date": "2026-12-16T02:00+08:00"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI",
+      "date": "2026-12-16T01:30+08:00"
+    },
+    {
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "source": "GitHub",
+      "date": "2026-12-16T00:00+08:00"
+    },
+    {
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI",
+      "date": "2026-12-15T23:00+08:00"
+    },
+    {
+      "title": "通义千问编程工具 Qwen Code v0.30.2 发布",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.2",
+      "source": "Qwen Code",
+      "date": "2026-12-15T22:28+08:00"
+    },
+    {
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google AI",
+      "date": "2026-12-15T22:00+08:00"
+    },
+    {
+      "title": "通义千问编程工具 Qwen Code v0.30.1 发布",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.1",
+      "source": "Qwen Code",
+      "date": "2026-12-15T13:10+08:00"
+    },
+    {
+      "title": "通义千问编程工具 Qwen Code v0.30.0 发布",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+      "source": "Qwen Code",
+      "date": "2026-12-14T02:52+08:00"
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash-1214 更新",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-更新",
+      "source": "DeepSeek",
+      "date": "2026-12-14T00:00+08:00"
+    },
+    {
+      "title": "通义千问编程工具 Qwen Code v0.29.10 发布",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10",
+      "source": "Qwen Code",
+      "date": "2026-12-12T13:17+08:00"
+    },
+    {
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google AI",
+      "date": "2026-12-11T01:00+08:00"
+    },
+    {
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "source": "Google AI",
+      "date": "2026-12-11T01:00+08:00"
+    },
+    {
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "source": "Google AI",
+      "date": "2026-12-11T01:00+08:00"
+    },
+    {
+      "title": "Creative coding from algoraves to quantum computing",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "source": "GitHub",
+      "date": "2026-12-10T02:29+08:00"
+    },
+    {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source": "GitHub",
+      "date": "2026-12-08T00:54+08:00"
+    }
+  ]
+}

@@ -23,6 +23,15 @@ python3 -m unittest -v         # 离线测试
 - 昨日净增按仓库 ID 匹配，等于当日快照的 Star 数减去前一天的 Star 数，采集间隔不一定恰好 24 小时。缺记录时显示「—」，不会用零代替。
 - 只记录入榜时的数字。超出七天窗口或跌出前 30 名后不再采集该项目。走势按日历时间绘制，缺失日期不连线。
 
+## AI 资讯如何更新
+
+网站是静态 HTML。访客打开页面、搜索和筛选都在浏览器本地完成。每日 GitHub Actions 在公开仓库的标准 Ubuntu 运行器上执行 Python 标准库脚本，使用公开数据和 GitHub 自带的发布权限。无需 Codex 额度、个人电脑、模型密钥或付费推理接口。OpenAI 在这里是公开新闻订阅源。可选的 Ollama 功能仅在手动传入模型参数时运行。
+
+- [news.py](news.py) 每次从 OpenAI、Google AI、GitHub、DeepSeek、Qwen Code、IT之家、TechCrunch 与 arXiv 各取最多 12 条近期动态。IT之家按 AI 关键词过滤，Qwen Code 仅取正式版，arXiv 仅取新论文。媒体标题和预印本均需自行查证。
+- [news.json](news.json) 记录北京时间、失败来源和近 14 个自然日的标题及原文链接。来源失败时沿用窗口内的旧记录。DeepSeek 日志只有发布日期。页面时间表示采集检查时间。
+- [digest.py](digest.py) 每次构建都按快照时间选取上一个完整的周一至周日，周一自动换期。优先收录已有解读的文章，兼顾主题、来源和发布类消息，标题去重，每个来源最多两条，全期最多五条。文章不足时按实际数量展示。
+- 自动精选只提供原题和按主题匹配的中文阅读问题与练习。中文标题由 [headlines.json](headlines.json) 补充，专题解读由 [readings.json](readings.json) 单独维护，按原文链接匹配。两者都可留空，周报照常生成。
+
 ## 自动更新与测试
 
 [每日工作流](.github/workflows/daily.yml) 计划在北京时间每天 08:17 执行，实际时间可能延迟。它在默认分支运行测试，获取榜单并提交 history、news.json 和 index.html 的变化。需要允许 GitHub Actions 运行且允许工作流写入默认分支。也可以在 Actions → Refresh Star Radar → Run workflow 手动运行。采集成功后，同一次工作流会把 index.html 发布到 GitHub Pages。刷新在线榜单即可查看，本机旧副本不会自动同步。推送 index.html 或更改每日工作流也会触发部署，不重复采集。
@@ -51,7 +60,7 @@ python3 tracker.py --offline --readme-model MODEL --limit 5
 
 - **发现项目** 支持列表、卡片、主题分类和深浅配色。按 `/` 聚焦搜索，按名称、用途或解读内容筛选。导出按钮仅下载当前筛选结果。移动端统一使用卡片。
 - **我的收藏** 用浏览器 localStorage 保存仓库 ID 和最近一次看到的记录，无需登录。每次打开网站，若近 30 份快照里仍有该仓库，会更新本机记录。离榜后只展示最后观测值。不同浏览器或离线副本之间不自动同步，清除站点数据会删除收藏。
-- **AI 解读** 汇总所选日期有 README 解读的仓库。**AI 资讯** 独立展示 OpenAI、Google AI、GitHub 官方 RSS 的标题、来源、日期和链接。每个来源保留最多 8 条，获取失败时沿用上次结果。中文标题由 headlines.json 按链接匹配，未翻译的新消息显示原题。发布时间按北京时间显示。
+- **AI 解读** 汇总所选日期有 README 解读的仓库。**AI 资讯** 包含上周精选和近 14 天的最新动态，支持搜索标题、主题和来源。
 
 ## [个人学习库](https://krrish127.github.io/star-radar/#saved)
 

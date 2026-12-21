@@ -253,10 +253,54 @@ function project(row,i,list){
   mark.onclick=()=>toggleMark(mark,row)
   if(reveal)reveal.click()
 }
+function showStory(index){
+  const story=bulletin.picks[index],panel=$('reading');
+  [...$('topics').children].forEach((btn,i)=>btn.setAttribute('aria-pressed',String(i===index)));
+  panel.replaceChildren();
+  const meta=node(panel,'div','newsTop');
+  node(meta,'strong','',story.topic+' · '+(story.note?'专题解读':'自动精选'));
+  node(meta,'span','',story.source+' · '+story.date.slice(5,10));
+  node(panel,'h3','',story.zh||story.title);
+  const note=story.note;
+  if(note){
+    node(panel,'p','',note.event);
+    node(panel,'h4','','为什么值得看');
+    node(panel,'p','',note.impact)
+  }else{
+    node(panel,'h4','','带着问题读');
+    node(panel,'p','',story.question);
+    node(panel,'small','','下方建议按主题匹配，具体内容请查看原文。')
+  }
+  const practice=node(panel,'div','practice');
+  node(practice,'strong','','试一试');
+  node(practice,'span','',note?.action||story.action);
+  link(panel,'original',story.url,'阅读原文').append(icon('external'))
+}
+function renderBulletin(){
+  const {start,end,picks,failed}=bulletin;
+  $('period').textContent=start+' 至 '+end;
+  $('topics').replaceChildren();
+  for(const [i,story] of picks.entries()){
+    const btn=node($('topics'),'button');
+    node(btn,'b','',String(i+1).padStart(2,'0'));
+    node(btn,'span','',story.zh||story.title);
+    btn.onclick=()=>showStory(i)
+  }
+  if(picks.length)showStory(0);
+  else $('reading').textContent='上周暂无可用记录，请查看最新动态。';
+  $('feedInfo').textContent='近 14 天 · '+new Set(headlines.map(a=>a.source)).size+' 个来源';
+  $('delayed').hidden=!failed.length;
+  $('delayed').textContent=failed.join('、')+' 本次未获取到数据，保留近两周已有记录。'
+}
+$('jumpNews').onclick=()=>{
+  $('feedInfo').parentElement.scrollIntoView();
+  $('query').focus({preventScroll:true})
+};
 function newsItem(item,list){
   const a=link(list,'newsItem',item.url,'');
   const top=node(a,'div','newsTop');
   node(top,'strong','',item.source);
+  node(top,'span','',item.topic);
   node(top,'time','',item.date.slice(0,10));
   top.append(icon('external'));
   node(a,'h2','',item.zh||item.title);
@@ -291,7 +335,7 @@ function render(){
   }
   const visible=items.filter(r=>{
     if(tab==='picks'&&$('smallOnly').checked&&r.stars>=80)return false;
-    const fields=articles?[r.title,r.zh,r.source]:[r.name,r.summary,r.description,r.insight,r.language,r.category,r.license,...(r.topics||[])];
+    const fields=articles?[r.title,r.zh,r.source,r.topic]:[r.name,r.summary,r.description,r.insight,r.language,r.category,r.license,...(r.topics||[])];
     if(tab==='saved'){
       const entry=studyEntry(r);
       if((stageFilter&&entry.stage!==stageFilter)||($('noted').checked&&!entry.note.trim()))return false;
@@ -312,15 +356,15 @@ function render(){
   $('gridMode').setAttribute('aria-pressed',String(grid));
   $('download').disabled=!visible.length;
   const snapshot=historyData[$('date').value];
-  const time=tab==='picks'?snapshot.picksTime:snapshot.time;
-  $('stamp').textContent=(tab==='saved'?'榜单更新 ':articles?'榜单更新 ':'榜单采集 ')+time.slice(0,16).replace('T',' ')+'  北京时间';
+  const time=articles?bulletin.checked:tab==='picks'?snapshot.picksTime:snapshot.time;
+  $('stamp').textContent=(tab==='saved'?'榜单更新 ':articles?'资讯检查 ':'榜单采集 ')+time.slice(0,16).replace('T',' ')+'  北京时间';
   $('status').textContent='显示 '+visible.length+' / '+items.length+(articles?' 条资讯': ' 个项目')+
     (!articles&&items.length&&!comparable?' · 暂无昨日可比数据':'');
   if(tab==='picks'){
     const missing=historyData[$('date').value].missing;
     if(missing.length)$('status').textContent+=' · 暂缺 '+missing.join('、')+' Star 数据'
   }
-  $('hint').textContent=tab==='picks'?'每个区间取最近更新的 60 个样本，要求有简介、代码语言和明确的许可证。Star 仅反映关注度，使用前请核对原仓库。':articles?'查看来源发布的原文。每个来源最多保留 8 条，来源更新失败时保留旧条目。':
+  $('hint').textContent=tab==='picks'?'每个区间取最近更新的 60 个样本，要求有简介、代码语言和明确的许可证。Star 仅反映关注度，使用前请核对原仓库。':articles?'按北京时间显示。精选由程序按主题和来源筛选，专题解读单独编写。媒体报道与预印本请结合原文判断。':
     tab==='saved'?'收藏仅保存在此浏览器。离榜后显示最后一次记录，清除浏览器数据会删除收藏。':
     '净增按相邻两天的快照计算，缺少记录时显示「—」。分类由关键词匹配，项目功能请以原仓库为准。';
   const list=$('rows');list.replaceChildren();
@@ -363,7 +407,7 @@ function navigate(){
     picks:['新秀推荐','发现热门榜之外的早期项目，近 7 天创建，拥有 10–499 个 Star。'],
     insights:['AI 项目解读','从 README 了解使用场景、上手门槛和项目局限。'],
     saved:['我的收藏','记录每个项目的学习进度，随时接着上次的笔记继续。'],
-    news:['AI 资讯','来自 OpenAI、Google AI 和 GitHub 的官方消息，按发布时间排列。']
+    news:['AI 资讯','每周回顾模型、研究与开发工具，每天追踪国内外新动态。']
   };
   const hash=location.hash.slice(1);
   if($('journal').open)closeNote();
@@ -371,6 +415,8 @@ function navigate(){
   const shared=parseShared(hash);
   tab=Object.hasOwn(pages,hash)?hash:'explore';
   const news=tab==='news';
+  $('bulletin').hidden=!news;
+  if(news)renderBulletin();
   $('library').hidden=tab!=='saved';
   $('recentEdit').hidden=tab!=='saved';
   $('preferences').hidden=tab!=='picks';
@@ -383,7 +429,7 @@ function navigate(){
   $('date').parentElement.hidden=news||tab==='saved';
   for(const id of ['lang','order'])$(id).parentElement.hidden=news;
   $('rising').hidden=news;document.querySelector('.view').hidden=news;
-  $('query').placeholder=news?'搜索标题或来源':tab==='saved'?'搜索笔记、仓库或关键词':'搜索项目、作者、标签或许可证';
+  $('query').placeholder=news?'搜索标题、主题或来源':tab==='saved'?'搜索笔记、仓库或关键词':'搜索项目、作者、标签或许可证';
   document.querySelector('.filters').classList.toggle('articles',news);
   restoreFilters();
   if(shared.length)openShared(shared)
@@ -397,10 +443,10 @@ for(const id of ['listMode','gridMode'])$(id).onclick=()=>{
 };
 $('download').onclick=()=>{
   const snapshot=historyData[$('date').value];
-  const output={time:tab==='picks'?snapshot.picksTime:snapshot.time,rows:selection};
+  const output={time:tab==='news'?bulletin.checked:tab==='picks'?snapshot.picksTime:snapshot.time,rows:selection};
   const blob=new Blob([JSON.stringify(output,null,2)],{type:'application/json'});
   const a=document.createElement('a');
-  a.href=URL.createObjectURL(blob);a.download='star-radar-'+tab+'-'+$('date').value+'.json';
+  a.href=URL.createObjectURL(blob);a.download='star-radar-'+tab+'-'+output.time.slice(0,10)+'.json';
   a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
 };
 window.addEventListener('keydown',event=>{

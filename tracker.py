@@ -106,7 +106,7 @@ def main():
         save(DATA / f"{day}.json", json.dumps(record, ensure_ascii=False, indent=2))
         from news import refresh
         news_path = ROOT / "news.json"
-        articles = refresh(read(news_path, []))
+        articles = refresh(read(news_path, {}).get("articles", []), now)
         save(news_path, json.dumps(articles, ensure_ascii=False, indent=2) + "\n")
     paths = sorted(DATA.glob("????-??-??.json"))
     if not paths:
@@ -145,7 +145,9 @@ def render(paths, notes):
         return json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
 
     translations = read(ROOT / "headlines.json", {})
-    articles = [dict(a, zh=translations.get(a["url"], "")) for a in read(ROOT / "news.json", [])]
+    from digest import build
+    snapshot = read(ROOT / "news.json", dict(checked=item["time"], articles=[], failed=[]))
+    bulletin = build(snapshot, translations, read(ROOT / "readings.json", {}))
     parts = {
         "STYLE": (ROOT / "style.css").read_text(encoding="utf-8"),
         "APP": (ROOT / "app.js").read_text(encoding="utf-8"),
@@ -154,7 +156,7 @@ def render(paths, notes):
         "MATCH": (ROOT / "match.js").read_text(encoding="utf-8"),
         "CHART": (ROOT / "chart.js").read_text(encoding="utf-8"),
         "HISTORY": inline(history),
-        "NEWS": inline(articles),
+        "NEWS": inline(bulletin),
     }
     save(PAGE, re.sub(r"__([A-Z]+)__", lambda match: parts[match[1]], template))
     print(f"已生成 {PAGE}，共 {len(item['rows'])} 个项目")
