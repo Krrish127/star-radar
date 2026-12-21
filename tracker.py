@@ -78,7 +78,11 @@ def main():
     parser.add_argument("--offline", action="store_true", help="只读取本地历史")
     parser.add_argument("--import-file", type=Path, help="导入当天 GitHub 搜索 JSON")
     parser.add_argument("--ollama", help="本地 Ollama 模型名称")
+    parser.add_argument("--readme-model", help="用本地 Ollama 模型生成 README 解读")
+    parser.add_argument("--limit", type=int, default=5, help="单次最多尝试解读的仓库数（默认 5）")
     args = parser.parse_args()
+    if not 1 <= args.limit <= 30:
+        parser.error("--limit 需要在 1 到 30 之间")
     DATA.mkdir(exist_ok=True)
     now = datetime.now(timezone(timedelta(hours=8)))
     day = now.date()
@@ -95,16 +99,26 @@ def main():
             translate(read(paths[-1], {})["rows"], notes, args.ollama)
         except (OSError, ValueError, KeyError) as err:
             print("本地摘要未完成，将显示原文", err)
+    if args.readme_model:
+        from insights import enrich
+        cache_path = ROOT / "insights.json"
+        cache = read(cache_path, {})
+        enrich(read(paths[-1], {})["rows"], cache, args.readme_model, args.limit)
+        save(cache_path, json.dumps(cache, ensure_ascii=False, indent=2) + "\n")
     render(paths, notes)
 
 
 def render(paths, notes):
+    insights = read(ROOT / "insights.json", {})
     history = {}
     for path in paths[-30:]:
         item = read(path, {})
         prev = datetime.fromisoformat(path.stem).date() - timedelta(days=1)
         yesterday = read(DATA / f"{prev}.json", {}).get("rows", [])
-        history[path.stem] = dict(time=item["time"], rows=compare(item["rows"], yesterday, notes))
+        rows = compare(item["rows"], yesterday, notes)
+        for row in rows:
+            row["insight"] = insights.get(str(row["id"]), "")
+        history[path.stem] = dict(time=item["time"], rows=rows)
     template = (ROOT / "template.html").read_text(encoding="utf-8")
     payload = json.dumps(history, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
     save(PAGE, template.replace("__HISTORY__", payload))

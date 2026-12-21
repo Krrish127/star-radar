@@ -34,3 +34,15 @@ python3 -m unittest -v         # 离线测试
 ## 可选中文摘要
 
 [notes.json](notes.json) 存放以仓库全名为键的中文说明，首批 30 个项目已配有简介。新项目默认显示原文。若已安装并启动 Ollama，执行 `python3 tracker.py --offline --ollama 模型名`，将模型名换成本机已安装的名称。只有缺少摘要的公开仓库名称和简介会发送给本机模型。请核对模型输出后再分享。每日云端任务默认不调用 AI。
+
+## 根据 README 生成解读
+
+榜单中有解读的仓库可展开「AI 解读」，并点击链接核对原文。首批 4 条依据对应 README 整理。解读是生成时的资料摘要，可能过时。它们存放在 [insights.json](insights.json)，按 GitHub 仓库 ID 缓存，已有条目不会重复生成。
+
+如需扩充，启动本机 Ollama 并使用已安装的模型。用实际模型名替换下面的 MODEL。
+
+```sh
+python3 tracker.py --offline --readme-model MODEL --limit 5
+```
+
+此处 --offline 只跳过榜单抓取。脚本仍会向 GitHub 请求最多 5 个未缓存项目的公开 README，将每份开头最多 6000 个字符交给本机模型。没有 README 或遇到限流时保留现有内容。只读取文本，不执行仓库代码。请核对结果，修改 insights.json 后运行 `python3 tracker.py --offline`，再一起提交 insights.json 和 index.html。定时工作流会沿用这些解读，不会启动模型。
