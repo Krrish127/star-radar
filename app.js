@@ -362,28 +362,55 @@ function project(row,i,list){
 }
 function showStory(index){
   const story=bulletin.picks[index],panel=$('reading');
+  const {note,brief,stars}=story;
   [...$('topics').children].forEach((btn,i)=>btn.setAttribute('aria-pressed',String(i===index)));
   panel.replaceChildren();
   const meta=node(panel,'div','newsTop');
-  node(meta,'strong','',story.topic+' · '+(story.note?'专题解读':'自动精选'));
-  node(meta,'span','',sourceName(story.source)+' · '+story.date.slice(5,10));
-  node(panel,'h3','',story.zh||story.mt||story.title);
-  if(story.mt)node(panel.lastChild,'small','mtLabel','机译');
-  originalText(panel,story,true);
-  const note=story.note;
-  if(note){
-    node(panel,'p','',note.event);
-    node(panel,'h4','','为什么值得看');
-    node(panel,'p','',note.impact)
-  }else{
-    node(panel,'h4','','带着问题读');
-    node(panel,'p','',story.question);
-    node(panel,'small','','下方建议按主题匹配，具体内容请查看原文。')
+  node(meta,'strong','',story.topic+' · '+brief.label);
+  node(meta,'span','',sourceName(story.source));
+  const title=node(panel,'h3','',story.zh||story.mt||story.title);
+  if(story.mt)node(title,'small','mtLabel','机译');
+  const dateLabel=s=>Number(s.slice(5,7))+' 月 '+Number(s.slice(8,10))+' 日';
+  const line=node(panel,'div','storyStats');
+  const date=note?.published||story.date;
+  node(line,'time','',dateLabel(date)+(note?.published?' 发布':' · 北京时间')).dateTime=date.slice(0,10);
+  const rating=node(line,'span','rating','重要程度');
+  const marks=node(rating,'span','starScale');
+  marks.setAttribute('role','img');
+  marks.setAttribute('aria-label',stars+' 星，满分 5 星');
+  node(marks,'span','','★'.repeat(stars));
+  node(marks,'span','unfilled','★'.repeat(5-stars));
+  rating.title='站内参考，'+(note?'按专题内容标注':'按发布类型、来源和时效估算')+'，与 GitHub 星标数无关';
+  node(panel,'p','storyLead',brief.lead||'该来源未提供可用摘要，可点击下方链接查看原文。');
+  if(brief.points.length){
+    node(panel,'h4','',note?.heading||(note?'主要变化':'更多要点'));
+    const points=node(panel,'ul','storyPoints');
+    for(const point of brief.points)node(points,'li','',point)
   }
-  const practice=node(panel,'div','practice');
-  node(practice,'strong','','试一试');
-  node(practice,'span','',note?.action||story.action);
-  link(panel,'original',story.url,'阅读原文').append(icon('external'))
+  const impact=node(panel,'div','storyImpact');
+  node(impact,'strong','',note?'对你的影响':'阅读建议');
+  node(impact,'span','',note?.impact||story.action);
+  const foot=node(panel,'div','storyFoot');
+  const source=node(foot,'div','storySource');
+  node(source,'span','','来源');
+  link(source,'original',story.url,note?.sourceLabel||sourceName(story.source)+'原文').append(icon('external'));
+  if(!note)node(foot,'small','','星级按来源、时效和发布类型估算，建议按主题匹配。');
+  else node(foot,'small','','星级为站内参考');
+  if(note?.published&&story.date.slice(0,10)!==note.published){
+    node(panel,'small','storyTime','公告日期按来源标注，订阅时间为北京时间 '+dateLabel(story.date)+' '+story.date.slice(11,16)+'。')
+  }
+  const extras=node(panel,'div','storyExtras');
+  originalText(extras,story,true);
+  if(brief.original?.length){
+    const excerpt=node(extras,'details','machine');
+    node(excerpt,'summary','','核对摘要原文');
+    for(const sentence of brief.original)node(excerpt,'p','',sentence)
+  }
+  if(note?.action){
+    const practice=node(extras,'details','machine');
+    node(practice,'summary','','试一试');
+    node(practice,'p','',note.action)
+  }
 }
 function renderBulletin(){
   const {start,end,picks,failed}=bulletin;
@@ -393,8 +420,14 @@ function renderBulletin(){
   for(const [i,story] of picks.entries()){
     const btn=node($('topics'),'button');
     node(btn,'b','',String(i+1).padStart(2,'0'));
-    node(btn,'span','',story.zh||story.mt||story.title);
-    btn.onclick=()=>showStory(i)
+    const caption=node(btn,'span','',story.zh||story.mt||story.title);
+    node(caption,'small','storyHint',story.topic+' · '+sourceName(story.source));
+    btn.setAttribute('aria-controls','reading');
+    btn.onclick=()=>{
+      showStory(i);
+      if(matchMedia('(max-width:760px)').matches&&$('reading').getBoundingClientRect().top>innerHeight*.52)
+        $('reading').scrollIntoView({block:'start'})
+    }
   }
   if(picks.length)showStory(0);
   else $('reading').textContent='上周暂无可用记录，请查看最新动态。';

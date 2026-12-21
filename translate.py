@@ -38,10 +38,17 @@ def pending():
     latest = read(max(DATA.glob('????-??-??.json')), {})
     notes = read(ROOT/'notes.json', {})
     titles = read(ROOT/'headlines.json', {})
+    from digest import build
+    snapshot = read(ROOT/'news.json', {})
+    if snapshot:
+        for story in build(snapshot, titles, read(ROOT/'readings.json', {}))['picks']:
+            if not story['note']:
+                yield story['title']
+                yield from story.get('excerpt', [])
     for row in latest['rows'] + latest.get('picks', []):
         if not notes.get(row['name']):
             yield row['description']
-    for article in read(ROOT/'news.json', {}).get('articles', []):
+    for article in snapshot.get('articles', []):
         if not titles.get(article['url']):
             yield article['title']
 

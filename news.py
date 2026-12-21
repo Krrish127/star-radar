@@ -9,6 +9,9 @@ import subprocess
 from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
 
+from brief import extract
+from digest import OFFICIAL
+
 CST = timezone(timedelta(hours=8))
 FEEDS = {
     "OpenAI": ("https://openai.com/news/rss.xml", {"openai.com"}),
@@ -26,12 +29,17 @@ AI = re.compile(r"(?<![a-z])ai(?![a-z])|人工智能|大模型|智能体|千问|
 def candidates(source, data):
     if source == "DeepSeek":
         day = None
-        for level, anchor, heading in re.findall(r'<h([23])\b[^>]* id="([^"]+)">([^<]+)', data.decode()):
+        blocks = re.split(r'(?=<h[23]\b)', data.decode())
+        for block in blocks:
+            header = re.match(r'<h([23])\b[^>]* id="([^"]+)">([^<]+)', block)
+            if not header:
+                continue
+            level, anchor, heading = header.groups()
             if level == "2":
                 match = re.search(r"\d{4}-\d{2}-\d{2}", heading)
                 day = match[0] if match else None
             elif day:
-                yield html.unescape(heading), FEEDS[source][0] + "#" + anchor, day + "T00:00+08:00"
+                yield html.unescape(heading), FEEDS[source][0] + "#" + anchor, day + "T00:00+08:00", block.partition("</h3>")[2]
     elif source == "Qwen Code":
         for row in json.loads(data):
             if not isinstance(row, dict) or row.get("prerelease") or row.get("draft"):
@@ -39,7 +47,7 @@ def candidates(source, data):
             tag = str(row.get("tag_name"))
             if re.fullmatch(r"v\d+\.\d+\.\d+", tag):
                 url = f"https://github.com/QwenLM/qwen-code/releases/tag/{tag}"
-                yield f"通义千问编程工具 Qwen Code {tag} 发布", url, row.get("published_at")
+                yield f"通义千问编程工具 Qwen Code {tag} 发布", url, row.get("published_at"), row.get("body")
     else:
         channel = ET.fromstring(data).find("channel")
         if channel is None:
@@ -50,14 +58,15 @@ def candidates(source, data):
                 continue
             if source == "arXiv" and item.findtext("{*}announce_type") != "new":
                 continue
-            yield title, item.findtext("link") or "", item.findtext("pubDate") or channel.findtext("pubDate")
+            stamp = item.findtext("pubDate") or channel.findtext("pubDate")
+            yield title, item.findtext("link") or "", stamp, item.findtext("description")
 
 
 def parse(source, data):
     if len(data) > 8_000_000 or b"<!ENTITY" in data.upper():
         raise ValueError("unsupported feed")
     entries = {}
-    for title, url, value in candidates(source, data):
+    for title, url, value, description in candidates(source, data):
         title = " ".join(title.split())
         url = url.strip()
         try:
@@ -76,6 +85,9 @@ def parse(source, data):
         except (ValueError, TypeError, OverflowError, AttributeError):
             continue
         entries[url] = dict(title=title[:230], url=url, source=source, date=stamp)
+        sentences = extract(description, title)
+        if sentences:
+            entries[url]["excerpt"] = sentences
     return sorted(entries.values(), key=lambda item: item["date"], reverse=True)
 
 
@@ -95,7 +107,9 @@ def refresh(previous, now):
     entries, failed = {}, []
     with ThreadPoolExecutor(max_workers=5) as pool:
         for source, items in zip(FEEDS, pool.map(fetch, FEEDS)):
-            fresh = [a for a in items if cutoff <= a["date"] <= stamp][:12]
+            fresh = [a for a in items if cutoff <= a["date"] <= stamp]
+            if source not in OFFICIAL:
+                fresh = fresh[:12]
             if not items:
                 failed.append(source)
                 print(source, "未获取资讯，保留近期记录")
@@ -103,6 +117,8 @@ def refresh(previous, now):
                 entries[item["url"].rstrip("/")] = item
     for item in previous:
         if cutoff <= item["date"] <= stamp:
-            entries.setdefault(item["url"].rstrip("/"), item)
+            fresh = entries.setdefault(item["url"].rstrip("/"), item)
+            if item.get("excerpt") and fresh["title"] == item["title"]:
+                fresh.setdefault("excerpt", item["excerpt"])
     articles = sorted(entries.values(), key=lambda a: a["date"], reverse=True)
     return dict(checked=stamp, failed=failed, articles=articles)

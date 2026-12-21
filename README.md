@@ -56,10 +56,11 @@ python3 -m unittest -v         # 离线测试
 
 网站是静态 HTML。访客打开页面、搜索和筛选都在浏览器本地完成。每日 GitHub Actions 在公开仓库的标准 Ubuntu 运行器上执行 Python 标准库脚本，使用公开数据和 GitHub 自带的发布权限。无需 Codex 额度、个人电脑、模型密钥或付费推理接口。OpenAI 在这里是公开新闻订阅源。可选的 Ollama 功能仅在手动传入模型参数时运行。
 
-- [news.py](news.py) 每次从 OpenAI、Google AI、GitHub、DeepSeek、Qwen Code、IT之家、TechCrunch 与 arXiv 各取最多 12 条近期动态。IT之家按 AI 关键词过滤，Qwen Code 仅取正式版，arXiv 仅取新论文。媒体标题和预印本均需自行查证。
+- [news.py](news.py) 保留 OpenAI、Google AI、GitHub、DeepSeek、Qwen Code 官方来源返回的近 14 天动态。IT之家、TechCrunch 和 arXiv 每次各取最多 12 条。IT之家按 AI 关键词过滤，Qwen Code 仅取正式版，arXiv 仅取新论文。媒体标题和预印本均需自行查证。
 - [news.json](news.json) 记录北京时间、失败来源和近 14 个自然日的标题及原文链接。来源失败时沿用窗口内的旧记录。DeepSeek 日志只有发布日期。页面时间表示采集检查时间。
 - [digest.py](digest.py) 每次构建都按快照时间选取上一个完整的周一至周日，周一自动换期。优先收录已有解读的文章，兼顾主题、来源和发布类消息，标题去重，每个来源最多两条，全期最多五条。文章不足时按实际数量展示。
-- 自动精选只提供原题和按主题匹配的中文阅读问题与练习。中文标题由 [headlines.json](headlines.json) 补充，专题解读由 [readings.json](readings.json) 单独维护，按原文链接匹配。两者都可留空，周报照常生成。
+- 「上周精选」展示日期、重要程度、摘要、要点和原文链接。专题解读由 [readings.json](readings.json) 单独维护，星级和影响是本站判断。公告日期与北京时间不同时会分别标注。中文标题由 [headlines.json](headlines.json) 补充。
+- 没有专题解读时，[brief.py](brief.py) 从订阅摘要或更新日志提取最多两句，优先给入选内容安排本地翻译。机译可展开核对原句，缺少合格译文时显示原文，缺少摘要时明确提示。阅读建议按主题匹配。自动星级依据来源、时效与发布类型估算，与仓库星标无关。
 
 ## 最新动态如何推荐
 
@@ -80,7 +81,7 @@ python3 -m unittest -v         # 离线测试
 
 ## 自动英译中
 
-[translate.py](translate.py) 在 GitHub Actions 的 CPU 上翻译没有中文说明的英文简介和资讯标题，每次最多尝试 100 条。优先显示已有中文标题和简介，再显示带有「机译」标记的可用译文。可展开「查看原标题」或「查看原始简介」核对，无可用译文时保留原文。术语和专有名词可能有误，需以原文为准。
+[translate.py](translate.py) 在 GitHub Actions 的 CPU 上翻译没有中文说明的英文简介、资讯标题和入选的来源摘录，每次最多尝试 100 条。优先显示已有中文标题和简介，再显示带有「机译」标记的可用译文。可展开「查看原标题」或「查看原始简介」核对，无可用译文时保留原文。术语和专有名词可能有误，需以原文为准。
 
 - 从 [Argos Translate 模型索引](https://github.com/argosopentech/argospm-index) 获取的英译中 1.9 模型基于 Jörg Tiedemann 和 Santhosh Thottingal 的 OPUS-MT（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。仓库未分发模型权重。依赖和模型均校验 SHA-256。
 - 原文摘要值作为缓存键，修改文本后会重新翻译。检测到数字不符、明显重复或截断时保留原文，空字符串记录被过滤的译文。清除相应缓存项可重新尝试。

@@ -1,72 +1,126 @@
 {
-  "checked": "2026-12-21T17:29+08:00",
+  "checked": "2026-12-21T17:55+08:00",
   "failed": [],
   "articles": [
+    {
+      "title": "DeepSeek 包揽全球 AI 大模型周调用榜前三，新版本上线首周“吃掉”百万亿 Token",
+      "url": "https://www.ithome.com/1/045/217.htm",
+      "source": "IT之家",
+      "date": "2026-12-21T17:48+08:00",
+      "excerpt": [
+        "OpenRouter 最新测算显示，12 月 14 日至 12 月 20 日（上周）全球 AI 大模型总调用量 308 万亿 Token，环比增 23.20%。",
+        "其中，中国模型周调用量 192.63 万亿 Token，环比增 47.21%，居全球首位；同期美国 AI 大模型周调用量为 26.88 万亿 Token，环比下滑 22.09%。"
+      ]
+    },
     {
       "title": "三星 Galaxy S25 系列国行版推送 One UI 9.0 大版本更新，升级 Android 17 与盖乐世 AI 新功能",
       "url": "https://www.ithome.com/1/045/195.htm",
       "source": "IT之家",
-      "date": "2026-12-21T17:15+08:00"
+      "date": "2026-12-21T17:15+08:00",
+      "excerpt": [
+        "三星 Galaxy S25 系列国行版推送 One UI 9.0 大版本更新，本次升级带来盖乐世 AI、效率提升与多任务处理、隐私安全、三星健康、Bixby 及辅助功能等多项改进。",
+        "盖乐世 AI 方面，更新新增专属直拍功能，可自动跟随视频中选择的人物，并剪掉视频其余内容；对话模式下可在交谈的同时滚动查看整个对话；通话期间可在通话屏幕上查看与当前通话相关的事件和其他信息。"
+      ]
     },
     {
       "title": "小冰之父李笛新作实测：4B 端侧模型搭多智能体 Harness，30 日留存跑出 40%+",
       "url": "https://www.ithome.com/1/045/194.htm",
       "source": "IT之家",
-      "date": "2026-12-21T17:13+08:00"
+      "date": "2026-12-21T17:13+08:00",
+      "excerpt": [
+        "十多年前把微软“小冰”拉进微信群的那群人，现在正把一整套“人与 AI”共生的社会装进手机里。",
+        "由“小冰之父”李笛及原微软小冰创始团队组建的明日新程（Nextie），正式推出了全新消费级 AI 产品小团子 App，目前安卓版已在各应用商店上架，iOS 版预计元旦后推出。"
+      ]
     },
     {
       "title": "OpenAI Tibo 称 GPT-6.3 Astra 需求增长速度前所未见，否认模型“降智”",
       "url": "https://www.ithome.com/1/045/193.htm",
       "source": "IT之家",
-      "date": "2026-12-21T17:09+08:00"
+      "date": "2026-12-21T17:09+08:00",
+      "excerpt": [
+        "OpenAI 核心产品与平台负责人 Tibo 蒂博 · 索蒂奥（Thibault Sottiaux）在 X 平台发文称，GPT-6.3 Astra 的需求增长速度前所未见。",
+        "基础设施团队创造了奇迹，确保了系统始终保持稳定。"
+      ]
     },
     {
       "title": "中国银联启动智能体支付开放合作计划，APOP 框架进入商业落地阶段",
       "url": "https://www.ithome.com/1/045/177.htm",
       "source": "IT之家",
-      "date": "2026-12-21T16:45+08:00"
+      "date": "2026-12-21T16:45+08:00",
+      "excerpt": [
+        "中国银联今日宣布，银联开放平台已上线“智能体支付业务专区”。",
+        "即日起，产业伙伴可登录专区了解方案、接入能力。"
+      ]
     },
     {
       "title": "ChatGPT 订阅忠诚计划曝光，取消将失去奖励",
       "url": "https://www.ithome.com/1/045/165.htm",
       "source": "IT之家",
-      "date": "2026-12-21T16:06+08:00"
+      "date": "2026-12-21T16:06+08:00",
+      "excerpt": [
+        "当地时间 12 月 20 日，据 TestingCatalog 报道，OpenAI 正在开发一项名为“Persimmon”的 ChatGPT 用户忠诚度计划。",
+        "IT之家获悉，该计划面向符合条件的个人 Plus 和 Pro 订阅用户，当用户达到订阅里程碑（包括完成付费续订）时，即可获得奖励积分。"
+      ]
     },
     {
       "title": "美媒民调：71% 美国人担心 AI 明年引发重大危机，68% 认为政府监管不足",
       "url": "https://www.ithome.com/1/045/160.htm",
       "source": "IT之家",
-      "date": "2026-12-21T15:54+08:00"
+      "date": "2026-12-21T15:54+08:00",
+      "excerpt": [
+        "《华盛顿邮报》于当地时间昨日公布一份民调，结果显示七成以上美国人担心 AI 会在未来一年内给美国带来重大危机。",
+        "据报道，本次调查由《华盛顿邮报》与市场研究机构益普索（Ipsos）共同完成，调查时间为 12 月 4 日至 8 日，共有 2473 名美国成年人参与，整体调查结果的误差范围为 ±2 个百分点。"
+      ]
     },
     {
       "title": "首款“纯血豆包车型”来了：赛力斯赛豆科技 AIVA ME7 开启预订，预售价 25-35 万元",
       "url": "https://www.ithome.com/1/045/159.htm",
       "source": "IT之家",
-      "date": "2026-12-21T15:53+08:00"
+      "date": "2026-12-21T15:53+08:00",
+      "excerpt": [
+        "外观方面，该车采用流线型设计，风阻系数为 0.242，为了兼顾行驶稳定性与操控表现，车辆标配了 275mm 宽度的后轮，并提供了 305mm 宽度的后轮作为选装配置。",
+        "座舱方面，该车舱内有效长度达到 3339mm，轴长比为 61%，针对前排乘客的日常使用需求，车辆还设计了前排升舱功能，具备 480mm 的行程调节，可以进一步拓展前排的活动与休息空间。"
+      ]
     },
     {
       "title": "“纯血豆包汽车”AIVA ME7 官宣座舱拥有游戏专属位，可放下 PS5 游戏机和手柄配件",
       "url": "https://www.ithome.com/1/045/157.htm",
       "source": "IT之家",
-      "date": "2026-12-21T15:49+08:00"
+      "date": "2026-12-21T15:49+08:00",
+      "excerpt": [
+        "在今天的“AIVA ME7 ⽣命进化⽇”上，首款“纯血豆包汽车”AIVA ME7 正式亮相。",
+        "据介绍，该车首搭豆包座舱助手双擎版，新增端侧 AI 引擎，支持与云端协同工作，并会持续记住用户的偏好与习惯。"
+      ]
     },
     {
       "title": "英伟达开源电脑操作智能体框架 NOCA：从模型外部限制 AI 权限",
       "url": "https://www.ithome.com/1/045/055.htm",
       "source": "IT之家",
-      "date": "2026-12-21T15:14+08:00"
+      "date": "2026-12-21T15:14+08:00",
+      "excerpt": [
+        "英伟达今日宣布开源其 Computer Use Agent 研究框架“NVIDIA Open Computer Agent”（NOCA）。",
+        "该项目以 Apache License 2.0 许可证分发，允许研究人员测试和比较五种管控机制，通过模型之外的程序限制智能体权限和操作。"
+      ]
     },
     {
       "title": "曝 OpenAI 为三星 Galaxy 手机开发 Hey ChatGPT 语音唤醒功能，将与多款原生应用深度整合",
       "url": "https://www.ithome.com/1/045/036.htm",
       "source": "IT之家",
-      "date": "2026-12-21T14:44+08:00"
+      "date": "2026-12-21T14:44+08:00",
+      "excerpt": [
+        "OpenAI 一直在努力拓展 ChatGPT 的功能，使其能够承担更多实际任务。",
+        "目前，该公司正在测试让 ChatGPT 的 Dots 智能体代替用户拨打电话的功能。"
+      ]
     },
     {
       "title": "打通比价 / 下单 / 履约全流程：美团推出全新“小美”App，同步上线“AI 钱包”功能",
       "url": "https://www.ithome.com/1/044/998.htm",
       "source": "IT之家",
-      "date": "2026-12-21T13:40+08:00"
+      "date": "2026-12-21T13:40+08:00",
+      "excerpt": [
+        "具体来看，经用户逐项单独授权后，小美可按需连接日历、待办提醒、邮箱及运动健康等常用工具与系统服务，将分散的日常信息顺畅串联，结合日程安排与天气、出行等环境变化主动提供照应。",
+        "同时，依托美团生活服务供给与履约体系，全新小美不再局限于在屏幕内提供信息检索与文字建议，而是能够在对话中直接完成从筛选、比价、下单到履约跟进的完整服务闭环。"
+      ]
     },
     {
       "title": "玩家耗时三年打造《荒野大镖客：救赎》高清重制 Mod：4K 材质、动态天气、AI 新增剧情对话",
@@ -78,13 +132,21 @@
       "title": "Consilient persona induction from observed behaviour for user simulation by language models",
       "url": "https://arxiv.org/abs/2612.29581",
       "source": "arXiv",
-      "date": "2026-12-21T13:00+08:00"
+      "date": "2026-12-21T13:00+08:00",
+      "excerpt": [
+        "Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history.",
+        "A persona can, however, match the history yet predict poorly in new contexts if competing explanations fit the history."
+      ]
     },
     {
       "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
       "url": "https://arxiv.org/abs/2612.29645",
       "source": "arXiv",
-      "date": "2026-12-21T13:00+08:00"
+      "date": "2026-12-21T13:00+08:00",
+      "excerpt": [
+        "Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes.",
+        "We present NVIDIA-Labs Open Computer Agent (NOCA), an open-source research framework for studying secure computer use."
+      ]
     },
     {
       "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
@@ -96,55 +158,91 @@
       "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
       "url": "https://arxiv.org/abs/2612.29685",
       "source": "arXiv",
-      "date": "2026-12-21T13:00+08:00"
+      "date": "2026-12-21T13:00+08:00",
+      "excerpt": [
+        "Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family.",
+        "A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models spanning 20 model families from 0.26B to 402B non-embedding parameters."
+      ]
     },
     {
       "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
       "url": "https://arxiv.org/abs/2612.29693",
       "source": "arXiv",
-      "date": "2026-12-21T13:00+08:00"
+      "date": "2026-12-21T13:00+08:00",
+      "excerpt": [
+        "Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search.",
+        "Although seminal GR literature implicitly assumes that user history must be tokenized into SIDs to predict SID targets, this input discretization is not necessary."
+      ]
     },
     {
       "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
       "url": "https://arxiv.org/abs/2612.29697",
       "source": "arXiv",
-      "date": "2026-12-21T13:00+08:00"
+      "date": "2026-12-21T13:00+08:00",
+      "excerpt": [
+        "In live conversation, people alternate between listening and speaking, and what they say influences what they hear next.",
+        "Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive perception."
+      ]
     },
     {
       "title": "Encoding Move Recommendations using Hanabi Hints",
       "url": "https://arxiv.org/abs/2612.29698",
       "source": "arXiv",
-      "date": "2026-12-21T13:00+08:00"
+      "date": "2026-12-21T13:00+08:00",
+      "excerpt": [
+        "Hanabi allows only rank and color hints.",
+        "However, the choice among legitimate hints can carry a conventional message."
+      ]
     },
     {
       "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
       "url": "https://arxiv.org/abs/2612.29743",
       "source": "arXiv",
-      "date": "2026-12-21T13:00+08:00"
+      "date": "2026-12-21T13:00+08:00",
+      "excerpt": [
+        "Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environmental conditions and independently measured quality responses.",
+        "We present and evaluate a history-conditioned firmness-prediction workflow that combines an observed prefix of smart-apple sensor readings, a requested forecast horizon and declared future temperature and relative humidity."
+      ]
     },
     {
       "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
       "url": "https://arxiv.org/abs/2612.29747",
       "source": "arXiv",
-      "date": "2026-12-21T13:00+08:00"
+      "date": "2026-12-21T13:00+08:00",
+      "excerpt": [
+        "Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models.",
+        "Recent work shows that some of these improvements are concentrated in low-rank weight updates, which raises a natural question: can we extract these updates and transfer them to another model without retraining it?"
+      ]
     },
     {
       "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
       "url": "https://arxiv.org/abs/2612.29759",
       "source": "arXiv",
-      "date": "2026-12-21T13:00+08:00"
+      "date": "2026-12-21T13:00+08:00",
+      "excerpt": [
+        "Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop.",
+        "Across eight models from 1.7B to 816B parameters, PGR consistently outperforms voting baselines."
+      ]
     },
     {
       "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
       "url": "https://arxiv.org/abs/2612.29776",
       "source": "arXiv",
-      "date": "2026-12-21T13:00+08:00"
+      "date": "2026-12-21T13:00+08:00",
+      "excerpt": [
+        "To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution.",
+        "A design question is whether the gate should see the agent's explanation."
+      ]
     },
     {
       "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
       "url": "https://arxiv.org/abs/2612.29781",
       "source": "arXiv",
-      "date": "2026-12-21T13:00+08:00"
+      "date": "2026-12-21T13:00+08:00",
+      "excerpt": [
+        "We audit 809 long-context sessions (74,175 planner steps, 123,786 tool calls) and 44 cross-platform transcripts (82.14 MB).",
+        "Exact file-edit recall stays flat through 510k active prompt tokens (98.11% above 500k versus 98.34% at 100k to 200k, $r = +0.0081$)."
+      ]
     },
     {
       "title": "两款 PS1 老游戏悄然现身 Steam：原开发商不见踪影，玩家质疑有人用 AI 重编译制作",
@@ -168,307 +266,747 @@
       "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
       "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
       "source": "TechCrunch",
-      "date": "2026-12-21T09:00+08:00"
+      "date": "2026-12-21T09:00+08:00",
+      "excerpt": [
+        "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+      ]
     },
     {
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
       "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
       "source": "TechCrunch",
-      "date": "2026-12-21T05:48+08:00"
+      "date": "2026-12-21T05:48+08:00",
+      "excerpt": [
+        "\"If it replaces human creativity, then there's a problem.\""
+      ]
     },
     {
       "title": "US Senate passes new chip export controls",
       "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
       "source": "TechCrunch",
-      "date": "2026-12-21T05:05+08:00"
+      "date": "2026-12-21T05:05+08:00",
+      "excerpt": [
+        "The House could take up the bill on Monday."
+      ]
     },
     {
       "title": "通义千问编程工具 Qwen Code v0.30.9 发布",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
       "source": "Qwen Code",
-      "date": "2026-12-21T02:54+08:00"
+      "date": "2026-12-21T02:54+08:00",
+      "excerpt": [
+        "AOT installs now run JavaScript workers with the bundled interpreter, keep CLI relaunches on the compiled app, and report a missing interpreter instead of recursing.",
+        "qwen serve now supports built-in DingTalk OAuth 2.0 login end to end, including the Web Shell login gate and 401 re-login banner on desktop and mobile."
+      ]
     },
     {
       "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
       "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
       "source": "TechCrunch",
-      "date": "2026-12-21T01:26+08:00"
+      "date": "2026-12-21T01:26+08:00",
+      "excerpt": [
+        "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
+      ]
     },
     {
       "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
       "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
       "source": "TechCrunch",
-      "date": "2026-12-21T00:10+08:00"
+      "date": "2026-12-21T00:10+08:00",
+      "excerpt": [
+        "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
+      ]
     },
     {
       "title": "通义千问编程工具 Qwen Code v0.30.8 发布",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8",
       "source": "Qwen Code",
-      "date": "2026-12-20T07:28+08:00"
+      "date": "2026-12-20T07:28+08:00",
+      "excerpt": [
+        "The runtime release workflow failed before publishing; see #21542.",
+        "A fixed release will follow."
+      ]
     },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "source": "TechCrunch",
-      "date": "2026-12-20T04:43+08:00"
+      "date": "2026-12-20T04:43+08:00",
+      "excerpt": [
+        "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
+      ]
     },
     {
       "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
       "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
       "source": "TechCrunch",
-      "date": "2026-12-20T04:05+08:00"
+      "date": "2026-12-20T04:05+08:00",
+      "excerpt": [
+        "Anthropic said, \"We expect this approach to be unpopular.\""
+      ]
     },
     {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "source": "TechCrunch",
-      "date": "2026-12-19T07:43+08:00"
+      "date": "2026-12-19T07:43+08:00",
+      "excerpt": [
+        "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+      ]
     },
     {
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
       "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
       "source": "TechCrunch",
-      "date": "2026-12-19T06:19+08:00"
+      "date": "2026-12-19T06:19+08:00",
+      "excerpt": [
+        "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+      ]
     },
     {
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
       "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "source": "TechCrunch",
-      "date": "2026-12-19T04:48+08:00"
+      "date": "2026-12-19T04:48+08:00",
+      "excerpt": [
+        "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
+      ]
     },
     {
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
       "source": "Google AI",
-      "date": "2026-12-19T00:00+08:00"
+      "date": "2026-12-19T00:00+08:00",
+      "excerpt": [
+        "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
+      ]
     },
     {
       "title": "OpenAI adds live video chat to ChatGPT",
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "source": "TechCrunch",
-      "date": "2026-12-19T00:00+08:00"
+      "date": "2026-12-19T00:00+08:00",
+      "excerpt": [
+        "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
+      ]
     },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "url": "https://openai.com/index/human-oversight-of-ai-research",
       "source": "OpenAI",
-      "date": "2026-12-18T19:30+08:00"
+      "date": "2026-12-18T19:30+08:00",
+      "excerpt": [
+        "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+      ]
     },
     {
       "title": "How we built Intelligent UI in ChatGPT",
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "source": "OpenAI",
-      "date": "2026-12-18T16:00+08:00"
+      "date": "2026-12-18T16:00+08:00",
+      "excerpt": [
+        "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+      ]
     },
     {
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "source": "OpenAI",
-      "date": "2026-12-18T16:00+08:00"
+      "date": "2026-12-18T16:00+08:00",
+      "excerpt": [
+        "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
+        "It can see what you share while listening and responding to you in real time."
+      ]
     },
     {
       "title": "Thinking Machines launches its real-time AI model in limited preview",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "source": "TechCrunch",
-      "date": "2026-12-18T09:32+08:00"
+      "date": "2026-12-18T09:32+08:00",
+      "excerpt": [
+        "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
+      ]
     },
     {
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "source": "OpenAI",
-      "date": "2026-12-18T08:00+08:00"
+      "date": "2026-12-18T08:00+08:00",
+      "excerpt": [
+        "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+      ]
     },
     {
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
       "url": "https://openai.com/business/customer-stories/qodo",
       "source": "OpenAI",
-      "date": "2026-12-18T08:00+08:00"
+      "date": "2026-12-18T08:00+08:00",
+      "excerpt": [
+        "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+      ]
     },
     {
       "title": "Market beyond your means",
       "url": "https://openai.com/index/market-beyond-your-means",
       "source": "OpenAI",
-      "date": "2026-12-18T08:00+08:00"
+      "date": "2026-12-18T08:00+08:00",
+      "excerpt": [
+        "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+      ]
     },
     {
       "title": "From better models to faster inference with Etched",
       "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI",
-      "date": "2026-12-18T08:00+08:00"
+      "date": "2026-12-18T08:00+08:00",
+      "excerpt": [
+        "OpenAI models sped up inference on Etched chips.",
+        "In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+      ]
     },
     {
       "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
       "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
       "source": "GitHub",
-      "date": "2026-12-18T07:34+08:00"
+      "date": "2026-12-18T07:34+08:00",
+      "excerpt": [
+        "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable."
+      ]
     },
     {
       "title": "通义千问编程工具 Qwen Code v0.30.6 发布",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6",
       "source": "Qwen Code",
-      "date": "2026-12-18T01:30+08:00"
+      "date": "2026-12-18T01:30+08:00",
+      "excerpt": [
+        "Clicking or tapping the context-usage ring toggles a pinned popover with View details and View snapshot actions; desktop hover still shows a preview.",
+        "Settings → Context now shows context.autoCompactThreshold as a percentage (85% by default), with Reset and a Compaction settings shortcut in the context-usage popover."
+      ]
     },
     {
       "title": "Global post-election report",
       "url": "https://openai.com/index/global-post-election-report",
       "source": "OpenAI",
-      "date": "2026-12-18T01:00+08:00"
+      "date": "2026-12-18T01:00+08:00",
+      "excerpt": [
+        "OpenAI reviews how ChatGPT helped voters find reliable information in 2026.",
+        "The report covers efforts to curb AI misuse and protect election systems."
+      ]
     },
     {
       "title": "Introducing EmbeddingGemma for Biomedicine",
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
       "source": "Google AI",
-      "date": "2026-12-18T01:00+08:00"
+      "date": "2026-12-18T01:00+08:00",
+      "excerpt": [
+        "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
+      ]
     },
     {
       "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
       "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
       "source": "Google AI",
-      "date": "2026-12-18T01:00+08:00"
+      "date": "2026-12-18T01:00+08:00",
+      "excerpt": [
+        "The new Google Finance app is now on iOS.",
+        "Track portfolios with real-time data and get instant AI insights."
+      ]
     },
     {
       "title": "What artists taught us about creative tools in 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
       "source": "Google AI",
-      "date": "2026-12-17T22:00+08:00"
+      "date": "2026-12-17T22:00+08:00",
+      "excerpt": [
+        "Filmmakers, musicians, designers, and curators showed us what they need from creative tools.",
+        "Here are 4 takeaways from 2026."
+      ]
     },
     {
       "title": "通义千问编程工具 Qwen Code v0.30.5 发布",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5",
       "source": "Qwen Code",
-      "date": "2026-12-17T09:19+08:00"
+      "date": "2026-12-17T09:19+08:00",
+      "excerpt": [
+        "Qwen Code can proactively enter read-only Plan mode when scope or approach is ambiguous, then restore the previous permission after plan approval.",
+        "PostToolUse hooks can return updatedToolOutput with llmContent to replace the tool output the model sees, while tool effects and display stay unchanged."
+      ]
     },
     {
       "title": "PerfectTed is making AI everyone’s advantage",
       "url": "https://openai.com/business/customer-stories/perfectted",
       "source": "OpenAI",
-      "date": "2026-12-17T08:00+08:00"
+      "date": "2026-12-17T08:00+08:00",
+      "excerpt": [
+        "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+      ]
     },
     {
       "title": "How to use evals to make GitHub Copilot more effective",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
       "source": "GitHub",
-      "date": "2026-12-17T01:31+08:00"
+      "date": "2026-12-17T01:31+08:00",
+      "excerpt": [
+        "This step-by-step guide will help you make and improve the skills you use every day."
+      ]
     },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "Google AI",
-      "date": "2026-12-17T00:00+08:00"
+      "date": "2026-12-17T00:00+08:00",
+      "excerpt": [
+        "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+      ]
     },
     {
       "title": "How Deutsche Telekom turns conversation into connection",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "source": "OpenAI",
-      "date": "2026-12-16T08:00+08:00"
+      "date": "2026-12-16T08:00+08:00",
+      "excerpt": [
+        "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+      ]
     },
     {
       "title": "How Brex is testing Daybreak to speed up security reviews",
       "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "source": "OpenAI",
-      "date": "2026-12-16T08:00+08:00"
+      "date": "2026-12-16T08:00+08:00",
+      "excerpt": [
+        "Brex is testing Daybreak in application security.",
+        "Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+      ]
     },
     {
       "title": "通义千问编程工具 Qwen Code v0.30.3 发布",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.3",
       "source": "Qwen Code",
-      "date": "2026-12-16T03:20+08:00"
+      "date": "2026-12-16T03:20+08:00",
+      "excerpt": [
+        "Session PR detail cards gain Update branch and Dismiss requested changes actions, plus single-PR refresh in the conversation header PR entry.",
+        "Sessions auto-compact once and retry the pending request when a provider rejects repetitive tool calls, even below the normal token threshold."
+      ]
     },
     {
       "title": "Dynamic Weird Machine Programming",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "source": "OpenAI",
-      "date": "2026-12-16T02:00+08:00"
+      "date": "2026-12-16T02:00+08:00",
+      "excerpt": [
+        "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
+        "Some flaws may be more reliably exploitable than previously thought."
+      ]
+    },
+    {
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "date": "2026-12-16T02:00+08:00",
+      "excerpt": [
+        "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+      ]
     },
     {
       "title": "A more helpful creative agent in Google Flow",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "source": "Google AI",
-      "date": "2026-12-16T02:00+08:00"
+      "date": "2026-12-16T02:00+08:00",
+      "excerpt": [
+        "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace."
+      ]
     },
     {
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
       "source": "Google AI",
-      "date": "2026-12-16T01:30+08:00"
+      "date": "2026-12-16T01:30+08:00",
+      "excerpt": [
+        "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation."
+      ]
     },
     {
       "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
       "source": "GitHub",
-      "date": "2026-12-16T00:00+08:00"
+      "date": "2026-12-16T00:00+08:00",
+      "excerpt": [
+        "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1."
+      ]
     },
     {
       "title": "How scientists really use AI, according to new data",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
       "source": "Google AI",
-      "date": "2026-12-15T23:00+08:00"
+      "date": "2026-12-15T23:00+08:00",
+      "excerpt": [
+        "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions."
+      ]
     },
     {
       "title": "通义千问编程工具 Qwen Code v0.30.2 发布",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.2",
       "source": "Qwen Code",
-      "date": "2026-12-15T22:28+08:00"
+      "date": "2026-12-15T22:28+08:00",
+      "excerpt": [
+        "Goal verifier feedback is retained until the continuation carrying it reaches the model, so rejected completions keep their reason.",
+        "Adds a one-click Care Mode preset with high-contrast colors and thick focus rings, persisted locally and synced across tabs without affecting host page styles."
+      ]
     },
     {
       "title": "3 things we learned from 60 million AI interactions",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "source": "Google AI",
-      "date": "2026-12-15T22:00+08:00"
+      "date": "2026-12-15T22:00+08:00",
+      "excerpt": [
+        "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work.",
+        "Here’s what else our latest ATLAS data shows."
+      ]
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI",
+      "date": "2026-12-15T16:00+08:00",
+      "excerpt": [
+        "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+      ]
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI",
+      "date": "2026-12-15T14:00+08:00",
+      "excerpt": [
+        "Enterprise AI use more than doubled in 2026, and agents spread across industries.",
+        "See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+      ]
     },
     {
       "title": "通义千问编程工具 Qwen Code v0.30.1 发布",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.1",
       "source": "Qwen Code",
-      "date": "2026-12-15T13:10+08:00"
+      "date": "2026-12-15T13:10+08:00",
+      "excerpt": [
+        "Remote qwen serve deployments gain built-in GitHub and OIDC OAuth 2.0 login with short-lived revocable HttpOnly session cookies against an identity allowlist.",
+        "Web Shell can ask a question mid-turn while the agent keeps working, and the answer reaches the agent with the next tool result."
+      ]
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI",
+      "date": "2026-12-15T04:00+08:00",
+      "excerpt": [
+        "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop.",
+        "Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+      ]
+    },
+    {
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "date": "2026-12-15T02:00+08:00",
+      "excerpt": [
+        "Skydive lets ChatGPT see and operate your Mac in real time.",
+        "Give it typed or voice instructions and guide it while it works."
+      ]
+    },
+    {
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI",
+      "date": "2026-12-15T02:00+08:00",
+      "excerpt": [
+        "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+      ]
+    },
+    {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI",
+      "date": "2026-12-14T20:00+08:00",
+      "excerpt": [
+        "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+      ]
+    },
+    {
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI",
+      "date": "2026-12-14T08:00+08:00",
+      "excerpt": [
+        "MIXI uses Codex to test mobile games and build tools across teams.",
+        "One employee who had never coded connected a robot to a sensor for a trial in about a week."
+      ]
+    },
+    {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI",
+      "date": "2026-12-14T08:00+08:00",
+      "excerpt": [
+        "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+      ]
+    },
+    {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI",
+      "date": "2026-12-14T08:00+08:00",
+      "excerpt": [
+        "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
+      ]
     },
     {
       "title": "通义千问编程工具 Qwen Code v0.30.0 发布",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
       "source": "Qwen Code",
-      "date": "2026-12-14T02:52+08:00"
+      "date": "2026-12-14T02:52+08:00",
+      "excerpt": [
+        "Web Shell sidebar rename adds an on-demand AI title generation button that fills the draft for review without overwriting existing titles.",
+        "Hooks gain persistent per-hook disabling, session-scoped circuit breaking with recovery, and read-only health diagnosis via status surfaces."
+      ]
     },
     {
       "title": "DeepSeek-V4.1-Flash-1214 更新",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-更新",
       "source": "DeepSeek",
-      "date": "2026-12-14T00:00+08:00"
+      "date": "2026-12-14T00:00+08:00",
+      "excerpt": [
+        "API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。",
+        "Terminal Bench 4.1: 61.1"
+      ]
     },
     {
       "title": "通义千问编程工具 Qwen Code v0.29.10 发布",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10",
       "source": "Qwen Code",
-      "date": "2026-12-12T13:17+08:00"
+      "date": "2026-12-12T13:17+08:00",
+      "excerpt": [
+        "_See the complete change list below._",
+        "No known breaking changes."
+      ]
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "date": "2026-12-12T03:00+08:00",
+      "excerpt": [
+        "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+      ]
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "date": "2026-12-11T08:00+08:00",
+      "excerpt": [
+        "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber.",
+        "Its browser engineers assess the findings and review fixes before they reach users."
+      ]
     },
     {
       "title": "New updates to SynthID Detector",
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "source": "Google AI",
-      "date": "2026-12-11T01:00+08:00"
+      "date": "2026-12-11T01:00+08:00",
+      "excerpt": [
+        "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API.",
+        "See what's new."
+      ]
     },
     {
       "title": "Playground is expanding to more countries and languages around the world.",
       "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
       "source": "Google AI",
-      "date": "2026-12-11T01:00+08:00"
+      "date": "2026-12-11T01:00+08:00",
+      "excerpt": [
+        "Google Playground expands to 30+ new countries and 40+ languages.",
+        "Build and share browser games without writing code."
+      ]
     },
     {
       "title": "Search Live adds new visual responses for your voice conversations.",
       "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
       "source": "Google AI",
-      "date": "2026-12-11T01:00+08:00"
+      "date": "2026-12-11T01:00+08:00",
+      "excerpt": [
+        "Google Search Live now delivers visual responses to support voice conversations.",
+        "Get the details."
+      ]
+    },
+    {
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": "Google AI",
+      "date": "2026-12-11T00:00+08:00",
+      "excerpt": [
+        "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers."
+      ]
+    },
+    {
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "OpenAI",
+      "date": "2026-12-10T23:00+08:00",
+      "excerpt": [
+        "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund.",
+        "The goal is to help stalled housing projects in San Francisco break ground."
+      ]
+    },
+    {
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI",
+      "date": "2026-12-10T22:00+08:00",
+      "excerpt": [
+        "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI.",
+        "Learn how to secure your account, manage data, and report concerns."
+      ]
+    },
+    {
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source": "OpenAI",
+      "date": "2026-12-10T20:00+08:00",
+      "excerpt": [
+        "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
+      ]
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI",
+      "date": "2026-12-10T16:00+08:00",
+      "excerpt": [
+        "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks.",
+        "GPT-6.2 Astra matched expert results on some simpler molecular structures."
+      ]
+    },
+    {
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Google AI",
+      "date": "2026-12-10T06:30+08:00",
+      "excerpt": [
+        "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
+      ]
     },
     {
       "title": "Creative coding from algoraves to quantum computing",
       "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
       "source": "GitHub",
-      "date": "2026-12-10T02:29+08:00"
+      "date": "2026-12-10T02:29+08:00",
+      "excerpt": [
+        "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself."
+      ]
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI",
+      "date": "2026-12-10T02:00+08:00",
+      "excerpt": [
+        "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+      ]
+    },
+    {
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "source": "Google AI",
+      "date": "2026-12-10T01:00+08:00",
+      "excerpt": [
+        "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa.",
+        "Get the details."
+      ]
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI",
+      "date": "2026-12-10T00:00+08:00",
+      "excerpt": [
+        "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+      ]
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "OpenAI",
+      "date": "2026-12-09T17:00+08:00",
+      "excerpt": [
+        "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries.",
+        "Explore the findings, methodology and limits."
+      ]
+    },
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "date": "2026-12-09T02:00+08:00",
+      "excerpt": [
+        "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+      ]
+    },
+    {
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "source": "Google AI",
+      "date": "2026-12-09T01:00+08:00",
+      "excerpt": [
+        "Create and edit images in Google Search with Nano Banana 3.",
+        "Enjoy precise step-by-step editing and transparent backgrounds."
+      ]
+    },
+    {
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "Google AI",
+      "date": "2026-12-09T01:00+08:00",
+      "excerpt": [
+        "Review your 2026 results with Ask Advisor in Google Analytics.",
+        "Use conversational Gemini insights to diagnose performance."
+      ]
+    },
+    {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI",
+      "date": "2026-12-08T16:00+08:00",
+      "excerpt": [
+        "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
+      ]
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI",
+      "date": "2026-12-08T13:00+08:00",
+      "excerpt": [
+        "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement.",
+        "OpenAI engineers will continue working with the investment firm’s teams."
+      ]
+    },
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI",
+      "date": "2026-12-08T02:00+08:00",
+      "excerpt": [
+        "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
+      ]
     },
     {
       "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
       "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
       "source": "GitHub",
-      "date": "2026-12-08T00:54+08:00"
+      "date": "2026-12-08T00:54+08:00",
+      "excerpt": [
+        "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task.",
+        "Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index."
+      ]
     }
   ]
 }

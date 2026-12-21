@@ -164,6 +164,10 @@ def render(paths, notes):
     from digest import build
     snapshot = read(ROOT / "news.json", dict(checked=item["time"], articles=[], failed=[]))
     bulletin = build(snapshot, translations, read(ROOT / "readings.json", {}))
+    from brief import summarize
+    for story in bulletin["picks"]:
+        story["brief"] = summarize(story, machine)
+        story.pop("excerpt", None)
     for article in bulletin["articles"] + bulletin["picks"]:
         if not article["zh"]:
             article["mt"] = machine.get(key(article["title"]), "")

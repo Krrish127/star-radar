@@ -33,7 +33,7 @@ TECH = re.compile(
     r"\b(llms?|gpt|copilot|codex|gemini|claude|agents?|agentic|models?|reasoning|inference|evals?|"
     r"benchmarks?|training|multimodal|developer|research|coding|api|sdk|safety|regulation|privacy|"
     r"security|oversight|governance|chips?|open.source|computer use|speech|generative)\b", re.I)
-RELEASE = re.compile(r"开源|发布|推出|上线|开放(?!合作)|更新|\b(introducing|announcing|launch\w*|releas\w*|preview|open.source)\b", re.I)
+RELEASE = re.compile(r"开源|发布|推出|上线|开放(?!合作)|更新|\b(meet|introducing|announcing|launch\w*|releas\w*|preview|open.source)\b", re.I)
 
 
 def signals(item, checked, annotated):
@@ -58,6 +58,8 @@ def signals(item, checked, annotated):
         weight, why = 14, "工具版本更新"
     elif source == "arXiv":
         weight, why = 16, "研究进展"
+    elif source in OFFICIAL and re.match(r"^(meet |introducing |announcing )", title, re.I):
+        weight, why = 36, "官方发布"
     elif release and technical:
         weight, why = 32, "技术发布"
     elif technical:
@@ -128,9 +130,13 @@ def build(snapshot, translations, notes):
         zh = translations.get(url, "")
         item = dict(raw, zh=zh, topic=note.get("topic") or topic(dict(raw, title=raw["title"]+" "+zh)))
         item.update(signals(item, snapshot["checked"], bool(note)))
+        if note:
+            item["priority"] += 8 * (note.get("stars", 3) - 3) if item["priority"] else 0
         articles.append(item)
     # A new week's releases must not displace the last week's stories.
     week = [dict(a) for a in articles if start.isoformat() <= a["date"][:10] <= end.isoformat()]
+    for a in articles:
+        a.pop("excerpt", None)
     mark_duplicates(articles)
     mark_duplicates(week)
     week = [a for a in week if a["priority"]]
@@ -138,7 +144,8 @@ def build(snapshot, translations, notes):
     # Prefer annotated items, then distinct subjects, publishers and release news.
     picks, sources, subjects = [], Counter(), Counter()
     def score(a):
-        return (a["url"] in notes, not subjects[a["topic"]], not sources[a["source"]],
+        return (a["url"] in notes, notes.get(a["url"], {}).get("stars", 0),
+                bool(a.get("excerpt")), not subjects[a["topic"]], not sources[a["source"]],
                 a["priority"], a["date"])
 
     while week and len(picks) < 5:
@@ -150,6 +157,7 @@ def build(snapshot, translations, notes):
         subjects[item["topic"]] += 1
         note = notes.get(item["url"])
         _, question, action = TOPICS[item["topic"]]
-        picks.append(dict(item, note=note, question=question, action=action))
+        rating = note.get("stars", 4) if note else (5 if item["priority"] >= 58 else 4 if item["priority"] >= 42 else 3)
+        picks.append(dict(item, note=note, stars=rating, question=question, action=action))
     return dict(topics=list(TOPICS), checked=snapshot["checked"], failed=snapshot["failed"], articles=articles,
                 start=start.isoformat(), end=end.isoformat(), picks=picks)
