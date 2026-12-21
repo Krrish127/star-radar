@@ -5,7 +5,7 @@ function showHistory(card,r,btn){
  if(old){old.remove();return}
  const panel=node(card,'div','chart');
  const points=dates.filter(d=>d<=r.asOf).reverse().map(d=>({
-   day:d, stars:historyData[d].rows.find(row=>row.id===r.id)?.stars
+   day:d, stars:[...historyData[d].rows,...historyData[d].picks].find(row=>row.id===r.id)?.stars
  })).filter(p=>p.stars!==undefined);
  const first=points[0],last=points[points.length-1],diff=last.stars-first.stars;
  node(panel,'strong','',points.length+' 次记录 · '+(points.length===1?'首次记录 '+first.stars.toLocaleString()+' Star':'观测期净变化 '+(diff>0?'+':'')+diff.toLocaleString()));

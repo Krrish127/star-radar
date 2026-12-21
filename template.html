@@ -13,6 +13,7 @@
   <a class="logo" href="#explore"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M35 17a16 16 0 1 1-13-13M29 20a9 9 0 1 1-9-9M20 20l11-11"/></g><path fill="currentColor" d="M31 0q1 7 8 8-7 1-8 8-1-7-8-8 7-1 8-8"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg>Star Radar</a>
   <nav aria-label="栏目">
    <a href="#explore" data-icon="compass">发现项目</a>
+   <a href="#picks" data-icon="rise">新秀推荐</a>
    <a href="#insights" data-icon="spark">AI 解读</a>
    <a href="#news" data-icon="paper">AI 资讯</a>
    <a href="#saved" data-icon="bookmark">我的收藏 <span id="count">0</span></a>
@@ -32,12 +33,21 @@
    <p id="sub"></p>
   </div>
  </section>
+ <section id="preferences" hidden>
+  <div class="prefTop"><strong>我的兴趣</strong><small>多选后优先展示，偏好仅保存在本机</small><button id="clearInterests">清空兴趣</button></div>
+  <div id="interests" role="group" aria-label="感兴趣的方向"></div>
+  <div class="prefBottom">
+   <label><input id="useSaved" type="checkbox">参考我的收藏</label>
+   <label><input id="smallOnly" type="checkbox">仅看 10–79 Star</label>
+   <details><summary>如何推荐？</summary><p>从近 7 个 UTC 自然日创建、近期更新的项目中选取两个 Star 区间的样本，排除当日热门榜重复项。优先匹配所选兴趣和收藏类别，再看创建时间、低 Star、昨日增长和 Fork 数。方向靠关键词识别，推荐不代表安全审查或增长预测。</p></details>
+  </div>
+ </section>
  <section aria-label="筛选与排序">
   <div class="filters">
    <label class="search" data-icon="search"><input id="query" type="search" aria-label="搜索" autocomplete="off" placeholder="搜索项目名称、作者或关键词"><kbd>/</kbd></label>
    <label class="select" data-icon="calendar"><select aria-label="快照日期" id="date"></select></label>
    <label class="select" data-icon="code"><select aria-label="编程语言" id="lang"></select></label>
-   <label class="select" data-icon="sort"><select aria-label="排序" id="order"><option value="stars">Star 总数</option><option value="delta">昨日净增</option><option value="created">最新创建</option></select></label>
+   <label class="select" data-icon="sort"><select aria-label="排序" id="order"><option value="match" hidden>推荐排序</option><option value="stars">Star 总数</option><option value="delta">昨日净增</option><option value="created">最新创建</option></select></label>
    <button id="rising" class="control" aria-pressed="false" data-icon="rise">只看增长</button>
    <button id="download" class="control" data-icon="download" title="导出当前结果为 JSON" aria-label="导出 JSON"></button>
   </div>
@@ -58,6 +68,7 @@
 const historyData=__HISTORY__;
 const headlines=__NEWS__;
 __CHART__
+__MATCH__
 __APP__
 </script>
 </body>

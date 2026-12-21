@@ -24,12 +24,15 @@ def save(path, content):
     tmp.replace(path)
 
 
-def fetch(day):
+def fetch(day, *, stars=">5", sort="stars", limit=30):
     # GitHub 按 UTC 的日历日期查询，包含今天。
-    params = urlencode(dict(q=f"created:>{day - timedelta(days=7)} stars:>5",
-                            sort="stars", order="desc", per_page=30))
+    query = f"created:>{day - timedelta(days=7)} stars:{stars}"
+    if sort == "updated":
+        query += " archived:false fork:false is:public"
+    params = urlencode(dict(q=query,
+                            sort=sort, order="desc", per_page=limit))
     url = "https://api.github.com/search/repositories?" + params
-    response = subprocess.check_output(["/usr/bin/curl", "-q", "-fsS", "--max-time",
+    response = subprocess.check_output(["/usr/bin/curl", "-q", "-fsS", "--compressed", "--max-time",
                                         "25", "--retry", "1", url])
     return json.loads(response)
 
@@ -89,6 +92,11 @@ def main():
     if not args.offline:
         result = read(args.import_file, {}) if args.import_file else fetch(now.astimezone(timezone.utc).date())
         record = dict(time=now.isoformat(timespec="minutes"), rows=extract(result))
+        if not args.import_file:
+            from discovery import collect
+            record["picks"], record["missing"] = collect(
+                now.astimezone(timezone.utc).date(), record["rows"], fetch, extract)
+            print("新秀候选数", len(record["picks"]), "未取到的区间", record["missing"])
         save(DATA / f"{day}.json", json.dumps(record, ensure_ascii=False, indent=2))
         from news import refresh
         news_path = ROOT / "news.json"
@@ -118,11 +126,14 @@ def render(paths, notes):
     for path in paths[-30:]:
         item = read(path, {})
         prev = datetime.fromisoformat(path.stem).date() - timedelta(days=1)
-        yesterday = read(DATA / f"{prev}.json", {}).get("rows", [])
+        prior = read(DATA / f"{prev}.json", {})
+        yesterday = prior.get("rows", []) + prior.get("picks", [])
+        picks = compare(item.get("picks", []), yesterday, notes)
         rows = compare(item["rows"], yesterday, notes)
-        for row in rows:
+        for row in rows + picks:
             row["insight"] = insights.get(str(row["id"]), "")
-        history[path.stem] = dict(time=item["time"], rows=rows)
+        history[path.stem] = dict(time=item["time"], rows=rows, picks=picks, missing=item.get("missing", []),
+                                  picksTime=item.get("picks_time", item["time"]))
     template = (ROOT / "template.html").read_text(encoding="utf-8")
     def inline(value):
         return json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
@@ -132,6 +143,7 @@ def render(paths, notes):
     parts = {
         "STYLE": (ROOT / "style.css").read_text(encoding="utf-8"),
         "APP": (ROOT / "app.js").read_text(encoding="utf-8"),
+        "MATCH": (ROOT / "match.js").read_text(encoding="utf-8"),
         "CHART": (ROOT / "chart.js").read_text(encoding="utf-8"),
         "HISTORY": inline(history),
         "NEWS": inline(articles),

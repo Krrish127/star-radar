@@ -11,5 +11,6 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m unittest -v
+      - run: node test_match.js
       - run: python3 tracker.py --offline
       - run: git diff --exit-code -- index.html

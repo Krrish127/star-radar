@@ -56,3 +56,13 @@ python3 tracker.py --offline --readme-model MODEL --limit 5
 ## 开发
 
 修改 template.html、style.css、app.js 或 chart.js 后运行 `python3 tracker.py --offline`。生成器将样式、脚本、项目数据和资讯内嵌到一个 HTML 文件中。提交源文件时请一并提交更新后的 index.html。主题分类规则在 app.js 的 rules 中。新闻来源及允许的域名在 news.py 的 FEEDS 中。更新新闻时无需 AI 密钥。
+
+## [新秀推荐](https://krrish127.github.io/star-radar/#picks)
+
+在「我的兴趣」多选方向，匹配项目会排到前面。下方的分类按钮则只显示该主分类。勾选「仅看 10–79 Star」可专看小项目。兴趣和收藏只留在当前浏览器，选择不会改变 GitHub 的采集请求。
+
+每天从最近 7 个 UTC 自然日创建的项目中，按最近更新分别取 10–79、80–499 Star 两组，每组最多 60 个。去除热门榜重复项、Fork、归档仓库、缺少语言、简介、代码体积或明确 SPDX 许可证的仓库，并按关键词过滤部分推广内容。某组获取失败会在页面提示。这里只是抽样，未审计项目代码或验证 Star 来源。
+
+推荐排序优先考虑所选主题，再参考已收藏项目的主分类（可关闭），最后按新鲜度、较小的 Star 规模、相邻快照的净增长和 Fork 数综合排序。规则见 match.js。没有前日记录时不推测增长。上榜记录可跨新秀和热门榜追踪。每日云端采集不调用模型，未配中文简介的项目展示原文。
+
+开发时可运行 `node test_match.js` 检查排序，运行 `python3 -m unittest -v` 检查采集和页面生成。

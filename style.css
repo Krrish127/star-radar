@@ -128,3 +128,46 @@ footer{color:var(--muted);font-size:13px;align-items:flex-start;margin:20px 0 40
  .filters:has(label[hidden]):not(.articles) #rising{grid-column:1/3;grid-row:3}
  .filters:has(label[hidden]):not(.articles) #download{grid-row:3;grid-column:3}
 }
+#preferences{border:1px solid var(--line);background:var(--surface);padding:19px 23px;border-radius:16px;box-shadow:var(--shade);margin-bottom:20px}
+#interests,.prefTop,.prefBottom{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.prefTop strong{font-size:16px}
+.prefTop small,.prefBottom{color:var(--muted);font-size:13px}
+#clearInterests{margin-left:auto;color:var(--accent);font-size:13px}
+#interests{margin:14px 0}
+#interests button{background:var(--soft);padding:7px 13px;border:1px solid var(--line);border-radius:24px}
+#interests button:before{content:'+'}
+#interests [aria-pressed=true]{color:var(--accent);border-color:var(--accent);background:var(--tint)}
+#interests [aria-pressed=true]:before{content:'✓'}
+.prefBottom input{accent-color:var(--accent);margin:0;width:15px;height:15px}
+.prefBottom label{cursor:pointer}
+.prefBottom details{margin-left:auto}
+.prefBottom summary{margin:0 0 0 auto}
+.prefBottom details[open]{width:100%}
+.prefBottom p{margin:8px 0 0}
+.reason{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--green);margin:0 0 10px}
+.reason .icon{width:15px;height:15px}
+@media(max-width:1080px){nav{gap:14px}.top{gap:20px}}
+@media(max-width:960px){nav .icon{display:none}}
+@media(max-width:620px){
+ #preferences{padding:15px}
+ #interests,.prefTop,.prefBottom{gap:8px}
+ #interests button{font-size:13px;padding:6px 10px;gap:4px}
+ .prefTop small{width:100%;order:3}
+ .prefBottom{font-size:12px}
+ .prefBottom details{margin-left:0}
+ nav{gap:5px;font-size:12px}
+ nav a{font-size:12px;white-space:nowrap}
+}
+@media(max-width:385px){#count{display:none}}
+
+@media(max-width:620px){
+ main:has(#preferences:not([hidden])) .intro{padding-block:14px}
+ main:has(#preferences:not([hidden])) .intro h1{font-size:22px;margin:4px 0}
+ main:has(#preferences:not([hidden])) .intro p{font-size:12px}
+ main:has(#preferences:not([hidden])) .switches{overflow-x:auto;margin:10px 0 0}
+ main:has(#preferences:not([hidden])) #categories{flex-wrap:nowrap}
+ main:has(#preferences:not([hidden])) .line{margin:9px 1px}
+ main:has(#preferences:not([hidden])) #status{font-size:12px;max-width:74%}
+ #preferences{margin-bottom:14px}
+ #interests{margin:10px 0}
+}

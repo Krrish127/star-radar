@@ -128,25 +128,44 @@ function drawSky(){
 new ResizeObserver(drawSky).observe($('sky'));
 
 const rules=[
-  ['创意设计',/3d|blender|video|photo|image|drawing|动画|图像|绘图|设计|渲染|建模/i],
-  ['AI 智能体',/\bagents?\b|skydive|siri|智能体|操作电脑|桌面助手|\bmcp\b/i],
+  ['创意设计',/3d|blender|video|photo|image generation|drawing|animation|avatar|renderer|动画|图像|绘图|设计|渲染|建模/i],
+  ['AI 智能体',/\bagents?\b|skydive|freefall|siri|智能体|操作电脑|桌面助手|\bmcp\b/i],
   ['AI 模型',/\b(ai|llm|gpt|model|models|inference|transformer|ollama)\b|训练|模型|推理/i],
-  ['开发工具',/coding|programming|compiler|framework|sdk|debug|developer|编程|开发|代码|脚本|编译/i],
-  ['系统硬件',/macos|linux|ios|esp32|android|hardware|windows|硬件|设备|驱动/i],
+  ['开发工具',/coding|programming|compiler|framework|sdk|debug|developer|rattle|terminal|library|\bcli\b|\badb\b|编程|开发|代码|脚本|编译/i],
+  ['系统硬件',/macos|linux|ios|esp32|android|hardware|windows|kernel|apple silicon|硬件|设备|驱动/i],
 ];
 function classify(row){
-  const text=[row.name,row.summary,row.description].join(' ');
-  return rules.find(([,pattern])=>pattern.test(text))?.[0]||'其他'
+  return topicsOf(row)[0]
 }
 const colors={Python:'#3776ab',Rust:'#da7646',JavaScript:'#efc42a',TypeScript:'#3686d1',HTML:'#eb6742',Go:'#16a9bd',C:'#8091a6','C++':'#dc5482',Java:'#bd6229',Swift:'#f55d35',Kotlin:'#9272ed',PowerShell:'#427fc4'};
 const latest=new Map();
 for(const date of dates){
   $('date').add(new Option(date,date));
-  for(const r of historyData[date].rows){
+  for(const r of [...historyData[date].rows,...historyData[date].picks]){
     r.asOf=date;r.category=classify(r);
     if(!latest.has(r.id))latest.set(r.id,r)
   }
 }
+const interests=new Set(load('interests',[]));
+$('useSaved').checked=load('useSaved',true);
+$('useSaved').onchange=()=>{store('useSaved',$('useSaved').checked);render()};
+$('smallOnly').onchange=render;
+function saveInterests(){
+  store('interests',[...interests]);
+  for(const btn of $('interests').children)btn.setAttribute('aria-pressed',String(interests.has(btn.textContent)));
+  $('order').value='match';
+  render()
+}
+for(const [topic] of rules){
+  const btn=node($('interests'),'button','',topic);
+  btn.setAttribute('aria-pressed',String(interests.has(topic)));
+  btn.onclick=()=>{
+    if(interests.has(topic))interests.delete(topic);
+    else interests.add(topic);
+    saveInterests()
+  }
+}
+$('clearInterests').onclick=()=>{interests.clear();saveInterests()};
 const bookmarks=new Map();
 for(const row of load('saved',[])){
   if(Number.isInteger(row?.id)&&/^[\w-]+\/[\w.-]+$/.test(row.name))bookmarks.set(row.id,latest.get(row.id)||row)
@@ -164,6 +183,7 @@ function toggleMark(el,r){
   else bookmarks.set(r.id,latest.get(r.id)||r);
   if(store('saved',[...bookmarks.values()]))notice(removing?'已取消收藏':'已收藏到当前浏览器');
   markState(el,r);$('count').textContent=bookmarks.size;
+  if(tab==='picks'&&$('useSaved').checked)render();
   if(tab==='saved'){
     const selected=$('lang').value;
     languages();
@@ -182,6 +202,10 @@ function project(row,i,list){
   node(name,'span','owner',owner+' / ');
   name.append(repo);title.append(icon('external'));
   node(info,'p','',row.summary||row.description||'暂无简介');
+  if(tab==='picks'){
+    const reason=node(info,'div','reason',row.reasons.join(' · '));
+    reason.prepend(icon('spark'))
+  }
   const meta=node(info,'div','meta');
   node(meta,'span','tag',row.category);
   node(meta,'span','',tab==='saved'?'最后上榜 '+row.asOf:row.created+' 创建');
@@ -226,7 +250,10 @@ function newsItem(item,list){
 function dataset(){
   if(tab==='news')return headlines;
   if(tab==='saved')return [...bookmarks.values()];
-  const rows=historyData[$('date').value].rows;
+  const current=historyData[$('date').value];
+  if(tab==='picks')return recommend(current.picks,interests,bookmarks,$('useSaved').checked,
+    new Date(current.time).toISOString().slice(0,10));
+  const rows=current.rows;
   return tab==='insights'?rows.filter(row=>row.insight):rows
 }
 function render(){
@@ -247,12 +274,13 @@ function render(){
     btn.onclick=()=>{category=tag;render();$('categories').querySelector('[aria-pressed=true]').focus({preventScroll:true})}
   }
   const visible=items.filter(r=>{
+    if(tab==='picks'&&$('smallOnly').checked&&r.stars>=80)return false;
     const fields=articles?[r.title,r.zh,r.source]:[r.name,r.summary,r.description,r.insight,r.language,r.category];
     return (!category||category===(articles?r.source:r.category))&&
       (articles||((!lang||lang===r.language)&&(!rising||r.delta>0)))&&
       fields.join(' ').toLowerCase().includes(q)
   });
-  if(!articles)visible.sort((a,b)=>sort==='created'?b.created.localeCompare(a.created):
+  if(!articles&&sort!=='match')visible.sort((a,b)=>sort==='created'?b.created.localeCompare(a.created):
     (b[sort]??-Infinity)-(a[sort]??-Infinity)||b.stars-a.stars);
   selection=visible;
   $('count').textContent=bookmarks.size;
@@ -261,16 +289,21 @@ function render(){
   $('listMode').setAttribute('aria-pressed',String(!grid));
   $('gridMode').setAttribute('aria-pressed',String(grid));
   $('download').disabled=!visible.length;
-  const time=historyData[$('date').value].time;
+  const snapshot=historyData[$('date').value];
+  const time=tab==='picks'?snapshot.picksTime:snapshot.time;
   $('stamp').textContent=(tab==='saved'?'榜单更新 ':articles?'榜单更新 ':'榜单采集 ')+time.slice(0,16).replace('T',' ')+'  北京时间';
   $('status').textContent='显示 '+visible.length+' / '+items.length+(articles?' 条资讯': ' 个项目')+
     (!articles&&items.length&&!comparable?' · 暂无昨日可比数据':'');
-  $('hint').textContent=articles?'查看来源发布的原文。每个来源最多保留 8 条，来源更新失败时保留旧条目。':
+  if(tab==='picks'){
+    const missing=historyData[$('date').value].missing;
+    if(missing.length)$('status').textContent+=' · 暂缺 '+missing.join('、')+' Star 数据'
+  }
+  $('hint').textContent=tab==='picks'?'每个区间取最近更新的 60 个样本，要求有简介、代码语言和明确的许可证。Star 仅反映关注度，使用前请核对原仓库。':articles?'查看来源发布的原文。每个来源最多保留 8 条，来源更新失败时保留旧条目。':
     tab==='saved'?'收藏仅保存在此浏览器。离榜后显示最后一次记录，清除浏览器数据会删除收藏。':
     '净增按相邻两天的快照计算，缺少记录时显示「—」。分类由关键词匹配，项目功能请以原仓库为准。';
   const list=$('rows');list.replaceChildren();
   if(!visible.length)node(list,'div','empty',items.length?'没有匹配的结果，试试重置筛选。':
-    tab==='saved'?'还没有收藏。在发现项目中点击书签即可保存。':articles?'暂无资讯，请稍后查看。':'当日暂无解读，试试其他日期。');
+    tab==='picks'?'当日没有新秀样本，请选择其他日期。':tab==='saved'?'还没有收藏。在发现项目中点击书签即可保存。':articles?'暂无资讯，请稍后查看。':'当日暂无解读，试试其他日期。');
   visible.forEach((r,i)=>articles?newsItem(r,list):project(r,i,list))
 }
 function languages(){
@@ -279,12 +312,13 @@ function languages(){
   for(const l of options)$('lang').add(new Option(l,l))
 }
 function reset(){
-  category='';rising=false;$('query').value='';$('order').value='stars';$('date').value=dates[0];
+  category='';rising=false;$('query').value='';$('smallOnly').checked=false;$('order').value=tab==='picks'?'match':'stars';$('date').value=dates[0];
   languages();render()
 }
 function navigate(){
   const pages={
     explore:['GitHub 新项目榜','近 7 个 UTC 自然日创建的公开仓库，按 Star 总数选取前 30 名。'],
+    picks:['新秀推荐','发现热门榜之外的早期项目，近 7 天创建，拥有 10–499 个 Star。'],
     insights:['AI 项目解读','从 README 了解使用场景、上手门槛和项目局限。'],
     saved:['我的收藏','随时回看收藏的仓库，数据更新至项目最后一次上榜。'],
     news:['AI 资讯','来自 OpenAI、Google AI 和 GitHub 的官方消息，按发布时间排列。']
@@ -292,6 +326,8 @@ function navigate(){
   const hash=location.hash.slice(1);
   tab=Object.hasOwn(pages,hash)?hash:'explore';
   const news=tab==='news';
+  $('preferences').hidden=tab!=='picks';
+  $('order').options[0].hidden=tab!=='picks';
   for(const a of document.querySelectorAll('nav a')){
     if(a.hash==='#'+tab)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')
   }
@@ -312,7 +348,8 @@ for(const id of ['listMode','gridMode'])$(id).onclick=()=>{
   grid=id==='gridMode';store('grid',grid);render()
 };
 $('download').onclick=()=>{
-  const output={time:historyData[$('date').value].time,rows:selection};
+  const snapshot=historyData[$('date').value];
+  const output={time:tab==='picks'?snapshot.picksTime:snapshot.time,rows:selection};
   const blob=new Blob([JSON.stringify(output,null,2)],{type:'application/json'});
   const a=document.createElement('a');
   a.href=URL.createObjectURL(blob);a.download='star-radar-'+tab+'-'+$('date').value+'.json';

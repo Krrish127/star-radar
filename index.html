@@ -135,6 +135,49 @@ footer{color:var(--muted);font-size:13px;align-items:flex-start;margin:20px 0 40
  .filters:has(label[hidden]):not(.articles) #rising{grid-column:1/3;grid-row:3}
  .filters:has(label[hidden]):not(.articles) #download{grid-row:3;grid-column:3}
 }
+#preferences{border:1px solid var(--line);background:var(--surface);padding:19px 23px;border-radius:16px;box-shadow:var(--shade);margin-bottom:20px}
+#interests,.prefTop,.prefBottom{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.prefTop strong{font-size:16px}
+.prefTop small,.prefBottom{color:var(--muted);font-size:13px}
+#clearInterests{margin-left:auto;color:var(--accent);font-size:13px}
+#interests{margin:14px 0}
+#interests button{background:var(--soft);padding:7px 13px;border:1px solid var(--line);border-radius:24px}
+#interests button:before{content:'+'}
+#interests [aria-pressed=true]{color:var(--accent);border-color:var(--accent);background:var(--tint)}
+#interests [aria-pressed=true]:before{content:'✓'}
+.prefBottom input{accent-color:var(--accent);margin:0;width:15px;height:15px}
+.prefBottom label{cursor:pointer}
+.prefBottom details{margin-left:auto}
+.prefBottom summary{margin:0 0 0 auto}
+.prefBottom details[open]{width:100%}
+.prefBottom p{margin:8px 0 0}
+.reason{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--green);margin:0 0 10px}
+.reason .icon{width:15px;height:15px}
+@media(max-width:1080px){nav{gap:14px}.top{gap:20px}}
+@media(max-width:960px){nav .icon{display:none}}
+@media(max-width:620px){
+ #preferences{padding:15px}
+ #interests,.prefTop,.prefBottom{gap:8px}
+ #interests button{font-size:13px;padding:6px 10px;gap:4px}
+ .prefTop small{width:100%;order:3}
+ .prefBottom{font-size:12px}
+ .prefBottom details{margin-left:0}
+ nav{gap:5px;font-size:12px}
+ nav a{font-size:12px;white-space:nowrap}
+}
+@media(max-width:385px){#count{display:none}}
+
+@media(max-width:620px){
+ main:has(#preferences:not([hidden])) .intro{padding-block:14px}
+ main:has(#preferences:not([hidden])) .intro h1{font-size:22px;margin:4px 0}
+ main:has(#preferences:not([hidden])) .intro p{font-size:12px}
+ main:has(#preferences:not([hidden])) .switches{overflow-x:auto;margin:10px 0 0}
+ main:has(#preferences:not([hidden])) #categories{flex-wrap:nowrap}
+ main:has(#preferences:not([hidden])) .line{margin:9px 1px}
+ main:has(#preferences:not([hidden])) #status{font-size:12px;max-width:74%}
+ #preferences{margin-bottom:14px}
+ #interests{margin:10px 0}
+}
 </style>
 </head>
 <body>
@@ -143,6 +186,7 @@ footer{color:var(--muted);font-size:13px;align-items:flex-start;margin:20px 0 40
   <a class="logo" href="#explore"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M35 17a16 16 0 1 1-13-13M29 20a9 9 0 1 1-9-9M20 20l11-11"/></g><path fill="currentColor" d="M31 0q1 7 8 8-7 1-8 8-1-7-8-8 7-1 8-8"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg>Star Radar</a>
   <nav aria-label="栏目">
    <a href="#explore" data-icon="compass">发现项目</a>
+   <a href="#picks" data-icon="rise">新秀推荐</a>
    <a href="#insights" data-icon="spark">AI 解读</a>
    <a href="#news" data-icon="paper">AI 资讯</a>
    <a href="#saved" data-icon="bookmark">我的收藏 <span id="count">0</span></a>
@@ -162,12 +206,21 @@ footer{color:var(--muted);font-size:13px;align-items:flex-start;margin:20px 0 40
    <p id="sub"></p>
   </div>
  </section>
+ <section id="preferences" hidden>
+  <div class="prefTop"><strong>我的兴趣</strong><small>多选后优先展示，偏好仅保存在本机</small><button id="clearInterests">清空兴趣</button></div>
+  <div id="interests" role="group" aria-label="感兴趣的方向"></div>
+  <div class="prefBottom">
+   <label><input id="useSaved" type="checkbox">参考我的收藏</label>
+   <label><input id="smallOnly" type="checkbox">仅看 10–79 Star</label>
+   <details><summary>如何推荐？</summary><p>从近 7 个 UTC 自然日创建、近期更新的项目中选取两个 Star 区间的样本，排除当日热门榜重复项。优先匹配所选兴趣和收藏类别，再看创建时间、低 Star、昨日增长和 Fork 数。方向靠关键词识别，推荐不代表安全审查或增长预测。</p></details>
+  </div>
+ </section>
  <section aria-label="筛选与排序">
   <div class="filters">
    <label class="search" data-icon="search"><input id="query" type="search" aria-label="搜索" autocomplete="off" placeholder="搜索项目名称、作者或关键词"><kbd>/</kbd></label>
    <label class="select" data-icon="calendar"><select aria-label="快照日期" id="date"></select></label>
    <label class="select" data-icon="code"><select aria-label="编程语言" id="lang"></select></label>
-   <label class="select" data-icon="sort"><select aria-label="排序" id="order"><option value="stars">Star 总数</option><option value="delta">昨日净增</option><option value="created">最新创建</option></select></label>
+   <label class="select" data-icon="sort"><select aria-label="排序" id="order"><option value="match" hidden>推荐排序</option><option value="stars">Star 总数</option><option value="delta">昨日净增</option><option value="created">最新创建</option></select></label>
    <button id="rising" class="control" aria-pressed="false" data-icon="rise">只看增长</button>
    <button id="download" class="control" data-icon="download" title="导出当前结果为 JSON" aria-label="导出 JSON"></button>
   </div>
@@ -185,7 +238,7 @@ footer{color:var(--muted);font-size:13px;align-items:flex-start;margin:20px 0 40
 </main>
 <div id="toast" role="status"></div>
 <script>
-const historyData={"2026-12-21":{"time":"2026-12-21T16:11+08:00","rows":[{"id":1497050842,"name":"walidboulanouar/freefall","stars":37056,"language":"Python","created":"2026-12-15","description":"The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.","summary":"用语音指挥 AI 看屏幕、点按钮，支持本地模型和只预演不点击的模式。","delta":null,"insight":"想让 AI 帮你操作 Mac，可以先用 Freefall 的预演模式。它会展示打算点击的位置，方便你检查它有没有理解指令。正式使用前，先确认屏幕画面和语音会发往哪个模型服务，并关闭不想分享的窗口。"},{"id":1500835946,"name":"anthropics/rattle","stars":27218,"language":"Rust","created":"2026-12-17","description":"","summary":"Anthropic 的实验性编程语言，探索如何用数学证明验证程序的行为。仅供研究。","delta":null,"insight":"如果你想弄懂“程序通过了测试”和“程序符合规格”有什么区别，可以从 Rattle 的示例入手。它尝试把正确性验证延伸到处理器执行的机器码。团队将它列为研究预览，暂不维护，也未做安全审计。"},{"id":1503277210,"name":"the-shop/mitnc","stars":16026,"language":"其他","created":"2026-12-19","description":"MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC","summary":"基于 MIT 条款修改的许可证，限制 Anthropic 使用，并非标准 MIT 许可。","delta":null,"insight":""},{"id":1500399727,"name":"jonathanmuller/NoModem","stars":8279,"language":"C","created":"2026-12-17","description":"LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.","summary":"用 ESP32-S3 探索软件无线电和 LTE 通信的硬件实验。","delta":null,"insight":""},{"id":1498030094,"name":"azakhary/humanoit","stars":5722,"language":"JavaScript","created":"2026-12-15","description":"Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.","summary":"在浏览器中雕刻 3D 人物、打理发型、设计服装和动画。","delta":null,"insight":"做游戏原型时，可以先在桌面浏览器里调整角色的脸型、头发和衣服，再观察动作下的效果。基础预览可以独立运行，布料模拟等功能还需要配套的 Companion 程序。"},{"id":1497571407,"name":"lymvista/DeskDive","stars":4667,"language":"Rust","created":"2026-12-15","description":"Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. \u003c6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.","summary":"用 Rust 编写的跨平台桌面助手，可连接多种模型来操作屏幕。","delta":null,"insight":""},{"id":1502548912,"name":"Bndrwe/bob","stars":2575,"language":"Python","created":"2026-12-18","description":"3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies.","summary":"让 AI 通过代码搭建三维场景、设置光线并生成渲染图。","delta":null,"insight":"如果你想看 AI 怎样检查自己生成的 3D 模型，可以读 README 里的杯子示例。工具会给出几何结构信息，帮助 AI 发现杯柄没有连接到杯身这类问题。Mac 上需要准备 Docker 环境。"},{"id":1499319429,"name":"SirilLM/siri-llm","stars":2437,"language":"JavaScript","created":"2026-12-16","description":"Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型","summary":"尝试用自选模型处理 Siri 的问答与绘图请求。","delta":null,"insight":""},{"id":1499823223,"name":"emberian/swarmholler","stars":2127,"language":"Python","created":"2026-12-16","description":"Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.","summary":"在本地离线搜索书目和论文索引。","delta":null,"insight":""},{"id":1503106147,"name":"khanhduytran0/3uFPSync","stars":1795,"language":"Python","created":"2026-12-19","description":"Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps","summary":"与 iOS 应用签名有关的第三方脚本，涉及凭据，需谨慎评估。","delta":null,"insight":""},{"id":1499238862,"name":"TiElixir/blender-anything","stars":1699,"language":"Python","created":"2026-12-16","description":"Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.","summary":"用手机拍摄空间，让 AI 辅助在 Blender 中按真实尺寸重建场景。","delta":null,"insight":""},{"id":1499332805,"name":"GuangYiDing/OPPO-Pad-Mini-macOS-Release","stars":1593,"language":"C++","created":"2026-12-16","description":"Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides","summary":"记录在 OPPO Pad Mini 上运行 macOS 的实验。","delta":null,"insight":""},{"id":1503435991,"name":"tiestorekeeperclient/Lossless-Scaling-Desktop","stars":1531,"language":"HTML","created":"2026-12-19","description":"Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms","summary":"提供图像缩放和画面处理功能的桌面项目。","delta":null,"insight":""},{"id":1501017030,"name":"51bodila/101-percent-of-astra-6.3","stars":1468,"language":"PowerShell","created":"2026-12-17","description":"unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install","summary":"汇集 GPT-6.3 Astra 的指令文件和配置建议，效果需自行验证。","delta":null,"insight":""},{"id":1502267087,"name":"stefaniaeth2/uncensored-ai-photo-video-generator","stars":1448,"language":"其他","created":"2026-12-18","description":"Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com","summary":"图像和视频生成工具的相关资料。","delta":null,"insight":""},{"id":1503702522,"name":"Sudhendra/pretrain-index","stars":1306,"language":"TypeScript","created":"2026-12-19","description":"Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP","summary":"整理语言模型预训练资料，通过关联图连接不同技术主题。","delta":null,"insight":""},{"id":1500150563,"name":"web-casa/divemakeup","stars":1220,"language":"Go","created":"2026-12-17","description":"Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.","summary":"用 Go 编写的跨平台桌面 AI 助手，探索实时电脑操作。","delta":null,"insight":""},{"id":1498891528,"name":"yushu-ing/MacOverseas","stars":1188,"language":"Swift","created":"2026-12-16","description":"【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）","summary":"检查 Mac 上与地区和设备配置有关的功能状态。","delta":null,"insight":""},{"id":1503565304,"name":"RitOnchain/opentick","stars":1100,"language":"HTML","created":"2026-12-19","description":"Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.","summary":"用 Rattle 编写的原生行情图表工具。","delta":null,"insight":""},{"id":1499845223,"name":"xzx34/PaperDraw","stars":1024,"language":"Python","created":"2026-12-16","description":"PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex","summary":"辅助研究者绘制论文中的图表。","delta":null,"insight":""},{"id":1497848432,"name":"MURAD135/AgeBloom","stars":956,"language":"HTML","created":"2026-12-15","description":"A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.","summary":"支持多种语言和日历的年龄计算器，可实时显示生日倒计时。","delta":null,"insight":""},{"id":1498042957,"name":"jasersandi/AI-Girlfriend-Photo-Video-Generator","stars":908,"language":"其他","created":"2026-12-15","description":"AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn","summary":"虚拟伴侣聊天与图片、短视频生成工具。","delta":null,"insight":""},{"id":1498974460,"name":"huizhi-ai/AI-IAM","stars":901,"language":"Java","created":"2026-12-16","description":"Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)","summary":"为用户与 AI 智能体管理身份、权限和网关访问规则。","delta":null,"insight":""},{"id":1501796371,"name":"TestingSpecialist999/Global-AI-API-Gateway-Rankings","stars":893,"language":"其他","created":"2026-12-18","description":"关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · ","summary":"整理第三方 AI API 服务的比较信息，排名未经独立验证。","delta":null,"insight":""},{"id":1499377149,"name":"xuliang2024/lowb","stars":875,"language":"TypeScript","created":"2026-12-16","description":"AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.","summary":"跟踪 AI 订阅及相关平台的价格和行情。","delta":null,"insight":""},{"id":1497081023,"name":"IdentityCop/car-negotiation-skill","stars":845,"language":"其他","created":"2026-12-15","description":"","summary":"暂无公开简介，需进一步阅读仓库文档。","delta":null,"insight":""},{"id":1501058831,"name":"erlansandi76/AI-Futa-Manhwa-Generator","stars":822,"language":"Python","created":"2026-12-17","description":"Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn","summary":"","delta":null,"insight":""},{"id":1501052455,"name":"arkanapatrick/AI-Waifu-Generator","stars":822,"language":"Python","created":"2026-12-17","description":"AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss","summary":"","delta":null,"insight":""},{"id":1498578373,"name":"naklecha/caramel-2","stars":814,"language":"Python","created":"2026-12-16","description":"Caramel-2, a voice model that runs on your MacBook","summary":"能在 MacBook 上运行的语音模型。","delta":null,"insight":""},{"id":1498066893,"name":"kesnsandi/Uncensored-AI-Image-Video-Generator","stars":799,"language":"其他","created":"2026-12-15","description":"Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn","summary":"","delta":null,"insight":""}]}};
+const historyData={"2026-12-21":{"time":"2026-12-21T16:11+08:00","rows":[{"id":1497050842,"name":"walidboulanouar/freefall","stars":37056,"language":"Python","created":"2026-12-15","description":"The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.","summary":"用语音指挥 AI 看屏幕、点按钮，支持本地模型和只预演不点击的模式。","delta":null,"insight":"想让 AI 帮你操作 Mac，可以先用 Freefall 的预演模式。它会展示打算点击的位置，方便你检查它有没有理解指令。正式使用前，先确认屏幕画面和语音会发往哪个模型服务，并关闭不想分享的窗口。"},{"id":1500835946,"name":"anthropics/rattle","stars":27218,"language":"Rust","created":"2026-12-17","description":"","summary":"Anthropic 的实验性编程语言，探索如何用数学证明验证程序的行为。仅供研究。","delta":null,"insight":"如果你想弄懂“程序通过了测试”和“程序符合规格”有什么区别，可以从 Rattle 的示例入手。它尝试把正确性验证延伸到处理器执行的机器码。团队将它列为研究预览，暂不维护，也未做安全审计。"},{"id":1503277210,"name":"the-shop/mitnc","stars":16026,"language":"其他","created":"2026-12-19","description":"MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC","summary":"基于 MIT 条款修改的许可证，限制 Anthropic 使用，并非标准 MIT 许可。","delta":null,"insight":""},{"id":1500399727,"name":"jonathanmuller/NoModem","stars":8279,"language":"C","created":"2026-12-17","description":"LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.","summary":"用 ESP32-S3 探索软件无线电和 LTE 通信的硬件实验。","delta":null,"insight":""},{"id":1498030094,"name":"azakhary/humanoit","stars":5722,"language":"JavaScript","created":"2026-12-15","description":"Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.","summary":"在浏览器中雕刻 3D 人物、打理发型、设计服装和动画。","delta":null,"insight":"做游戏原型时，可以先在桌面浏览器里调整角色的脸型、头发和衣服，再观察动作下的效果。基础预览可以独立运行，布料模拟等功能还需要配套的 Companion 程序。"},{"id":1497571407,"name":"lymvista/DeskDive","stars":4667,"language":"Rust","created":"2026-12-15","description":"Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. \u003c6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.","summary":"用 Rust 编写的跨平台桌面助手，可连接多种模型来操作屏幕。","delta":null,"insight":""},{"id":1502548912,"name":"Bndrwe/bob","stars":2575,"language":"Python","created":"2026-12-18","description":"3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies.","summary":"让 AI 通过代码搭建三维场景、设置光线并生成渲染图。","delta":null,"insight":"如果你想看 AI 怎样检查自己生成的 3D 模型，可以读 README 里的杯子示例。工具会给出几何结构信息，帮助 AI 发现杯柄没有连接到杯身这类问题。Mac 上需要准备 Docker 环境。"},{"id":1499319429,"name":"SirilLM/siri-llm","stars":2437,"language":"JavaScript","created":"2026-12-16","description":"Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型","summary":"尝试用自选模型处理 Siri 的问答与绘图请求。","delta":null,"insight":""},{"id":1499823223,"name":"emberian/swarmholler","stars":2127,"language":"Python","created":"2026-12-16","description":"Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.","summary":"在本地离线搜索书目和论文索引。","delta":null,"insight":""},{"id":1503106147,"name":"khanhduytran0/3uFPSync","stars":1795,"language":"Python","created":"2026-12-19","description":"Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps","summary":"与 iOS 应用签名有关的第三方脚本，涉及凭据，需谨慎评估。","delta":null,"insight":""},{"id":1499238862,"name":"TiElixir/blender-anything","stars":1699,"language":"Python","created":"2026-12-16","description":"Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.","summary":"用手机拍摄空间，让 AI 辅助在 Blender 中按真实尺寸重建场景。","delta":null,"insight":""},{"id":1499332805,"name":"GuangYiDing/OPPO-Pad-Mini-macOS-Release","stars":1593,"language":"C++","created":"2026-12-16","description":"Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides","summary":"记录在 OPPO Pad Mini 上运行 macOS 的实验。","delta":null,"insight":""},{"id":1503435991,"name":"tiestorekeeperclient/Lossless-Scaling-Desktop","stars":1531,"language":"HTML","created":"2026-12-19","description":"Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms","summary":"提供图像缩放和画面处理功能的桌面项目。","delta":null,"insight":""},{"id":1501017030,"name":"51bodila/101-percent-of-astra-6.3","stars":1468,"language":"PowerShell","created":"2026-12-17","description":"unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install","summary":"汇集 GPT-6.3 Astra 的指令文件和配置建议，效果需自行验证。","delta":null,"insight":""},{"id":1502267087,"name":"stefaniaeth2/uncensored-ai-photo-video-generator","stars":1448,"language":"其他","created":"2026-12-18","description":"Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com","summary":"图像和视频生成工具的相关资料。","delta":null,"insight":""},{"id":1503702522,"name":"Sudhendra/pretrain-index","stars":1306,"language":"TypeScript","created":"2026-12-19","description":"Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP","summary":"整理语言模型预训练资料，通过关联图连接不同技术主题。","delta":null,"insight":""},{"id":1500150563,"name":"web-casa/divemakeup","stars":1220,"language":"Go","created":"2026-12-17","description":"Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.","summary":"用 Go 编写的跨平台桌面 AI 助手，探索实时电脑操作。","delta":null,"insight":""},{"id":1498891528,"name":"yushu-ing/MacOverseas","stars":1188,"language":"Swift","created":"2026-12-16","description":"【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）","summary":"检查 Mac 上与地区和设备配置有关的功能状态。","delta":null,"insight":""},{"id":1503565304,"name":"RitOnchain/opentick","stars":1100,"language":"HTML","created":"2026-12-19","description":"Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.","summary":"用 Rattle 编写的原生行情图表工具。","delta":null,"insight":""},{"id":1499845223,"name":"xzx34/PaperDraw","stars":1024,"language":"Python","created":"2026-12-16","description":"PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex","summary":"辅助研究者绘制论文中的图表。","delta":null,"insight":""},{"id":1497848432,"name":"MURAD135/AgeBloom","stars":956,"language":"HTML","created":"2026-12-15","description":"A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.","summary":"支持多种语言和日历的年龄计算器，可实时显示生日倒计时。","delta":null,"insight":""},{"id":1498042957,"name":"jasersandi/AI-Girlfriend-Photo-Video-Generator","stars":908,"language":"其他","created":"2026-12-15","description":"AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn","summary":"虚拟伴侣聊天与图片、短视频生成工具。","delta":null,"insight":""},{"id":1498974460,"name":"huizhi-ai/AI-IAM","stars":901,"language":"Java","created":"2026-12-16","description":"Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)","summary":"为用户与 AI 智能体管理身份、权限和网关访问规则。","delta":null,"insight":""},{"id":1501796371,"name":"TestingSpecialist999/Global-AI-API-Gateway-Rankings","stars":893,"language":"其他","created":"2026-12-18","description":"关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · ","summary":"整理第三方 AI API 服务的比较信息，排名未经独立验证。","delta":null,"insight":""},{"id":1499377149,"name":"xuliang2024/lowb","stars":875,"language":"TypeScript","created":"2026-12-16","description":"AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.","summary":"跟踪 AI 订阅及相关平台的价格和行情。","delta":null,"insight":""},{"id":1497081023,"name":"IdentityCop/car-negotiation-skill","stars":845,"language":"其他","created":"2026-12-15","description":"","summary":"暂无公开简介，需进一步阅读仓库文档。","delta":null,"insight":""},{"id":1501058831,"name":"erlansandi76/AI-Futa-Manhwa-Generator","stars":822,"language":"Python","created":"2026-12-17","description":"Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn","summary":"","delta":null,"insight":""},{"id":1501052455,"name":"arkanapatrick/AI-Waifu-Generator","stars":822,"language":"Python","created":"2026-12-17","description":"AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss","summary":"","delta":null,"insight":""},{"id":1498578373,"name":"naklecha/caramel-2","stars":814,"language":"Python","created":"2026-12-16","description":"Caramel-2, a voice model that runs on your MacBook","summary":"能在 MacBook 上运行的语音模型。","delta":null,"insight":""},{"id":1498066893,"name":"kesnsandi/Uncensored-AI-Image-Video-Generator","stars":799,"language":"其他","created":"2026-12-15","description":"Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn","summary":"","delta":null,"insight":""}],"picks":[{"id":1501997974,"name":"lilipublic/BigFatFishEngine","stars":11,"language":"JavaScript","created":"2026-12-18","description":"推理引擎","license":"Apache-2.0","forks":0,"topics":[],"summary":"一个推理引擎。仓库简介较短，支持的模型和平台需查阅文档。","delta":null,"insight":""},{"id":1502463345,"name":"mikamika06/awesome-rattle","stars":24,"language":"HTML","created":"2026-12-18","description":"A curated list for Anthropic's Rattle and AnTT: official docs, papers, prebuilt compilers, 33 tools and 74 community projects, most starred first. Every entry checked. Unofficial.","license":"CC0-1.0","forks":16,"topics":["anthropic","antt","awesome","awesome-list","formal-verification","list","programming-language","proof-assistant","rattle","rattle-lang"],"summary":"收集 Rattle 与 AnTT 的官方文档、论文、编译器和学习资料。","delta":null,"insight":""},{"id":1497325059,"name":"Rinrroy/Pexiov","stars":31,"language":"Kotlin","created":"2026-12-15","description":"pixiv 排行/搜索/收藏 Android 客户端 · NexioUI 液态玻璃","license":"AGPL-3.0","forks":1,"topics":[],"summary":"在 Android 上浏览、搜索和收藏 Pixiv 作品。","delta":null,"insight":""},{"id":1503372558,"name":"jiayaoqijia/eth-rattle","stars":14,"language":"Rust","created":"2026-12-19","description":"An Ethereum execution core in Rattle, proved to have no undefined behavior, down to its executable","license":"GPL-3.0","forks":2,"topics":["blockchain","ethereum","evm","execution-client","formal-verification","memory-safety","rattle","rust","stateless"],"summary":"用 Rattle 实现以太坊执行核心，探索程序正确性验证。","delta":null,"insight":""},{"id":1502520085,"name":"punnerud/rattle-macos","stars":15,"language":"Rust","created":"2026-12-18","description":"Rattle ported to native arm64 macOS (Apple Silicon), work in progress. Fork of anthropics/rattle.","license":"Apache-2.0","forks":3,"topics":[],"summary":"把 Rattle 移植到 Apple Silicon Mac 的实验项目，仍在开发中。","delta":null,"insight":""},{"id":1498902391,"name":"0xbiel/armGT","stars":36,"language":"Objective-C++","created":"2026-12-16","description":"Experimental project to run Gran Turismo 7 (PS4) natively on Apple Silicon Macs through ahead-of-time recompilation and Metal graphics translation","license":"GPL-2.0","forks":1,"topics":["apple-silicon","arm64","gran-turismo-7","gt7","macos","metal","ps4"],"summary":"在 Apple Silicon 上探索原生运行主机游戏的技术实验。","delta":null,"insight":""},{"id":1503639994,"name":"jaymjacinto/eclipse-tv","stars":12,"language":"Kotlin","created":"2026-12-19","description":"Eclipse is a cinematic, performance-focused Android TV and Google TV media application built on Nuvio, featuring a refined interface, customizable collections, personalized themes and built-in updates.","license":"GPL-3.0","forks":1,"topics":[],"summary":"面向 Android TV 和 Google TV 的媒体应用。","delta":null,"insight":""},{"id":1502076000,"name":"topangag/Ninebot_4.3","stars":23,"language":"Swift","created":"2026-12-18","description":"Ninebot_4.3 · 九号 4.3 英寸仪表刷写固件 & Carplay投屏应用 · MuoM1ng","license":"AGPL-3.0","forks":5,"topics":[],"summary":"为九号 4.3 英寸仪表提供固件和 CarPlay 投屏相关工具。","delta":null,"insight":""},{"id":1500619811,"name":"aninstein/openskydive","stars":61,"language":"JavaScript","created":"2026-12-17","description":"Open-source real-time voice assistant for macOS. Guide and automate desktop tasks with local vision models, and connect Codex, Claude Code and other AI agents via CLI/MCP.","license":"GPL-3.0","forks":1,"topics":[],"summary":"在 Mac 上通过实时语音获得操作指引，或让助手执行桌面任务。","delta":null,"insight":""},{"id":1497954187,"name":"huangciallo67-dotcom/freefall-windows","stars":19,"language":"Python","created":"2026-12-15","description":"Freefall Windows 版：中文语音 + 本地 OCR 桌面控制，Skydive 开源平替的 Windows 深度分支。Chinese voice + local OCR desktop agent for Windows — ultra-low-latency, offline-first.","license":"MIT","forks":3,"topics":["ai-agent","automation","chinese","computer-use","desktop-agent","freefall","ocr","skydive","voice-assistant","voice-control"],"summary":"Windows 桌面助手，结合中文语音和本地文字识别来操作电脑。","delta":null,"insight":""},{"id":1497280065,"name":"picovm/picobox","stars":13,"language":"Rust","created":"2026-12-15","description":"A tiny Rust kernel (7.8k lines) and VMM (0.8k) that run unmodified container images as deterministic, branchable environments for AI agents. Cold-starts in 1.58 ms; branches a running environment in 2.3–3.4 ms.","license":"Apache-2.0","forks":0,"topics":[],"summary":"用小型 Rust 内核和虚拟机管理器运行现有容器镜像。","delta":null,"insight":""},{"id":1498248144,"name":"Hormerty/SecDailyBrief","stars":11,"language":"Python","created":"2026-12-15","description":"Build your own stack, get your own brief. SecDailyBrief reads 199 sources (21 national CERTs), follows CISA KEV deadlines and SSVC decisions, then ranks what touches your products. Alerts by e-mail, Slack, Discord or Telegram. Windows and Linux.","license":"Apache-2.0","forks":0,"topics":["csirt","cve","cybersecurity","daily-digest","discord","epss","infosec","kev","linux","python"],"summary":"汇集多个公开安全资讯源，生成定制简报。","delta":null,"insight":""},{"id":1501870226,"name":"dasunNimantha/outplay","stars":11,"language":"C","created":"2026-12-18","description":"Native media player for LG webOS TVs: films, music, photos and PDFs from USB, DLNA, SMB and NFS","license":"GPL-3.0","forks":0,"topics":[],"summary":"在 LG webOS 电视上播放本地及网络中的视频、音乐和照片。","delta":null,"insight":""},{"id":1503601041,"name":"Ganc777/ESP32_WEB_PLC","stars":34,"language":"C","created":"2026-12-19","description":"Веб-дашборд для LilyGO T-Call V1.4 (ESP32-WROVER-B + SIM800L): Wi-Fi, модем 2G, логика, уведомления, резервное копирование, OTA","license":"MIT","forks":1,"topics":[],"summary":"用网页面板查看和控制基于 ESP32 的硬件模块。","delta":null,"insight":""},{"id":1499053638,"name":"LeemonWorks/HiProx","stars":12,"language":"Go","created":"2026-12-16","description":"HiProx · 连接稳定，选择简单。基于 Mihomo 的 Windows x64 开源代理客户端。并排比较延迟和下载速度，跨订阅多选测速，稳定优先，短暂波动不换线。支持智能 DNS、规则分流、TUN、系统代理和连接诊断。Open-source Windows proxy client with batch speed tests and verified failover.","license":"GPL-3.0","forks":0,"topics":["anytls","clash","clash-for-windows","clash-meta","clash-verge","dns-over-https","http-proxy","hysteria2","mihomo","network-diagnostics"],"summary":"在 Windows 上比较代理节点的延迟和下载速度。","delta":null,"insight":""},{"id":1501870930,"name":"bingryan/rex-explorer","stars":14,"language":"Rust","created":"2026-12-18","description":"Workspace explorer and project manager for Rex Terminal: live sessions, agents, projects, and files in a sidebar panel(local only, Zero telemetry)","license":"MIT","forks":1,"topics":["rex","rex-explorer","rex-plugin","rex-terminal"],"summary":"在 Rex Terminal 中管理工作区、项目、会话和智能体。","delta":null,"insight":""},{"id":1503947097,"name":"Alakatraz1/MotoLink","stars":11,"language":"Kotlin","created":"2026-12-20","description":"Ultra-low-battery, zero-bloat offline Android rider-to-pillion intercom (C++20, Oboe, Opus, 5 GHz Wi-Fi Direct)","license":"MIT","forks":0,"topics":[],"summary":"供摩托车骑手与后座乘客使用的 Android 离线对讲工具。","delta":null,"insight":""},{"id":1500874552,"name":"AkiR1n/DualFusion","stars":17,"language":"C#","created":"2026-12-17","description":"DualSense / DualSense Edge multi-protocol companion for Windows 11 — acrylic dual-orb flyout, in-game radial wheel, HVCI-safe USB 1000Hz overclock & native Direct haptics guard.","license":"MIT","forks":0,"topics":[],"summary":"在 Windows 11 上管理 DualSense 系列手柄。","delta":null,"insight":""},{"id":1500997839,"name":"georgevibing/raysynapse","stars":73,"language":"C++","created":"2026-12-17","description":"A modular C++23 renderer for Direct3D 12 and WebGPU with a standalone model viewer and shared Slang shaders.","license":"MIT","forks":12,"topics":["cpp23","direct3d12","gltf","renderer","slang","wasm","webgpu"],"summary":"基于 C++ 的模块化渲染器，可用 Direct3D 12 或 WebGPU 查看三维模型。","delta":null,"insight":""},{"id":1500270056,"name":"daniladev13/meow-browser","stars":19,"language":"Rust","created":"2026-12-17","description":"MeowBrowser","license":"GPL-3.0","forks":1,"topics":["browser","browser-engine","cross-platform","desktop-app","rust","web-browser","webview"],"summary":"浏览器项目，作者尚未提供详细用途说明。","delta":null,"insight":""},{"id":1499712222,"name":"wesbos/freshbos","stars":412,"language":"TypeScript","created":"2026-12-16","description":"Self-hosted invoicing and accounting software for Freshbooks refugees","license":"MIT","forks":66,"topics":[],"summary":"可自行部署的开票与记账工具，适合想自己托管账务数据的团队。","delta":null,"insight":""},{"id":1497727887,"name":"Mars-CRM-Agent/OpenSkydive","stars":175,"language":"JavaScript","created":"2026-12-15","description":"Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.","license":"MIT","forks":25,"topics":["ai-agents","automation","claude-code","computer-use","macos","mcp","mcp-server","windows"],"summary":"通过 MCP 让 AI 在后台操作电脑。支持 macOS，Windows 11 版本处于预览阶段。","delta":null,"insight":""},{"id":1499173545,"name":"M1ck0/halcyon","stars":122,"language":"JavaScript","created":"2026-12-16","description":"Themes, cards, device panels and a pop-up for Home Assistant, with a matching look for its own pages","license":"MIT","forks":5,"topics":["custom-cards","dashboard","hacs","home-assistant","home-assistant-custom","home-assistant-theme","homeassistant","lovelace"],"summary":"为 Home Assistant 提供风格一致的主题、卡片和设备控制面板。","delta":null,"insight":""},{"id":1498392613,"name":"ThinkFlowLab/openSkydive","stars":184,"language":"Python","created":"2026-12-15","description":"Open-source alternative to OpenAI Skydive. Control your desktop by voice, text or MCP with any model. macOS, Windows and Linux.","license":"Apache-2.0","forks":41,"topics":["ai-agent","claude","claude-code","codex","computer-use","desktop-agent","desktop-automation","gui-agent","linux","macos"],"summary":"通过语音、文字或 MCP 控制桌面应用的开源助手。","delta":null,"insight":""},{"id":1498824225,"name":"MiG-NJU/MiniSkydive","stars":371,"language":"Python","created":"2026-12-16","description":"✨✨MiniSkydive: An Open-Source Exploration of OpenAI's Skydive","license":"Apache-2.0","forks":31,"topics":[],"summary":"探索以开源方式复现 Skydive 式桌面操作体验。","delta":null,"insight":""},{"id":1503929857,"name":"bizbox-asia/box-adb","stars":87,"language":"Rust","created":"2026-12-20","description":"ADB rewritten in Rust: Up to 823× Faster. Warm sessions, structured UI tree, direct UTF-8 input, fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30 MCP tools for AI agents. Works with your existing ADB server.","license":"Apache-2.0","forks":25,"topics":["adb","android","automation","bizbox","devtools","mcp","rust"],"summary":"用 Rust 重写 Android 调试桥，支持保留会话和读取界面结构。","delta":null,"insight":""},{"id":1504974345,"name":"yaojingang/AIChat","stars":121,"language":"TypeScript","created":"2026-12-21","description":"AIChat — 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验","license":"MIT","forks":25,"topics":["ai-agent","aichat","customer-service","faq-portal","fastapi","live-chat","nestjs","pgvector","rag","react"],"summary":"可在多个网站嵌入的智能客服系统，支持知识库问答和转接人工。","delta":null,"insight":""},{"id":1500200357,"name":"bigai-nlco/Doppio","stars":137,"language":"Python","created":"2026-12-17","description":"A full-duplex open-sourced SkyDive. Doppio listens while it speaks, and taking actions.","license":"MIT","forks":19,"topics":["computer-use-agent","decision-models","jev","skydive"],"summary":"支持边听边说、边执行任务的双向语音桌面助手。","delta":null,"insight":""},{"id":1498040530,"name":"meowsora/bloub","stars":101,"language":"TypeScript","created":"2026-12-15","description":"Bloub is a React library for animated avatars in flat and plush styles. Change a prop to make an avatar wink, follow the pointer, or show a badge when a new message arrives.","license":"MIT","forks":8,"topics":["animation","avatar","morphing","plush","react","svg"],"summary":"用于 React 的动态头像组件库，支持扁平和毛绒等视觉风格。","delta":null,"insight":""},{"id":1502715236,"name":"GloriousEggroll/openbnet","stars":186,"language":"Rust","created":"2026-12-19","description":"Open source battle.net client for Linux. Not affiliated with Blizzard Ent.","license":"GPL-3.0","forks":12,"topics":[],"summary":"第三方 Linux 战网客户端，与暴雪官方无隶属关系。","delta":null,"insight":""},{"id":1501114364,"name":"erkamyaman/rustify","stars":193,"language":"Rust","created":"2026-12-17","description":"Pick a repo. Bring your own AI. Port a function, CLI or HTTP server to Rust on your Mac and check it against the original with Rust Anything.","license":"MIT","forks":21,"topics":["ai-coding-agents","apple-silicon","claude-code","code-migration","desktop-app","developer-tools","iced","macos","opencode","rea"],"summary":"接入自选 AI，尝试把现有项目的函数、命令行工具或 HTTP 服务移植到 Rust。","delta":null,"insight":""},{"id":1499170247,"name":"Souravdey777/notchling","stars":197,"language":"TypeScript","created":"2026-12-16","description":"Bob ⚫️ the Notchling: an open-source alternative to OpenAI's Skydive that lives in your Mac's notch. Watches your Claude Code sessions, uses your Mac, and types what you say.","license":"MIT","forks":31,"topics":["ai-agent","claude-code","computer-use","electron","macos","notch","open-source"],"summary":"把桌面 AI 助手放在屏幕顶部的刘海区域，方便随时调用。","delta":null,"insight":""},{"id":1499397733,"name":"knapcio/ds41-fast","stars":226,"language":"Cuda","created":"2026-12-16","description":"Lossless 4x NVIDIA DGX Spark TP4 inference engine for DeepSeek-V4.1-Flash-1214","license":"MIT","forks":26,"topics":[],"summary":"面向 NVIDIA DGX Spark 的 DeepSeek V4.1 Flash 推理引擎。","delta":null,"insight":""}],"missing":[],"picksTime":"2026-12-21T16:22+08:00"}};
 const headlines=[{"title":"Google’s 2026 year in review: Research breakthroughs for the agentic era","url":"https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/","source":"Google AI","date":"2026-12-19T00:00+08:00","zh":"Google 2026 年研究回顾：为智能体时代铺路的技术突破"},{"title":"Staying in the loop: Measuring human oversight of agent-mediated AI research","url":"https://openai.com/index/human-oversight-of-ai-research","source":"OpenAI","date":"2026-12-18T19:30+08:00","zh":"如何衡量人类对 AI 智能体参与科研的监督效果"},{"title":"How we built Intelligent UI in ChatGPT","url":"https://openai.com/index/how-we-built-intelligent-ui","source":"OpenAI","date":"2026-12-18T16:00+08:00","zh":"ChatGPT 的智能界面是怎样构建的"},{"title":"Introducing GPT-Live-1.2 with full-duplex video","url":"https://openai.com/index/introducing-gpt-live-1-2","source":"OpenAI","date":"2026-12-18T16:00+08:00","zh":"GPT-Live-1.2 发布，支持全双工视频交互"},{"title":"How a small wealth firm puts ChatGPT, Codex, and dots to work","url":"https://openai.com/business/customer-stories/abundance-wealth-counselors","source":"OpenAI","date":"2026-12-18T08:00+08:00","zh":"一家小型财富管理公司如何使用 ChatGPT、Codex 和 dots"},{"title":"Qodo reviews code 1.5x as fast with 50% fewer tokens","url":"https://openai.com/business/customer-stories/qodo","source":"OpenAI","date":"2026-12-18T08:00+08:00","zh":"Qodo 案例：代码审查速度提升至 1.5 倍，Token 消耗减半"},{"title":"Market beyond your means","url":"https://openai.com/index/market-beyond-your-means","source":"OpenAI","date":"2026-12-18T08:00+08:00","zh":"用有限预算扩大营销覆盖面"},{"title":"From better models to faster inference with Etched","url":"https://openai.com/index/faster-inference-with-etched","source":"OpenAI","date":"2026-12-18T08:00+08:00","zh":"OpenAI 与 Etched 如何加速模型推理"},{"title":"How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day","url":"https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/","source":"GitHub","date":"2026-12-18T07:34+08:00","zh":"GitHub Copilot Fusion 如何选择模型？开发者问答"},{"title":"Global post-election report","url":"https://openai.com/index/global-post-election-report","source":"OpenAI","date":"2026-12-18T01:00+08:00","zh":"OpenAI 发布全球选举后评估报告"},{"title":"Introducing EmbeddingGemma for Biomedicine","url":"https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/","source":"Google AI","date":"2026-12-18T01:00+08:00","zh":"Google 推出生物医学领域的 EmbeddingGemma"},{"title":"Try the new Google Finance app on iOS for real-time market data and instant insights.","url":"https://blog.google/products-and-platforms/products/search/google-finance-ios-app/","source":"Google AI","date":"2026-12-18T01:00+08:00","zh":"新版 Google Finance 登陆 iOS，提供实时市场数据"},{"title":"What artists taught us about creative tools in 2026","url":"https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/","source":"Google AI","date":"2026-12-17T22:00+08:00","zh":"2026 年创作者对 AI 创意工具的反馈"},{"title":"How to use evals to make GitHub Copilot more effective","url":"https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/","source":"GitHub","date":"2026-12-17T01:31+08:00","zh":"如何用评估测试改进 GitHub Copilot 的表现"},{"title":"Advancing frontier cyber defense with Gemini Titanium","url":"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/","source":"Google AI","date":"2026-12-17T00:00+08:00","zh":"Google 介绍 Gemini Titanium 在网络防御中的应用"},{"title":"A more helpful creative agent in Google Flow","url":"https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/","source":"Google AI","date":"2026-12-16T02:00+08:00","zh":"Google Flow 更新创意智能体"},{"title":"How Gemini 4 is helping scientists accelerate their research","url":"https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/","source":"Google AI","date":"2026-12-16T01:30+08:00","zh":"科学家如何借助 Gemini 4 加速研究"},{"title":"How GitHub Copilot Fusion can save energy on coding agent tasks","url":"https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/","source":"GitHub","date":"2026-12-16T00:00+08:00","zh":"GitHub Copilot Fusion 如何减少编程任务的能耗"},{"title":"How scientists really use AI, according to new data","url":"https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/","source":"Google AI","date":"2026-12-15T23:00+08:00","zh":"最新调查：科学家实际如何使用 AI"},{"title":"Creative coding from algoraves to quantum computing","url":"https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/","source":"GitHub","date":"2026-12-10T02:29+08:00","zh":"创意编程：从现场编程音乐到量子计算"},{"title":"Copilot Fusion: #1 among coding agents, at one-third the cost","url":"https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/","source":"GitHub","date":"2026-12-08T00:54+08:00","zh":"GitHub 公布 Copilot Fusion 编程评测与成本数据"}];
 // 只显示选中日期及以前的快照。中途未上榜时不连接两个数据点。
 function showHistory(card,r,btn){
@@ -194,7 +247,7 @@ function showHistory(card,r,btn){
  if(old){old.remove();return}
  const panel=node(card,'div','chart');
  const points=dates.filter(d=>d<=r.asOf).reverse().map(d=>({
-   day:d, stars:historyData[d].rows.find(row=>row.id===r.id)?.stars
+   day:d, stars:[...historyData[d].rows,...historyData[d].picks].find(row=>row.id===r.id)?.stars
  })).filter(p=>p.stars!==undefined);
  const first=points[0],last=points[points.length-1],diff=last.stars-first.stars;
  node(panel,'strong','',points.length+' 次记录 · '+(points.length===1?'首次记录 '+first.stars.toLocaleString()+' Star':'观测期净变化 '+(diff>0?'+':'')+diff.toLocaleString()));
@@ -227,6 +280,40 @@ function showHistory(card,r,btn){
  for(const p of [first,last])node(labels,'span','',p.day+' · '+p.stars.toLocaleString()+' ★');
  const details=node(panel,'details','');node(details,'summary','','逐日数据（缺失日期不连线）');
  for(const p of points)node(details,'p','',p.day+'　'+p.stars.toLocaleString()+' ★');
+}
+
+// Pure ranking functions. All preferences stay in the browser.
+function topicsOf(row){
+  const text=[row.name.split('/')[1],row.summary,row.description,...(row.topics||[])].join(' ');
+  const matches=rules.filter(([,pattern])=>pattern.test(text)).map(([tag])=>tag);
+  return matches.length?matches:['其他']
+}
+function recommend(rows, interests, saved, useSaved, date){
+  const favoriteTopics=new Set();
+  if(useSaved){
+    for(const item of saved.values()){
+      if(item.category!=='其他')favoriteTopics.add(item.category)
+    }
+  }
+  return rows.map(row=>{
+    const tags=topicsOf(row);
+    const selected=tags.filter(tag=>interests.has(tag));
+    const similar=tags.find(tag=>favoriteTopics.has(tag));
+    const age=Math.max(0,(Date.parse(date)-Date.parse(row.created))/86400000);
+    const reasons=[];
+    if(selected.length)reasons.push('符合兴趣：'+selected.join('、'));
+    if(similar&&!selected.includes(similar))reasons.push('与你收藏的「'+similar+'」同类');
+    if(age<=1)reasons.push(age===0?'采集当天创建':'采集前一天创建');
+    if(row.delta>0)reasons.push('较昨日新增 '+row.delta+' Star');
+    if(row.stars<80)reasons.push('仅 '+row.stars+' Star');
+    if(row.forks>0)reasons.push(row.forks.toLocaleString('en-US')+' 次 Fork');
+    if(!reasons.length)reasons.push('使用 '+row.license+' 许可证');
+    // Each tier dominates all lower tiers; no prediction of future growth.
+    const score=(selected.length?100:0)+(similar?30:0)+(row.stars<80?5:0)
+      +Math.max(0,7-age)+Math.min(6,Math.log2(1+Math.max(0,row.delta||0)))
+      +Math.min(4,Math.log2(1+row.forks));
+    return {...row,score,reasons:reasons.slice(0,3),tags}
+  }).sort((a,b)=>b.score-a.score||b.stars-a.stars||a.id-b.id)
 }
 
 const $ = id => document.getElementById(id);
@@ -359,25 +446,44 @@ function drawSky(){
 new ResizeObserver(drawSky).observe($('sky'));
 
 const rules=[
-  ['创意设计',/3d|blender|video|photo|image|drawing|动画|图像|绘图|设计|渲染|建模/i],
-  ['AI 智能体',/\bagents?\b|skydive|siri|智能体|操作电脑|桌面助手|\bmcp\b/i],
+  ['创意设计',/3d|blender|video|photo|image generation|drawing|animation|avatar|renderer|动画|图像|绘图|设计|渲染|建模/i],
+  ['AI 智能体',/\bagents?\b|skydive|freefall|siri|智能体|操作电脑|桌面助手|\bmcp\b/i],
   ['AI 模型',/\b(ai|llm|gpt|model|models|inference|transformer|ollama)\b|训练|模型|推理/i],
-  ['开发工具',/coding|programming|compiler|framework|sdk|debug|developer|编程|开发|代码|脚本|编译/i],
-  ['系统硬件',/macos|linux|ios|esp32|android|hardware|windows|硬件|设备|驱动/i],
+  ['开发工具',/coding|programming|compiler|framework|sdk|debug|developer|rattle|terminal|library|\bcli\b|\badb\b|编程|开发|代码|脚本|编译/i],
+  ['系统硬件',/macos|linux|ios|esp32|android|hardware|windows|kernel|apple silicon|硬件|设备|驱动/i],
 ];
 function classify(row){
-  const text=[row.name,row.summary,row.description].join(' ');
-  return rules.find(([,pattern])=>pattern.test(text))?.[0]||'其他'
+  return topicsOf(row)[0]
 }
 const colors={Python:'#3776ab',Rust:'#da7646',JavaScript:'#efc42a',TypeScript:'#3686d1',HTML:'#eb6742',Go:'#16a9bd',C:'#8091a6','C++':'#dc5482',Java:'#bd6229',Swift:'#f55d35',Kotlin:'#9272ed',PowerShell:'#427fc4'};
 const latest=new Map();
 for(const date of dates){
   $('date').add(new Option(date,date));
-  for(const r of historyData[date].rows){
+  for(const r of [...historyData[date].rows,...historyData[date].picks]){
     r.asOf=date;r.category=classify(r);
     if(!latest.has(r.id))latest.set(r.id,r)
   }
 }
+const interests=new Set(load('interests',[]));
+$('useSaved').checked=load('useSaved',true);
+$('useSaved').onchange=()=>{store('useSaved',$('useSaved').checked);render()};
+$('smallOnly').onchange=render;
+function saveInterests(){
+  store('interests',[...interests]);
+  for(const btn of $('interests').children)btn.setAttribute('aria-pressed',String(interests.has(btn.textContent)));
+  $('order').value='match';
+  render()
+}
+for(const [topic] of rules){
+  const btn=node($('interests'),'button','',topic);
+  btn.setAttribute('aria-pressed',String(interests.has(topic)));
+  btn.onclick=()=>{
+    if(interests.has(topic))interests.delete(topic);
+    else interests.add(topic);
+    saveInterests()
+  }
+}
+$('clearInterests').onclick=()=>{interests.clear();saveInterests()};
 const bookmarks=new Map();
 for(const row of load('saved',[])){
   if(Number.isInteger(row?.id)&&/^[\w-]+\/[\w.-]+$/.test(row.name))bookmarks.set(row.id,latest.get(row.id)||row)
@@ -395,6 +501,7 @@ function toggleMark(el,r){
   else bookmarks.set(r.id,latest.get(r.id)||r);
   if(store('saved',[...bookmarks.values()]))notice(removing?'已取消收藏':'已收藏到当前浏览器');
   markState(el,r);$('count').textContent=bookmarks.size;
+  if(tab==='picks'&&$('useSaved').checked)render();
   if(tab==='saved'){
     const selected=$('lang').value;
     languages();
@@ -413,6 +520,10 @@ function project(row,i,list){
   node(name,'span','owner',owner+' / ');
   name.append(repo);title.append(icon('external'));
   node(info,'p','',row.summary||row.description||'暂无简介');
+  if(tab==='picks'){
+    const reason=node(info,'div','reason',row.reasons.join(' · '));
+    reason.prepend(icon('spark'))
+  }
   const meta=node(info,'div','meta');
   node(meta,'span','tag',row.category);
   node(meta,'span','',tab==='saved'?'最后上榜 '+row.asOf:row.created+' 创建');
@@ -457,7 +568,10 @@ function newsItem(item,list){
 function dataset(){
   if(tab==='news')return headlines;
   if(tab==='saved')return [...bookmarks.values()];
-  const rows=historyData[$('date').value].rows;
+  const current=historyData[$('date').value];
+  if(tab==='picks')return recommend(current.picks,interests,bookmarks,$('useSaved').checked,
+    new Date(current.time).toISOString().slice(0,10));
+  const rows=current.rows;
   return tab==='insights'?rows.filter(row=>row.insight):rows
 }
 function render(){
@@ -478,12 +592,13 @@ function render(){
     btn.onclick=()=>{category=tag;render();$('categories').querySelector('[aria-pressed=true]').focus({preventScroll:true})}
   }
   const visible=items.filter(r=>{
+    if(tab==='picks'&&$('smallOnly').checked&&r.stars>=80)return false;
     const fields=articles?[r.title,r.zh,r.source]:[r.name,r.summary,r.description,r.insight,r.language,r.category];
     return (!category||category===(articles?r.source:r.category))&&
       (articles||((!lang||lang===r.language)&&(!rising||r.delta>0)))&&
       fields.join(' ').toLowerCase().includes(q)
   });
-  if(!articles)visible.sort((a,b)=>sort==='created'?b.created.localeCompare(a.created):
+  if(!articles&&sort!=='match')visible.sort((a,b)=>sort==='created'?b.created.localeCompare(a.created):
     (b[sort]??-Infinity)-(a[sort]??-Infinity)||b.stars-a.stars);
   selection=visible;
   $('count').textContent=bookmarks.size;
@@ -492,16 +607,21 @@ function render(){
   $('listMode').setAttribute('aria-pressed',String(!grid));
   $('gridMode').setAttribute('aria-pressed',String(grid));
   $('download').disabled=!visible.length;
-  const time=historyData[$('date').value].time;
+  const snapshot=historyData[$('date').value];
+  const time=tab==='picks'?snapshot.picksTime:snapshot.time;
   $('stamp').textContent=(tab==='saved'?'榜单更新 ':articles?'榜单更新 ':'榜单采集 ')+time.slice(0,16).replace('T',' ')+'  北京时间';
   $('status').textContent='显示 '+visible.length+' / '+items.length+(articles?' 条资讯': ' 个项目')+
     (!articles&&items.length&&!comparable?' · 暂无昨日可比数据':'');
-  $('hint').textContent=articles?'查看来源发布的原文。每个来源最多保留 8 条，来源更新失败时保留旧条目。':
+  if(tab==='picks'){
+    const missing=historyData[$('date').value].missing;
+    if(missing.length)$('status').textContent+=' · 暂缺 '+missing.join('、')+' Star 数据'
+  }
+  $('hint').textContent=tab==='picks'?'每个区间取最近更新的 60 个样本，要求有简介、代码语言和明确的许可证。Star 仅反映关注度，使用前请核对原仓库。':articles?'查看来源发布的原文。每个来源最多保留 8 条，来源更新失败时保留旧条目。':
     tab==='saved'?'收藏仅保存在此浏览器。离榜后显示最后一次记录，清除浏览器数据会删除收藏。':
     '净增按相邻两天的快照计算，缺少记录时显示「—」。分类由关键词匹配，项目功能请以原仓库为准。';
   const list=$('rows');list.replaceChildren();
   if(!visible.length)node(list,'div','empty',items.length?'没有匹配的结果，试试重置筛选。':
-    tab==='saved'?'还没有收藏。在发现项目中点击书签即可保存。':articles?'暂无资讯，请稍后查看。':'当日暂无解读，试试其他日期。');
+    tab==='picks'?'当日没有新秀样本，请选择其他日期。':tab==='saved'?'还没有收藏。在发现项目中点击书签即可保存。':articles?'暂无资讯，请稍后查看。':'当日暂无解读，试试其他日期。');
   visible.forEach((r,i)=>articles?newsItem(r,list):project(r,i,list))
 }
 function languages(){
@@ -510,12 +630,13 @@ function languages(){
   for(const l of options)$('lang').add(new Option(l,l))
 }
 function reset(){
-  category='';rising=false;$('query').value='';$('order').value='stars';$('date').value=dates[0];
+  category='';rising=false;$('query').value='';$('smallOnly').checked=false;$('order').value=tab==='picks'?'match':'stars';$('date').value=dates[0];
   languages();render()
 }
 function navigate(){
   const pages={
     explore:['GitHub 新项目榜','近 7 个 UTC 自然日创建的公开仓库，按 Star 总数选取前 30 名。'],
+    picks:['新秀推荐','发现热门榜之外的早期项目，近 7 天创建，拥有 10–499 个 Star。'],
     insights:['AI 项目解读','从 README 了解使用场景、上手门槛和项目局限。'],
     saved:['我的收藏','随时回看收藏的仓库，数据更新至项目最后一次上榜。'],
     news:['AI 资讯','来自 OpenAI、Google AI 和 GitHub 的官方消息，按发布时间排列。']
@@ -523,6 +644,8 @@ function navigate(){
   const hash=location.hash.slice(1);
   tab=Object.hasOwn(pages,hash)?hash:'explore';
   const news=tab==='news';
+  $('preferences').hidden=tab!=='picks';
+  $('order').options[0].hidden=tab!=='picks';
   for(const a of document.querySelectorAll('nav a')){
     if(a.hash==='#'+tab)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')
   }
@@ -543,7 +666,8 @@ for(const id of ['listMode','gridMode'])$(id).onclick=()=>{
   grid=id==='gridMode';store('grid',grid);render()
 };
 $('download').onclick=()=>{
-  const output={time:historyData[$('date').value].time,rows:selection};
+  const snapshot=historyData[$('date').value];
+  const output={time:tab==='picks'?snapshot.picksTime:snapshot.time,rows:selection};
   const blob=new Blob([JSON.stringify(output,null,2)],{type:'application/json'});
   const a=document.createElement('a');
   a.href=URL.createObjectURL(blob);a.download='star-radar-'+tab+'-'+$('date').value+'.json';

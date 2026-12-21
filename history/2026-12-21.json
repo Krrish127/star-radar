@@ -241,5 +241,533 @@
       "created": "2026-12-15",
       "description": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn"
     }
-  ]
+  ],
+  "picks": [
+    {
+      "id": 1501997974,
+      "name": "lilipublic/BigFatFishEngine",
+      "stars": 11,
+      "language": "JavaScript",
+      "created": "2026-12-18",
+      "description": "推理引擎",
+      "license": "Apache-2.0",
+      "forks": 0,
+      "topics": []
+    },
+    {
+      "id": 1502463345,
+      "name": "mikamika06/awesome-rattle",
+      "stars": 24,
+      "language": "HTML",
+      "created": "2026-12-18",
+      "description": "A curated list for Anthropic's Rattle and AnTT: official docs, papers, prebuilt compilers, 33 tools and 74 community projects, most starred first. Every entry checked. Unofficial.",
+      "license": "CC0-1.0",
+      "forks": 16,
+      "topics": [
+        "anthropic",
+        "antt",
+        "awesome",
+        "awesome-list",
+        "formal-verification",
+        "list",
+        "programming-language",
+        "proof-assistant",
+        "rattle",
+        "rattle-lang"
+      ]
+    },
+    {
+      "id": 1497325059,
+      "name": "Rinrroy/Pexiov",
+      "stars": 31,
+      "language": "Kotlin",
+      "created": "2026-12-15",
+      "description": "pixiv 排行/搜索/收藏 Android 客户端 · NexioUI 液态玻璃",
+      "license": "AGPL-3.0",
+      "forks": 1,
+      "topics": []
+    },
+    {
+      "id": 1503372558,
+      "name": "jiayaoqijia/eth-rattle",
+      "stars": 14,
+      "language": "Rust",
+      "created": "2026-12-19",
+      "description": "An Ethereum execution core in Rattle, proved to have no undefined behavior, down to its executable",
+      "license": "GPL-3.0",
+      "forks": 2,
+      "topics": [
+        "blockchain",
+        "ethereum",
+        "evm",
+        "execution-client",
+        "formal-verification",
+        "memory-safety",
+        "rattle",
+        "rust",
+        "stateless"
+      ]
+    },
+    {
+      "id": 1502520085,
+      "name": "punnerud/rattle-macos",
+      "stars": 15,
+      "language": "Rust",
+      "created": "2026-12-18",
+      "description": "Rattle ported to native arm64 macOS (Apple Silicon), work in progress. Fork of anthropics/rattle.",
+      "license": "Apache-2.0",
+      "forks": 3,
+      "topics": []
+    },
+    {
+      "id": 1498902391,
+      "name": "0xbiel/armGT",
+      "stars": 36,
+      "language": "Objective-C++",
+      "created": "2026-12-16",
+      "description": "Experimental project to run Gran Turismo 7 (PS4) natively on Apple Silicon Macs through ahead-of-time recompilation and Metal graphics translation",
+      "license": "GPL-2.0",
+      "forks": 1,
+      "topics": [
+        "apple-silicon",
+        "arm64",
+        "gran-turismo-7",
+        "gt7",
+        "macos",
+        "metal",
+        "ps4"
+      ]
+    },
+    {
+      "id": 1503639994,
+      "name": "jaymjacinto/eclipse-tv",
+      "stars": 12,
+      "language": "Kotlin",
+      "created": "2026-12-19",
+      "description": "Eclipse is a cinematic, performance-focused Android TV and Google TV media application built on Nuvio, featuring a refined interface, customizable collections, personalized themes and built-in updates.",
+      "license": "GPL-3.0",
+      "forks": 1,
+      "topics": []
+    },
+    {
+      "id": 1502076000,
+      "name": "topangag/Ninebot_4.3",
+      "stars": 23,
+      "language": "Swift",
+      "created": "2026-12-18",
+      "description": "Ninebot_4.3 · 九号 4.3 英寸仪表刷写固件 & Carplay投屏应用 · MuoM1ng",
+      "license": "AGPL-3.0",
+      "forks": 5,
+      "topics": []
+    },
+    {
+      "id": 1500619811,
+      "name": "aninstein/openskydive",
+      "stars": 61,
+      "language": "JavaScript",
+      "created": "2026-12-17",
+      "description": "Open-source real-time voice assistant for macOS. Guide and automate desktop tasks with local vision models, and connect Codex, Claude Code and other AI agents via CLI/MCP.",
+      "license": "GPL-3.0",
+      "forks": 1,
+      "topics": []
+    },
+    {
+      "id": 1497954187,
+      "name": "huangciallo67-dotcom/freefall-windows",
+      "stars": 19,
+      "language": "Python",
+      "created": "2026-12-15",
+      "description": "Freefall Windows 版：中文语音 + 本地 OCR 桌面控制，Skydive 开源平替的 Windows 深度分支。Chinese voice + local OCR desktop agent for Windows — ultra-low-latency, offline-first.",
+      "license": "MIT",
+      "forks": 3,
+      "topics": [
+        "ai-agent",
+        "automation",
+        "chinese",
+        "computer-use",
+        "desktop-agent",
+        "freefall",
+        "ocr",
+        "skydive",
+        "voice-assistant",
+        "voice-control"
+      ]
+    },
+    {
+      "id": 1497280065,
+      "name": "picovm/picobox",
+      "stars": 13,
+      "language": "Rust",
+      "created": "2026-12-15",
+      "description": "A tiny Rust kernel (7.8k lines) and VMM (0.8k) that run unmodified container images as deterministic, branchable environments for AI agents. Cold-starts in 1.58 ms; branches a running environment in 2.3–3.4 ms.",
+      "license": "Apache-2.0",
+      "forks": 0,
+      "topics": []
+    },
+    {
+      "id": 1498248144,
+      "name": "Hormerty/SecDailyBrief",
+      "stars": 11,
+      "language": "Python",
+      "created": "2026-12-15",
+      "description": "Build your own stack, get your own brief. SecDailyBrief reads 199 sources (21 national CERTs), follows CISA KEV deadlines and SSVC decisions, then ranks what touches your products. Alerts by e-mail, Slack, Discord or Telegram. Windows and Linux.",
+      "license": "Apache-2.0",
+      "forks": 0,
+      "topics": [
+        "csirt",
+        "cve",
+        "cybersecurity",
+        "daily-digest",
+        "discord",
+        "epss",
+        "infosec",
+        "kev",
+        "linux",
+        "python"
+      ]
+    },
+    {
+      "id": 1501870226,
+      "name": "dasunNimantha/outplay",
+      "stars": 11,
+      "language": "C",
+      "created": "2026-12-18",
+      "description": "Native media player for LG webOS TVs: films, music, photos and PDFs from USB, DLNA, SMB and NFS",
+      "license": "GPL-3.0",
+      "forks": 0,
+      "topics": []
+    },
+    {
+      "id": 1503601041,
+      "name": "Ganc777/ESP32_WEB_PLC",
+      "stars": 34,
+      "language": "C",
+      "created": "2026-12-19",
+      "description": "Веб-дашборд для LilyGO T-Call V1.4 (ESP32-WROVER-B + SIM800L): Wi-Fi, модем 2G, логика, уведомления, резервное копирование, OTA",
+      "license": "MIT",
+      "forks": 1,
+      "topics": []
+    },
+    {
+      "id": 1499053638,
+      "name": "LeemonWorks/HiProx",
+      "stars": 12,
+      "language": "Go",
+      "created": "2026-12-16",
+      "description": "HiProx · 连接稳定，选择简单。基于 Mihomo 的 Windows x64 开源代理客户端。并排比较延迟和下载速度，跨订阅多选测速，稳定优先，短暂波动不换线。支持智能 DNS、规则分流、TUN、系统代理和连接诊断。Open-source Windows proxy client with batch speed tests and verified failover.",
+      "license": "GPL-3.0",
+      "forks": 0,
+      "topics": [
+        "anytls",
+        "clash",
+        "clash-for-windows",
+        "clash-meta",
+        "clash-verge",
+        "dns-over-https",
+        "http-proxy",
+        "hysteria2",
+        "mihomo",
+        "network-diagnostics"
+      ]
+    },
+    {
+      "id": 1501870930,
+      "name": "bingryan/rex-explorer",
+      "stars": 14,
+      "language": "Rust",
+      "created": "2026-12-18",
+      "description": "Workspace explorer and project manager for Rex Terminal: live sessions, agents, projects, and files in a sidebar panel(local only, Zero telemetry)",
+      "license": "MIT",
+      "forks": 1,
+      "topics": [
+        "rex",
+        "rex-explorer",
+        "rex-plugin",
+        "rex-terminal"
+      ]
+    },
+    {
+      "id": 1503947097,
+      "name": "Alakatraz1/MotoLink",
+      "stars": 11,
+      "language": "Kotlin",
+      "created": "2026-12-20",
+      "description": "Ultra-low-battery, zero-bloat offline Android rider-to-pillion intercom (C++20, Oboe, Opus, 5 GHz Wi-Fi Direct)",
+      "license": "MIT",
+      "forks": 0,
+      "topics": []
+    },
+    {
+      "id": 1500874552,
+      "name": "AkiR1n/DualFusion",
+      "stars": 17,
+      "language": "C#",
+      "created": "2026-12-17",
+      "description": "DualSense / DualSense Edge multi-protocol companion for Windows 11 — acrylic dual-orb flyout, in-game radial wheel, HVCI-safe USB 1000Hz overclock & native Direct haptics guard.",
+      "license": "MIT",
+      "forks": 0,
+      "topics": []
+    },
+    {
+      "id": 1500997839,
+      "name": "georgevibing/raysynapse",
+      "stars": 73,
+      "language": "C++",
+      "created": "2026-12-17",
+      "description": "A modular C++23 renderer for Direct3D 12 and WebGPU with a standalone model viewer and shared Slang shaders.",
+      "license": "MIT",
+      "forks": 12,
+      "topics": [
+        "cpp23",
+        "direct3d12",
+        "gltf",
+        "renderer",
+        "slang",
+        "wasm",
+        "webgpu"
+      ]
+    },
+    {
+      "id": 1500270056,
+      "name": "daniladev13/meow-browser",
+      "stars": 19,
+      "language": "Rust",
+      "created": "2026-12-17",
+      "description": "MeowBrowser",
+      "license": "GPL-3.0",
+      "forks": 1,
+      "topics": [
+        "browser",
+        "browser-engine",
+        "cross-platform",
+        "desktop-app",
+        "rust",
+        "web-browser",
+        "webview"
+      ]
+    },
+    {
+      "id": 1499712222,
+      "name": "wesbos/freshbos",
+      "stars": 412,
+      "language": "TypeScript",
+      "created": "2026-12-16",
+      "description": "Self-hosted invoicing and accounting software for Freshbooks refugees",
+      "license": "MIT",
+      "forks": 66,
+      "topics": []
+    },
+    {
+      "id": 1497727887,
+      "name": "Mars-CRM-Agent/OpenSkydive",
+      "stars": 175,
+      "language": "JavaScript",
+      "created": "2026-12-15",
+      "description": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
+      "license": "MIT",
+      "forks": 25,
+      "topics": [
+        "ai-agents",
+        "automation",
+        "claude-code",
+        "computer-use",
+        "macos",
+        "mcp",
+        "mcp-server",
+        "windows"
+      ]
+    },
+    {
+      "id": 1499173545,
+      "name": "M1ck0/halcyon",
+      "stars": 122,
+      "language": "JavaScript",
+      "created": "2026-12-16",
+      "description": "Themes, cards, device panels and a pop-up for Home Assistant, with a matching look for its own pages",
+      "license": "MIT",
+      "forks": 5,
+      "topics": [
+        "custom-cards",
+        "dashboard",
+        "hacs",
+        "home-assistant",
+        "home-assistant-custom",
+        "home-assistant-theme",
+        "homeassistant",
+        "lovelace"
+      ]
+    },
+    {
+      "id": 1498392613,
+      "name": "ThinkFlowLab/openSkydive",
+      "stars": 184,
+      "language": "Python",
+      "created": "2026-12-15",
+      "description": "Open-source alternative to OpenAI Skydive. Control your desktop by voice, text or MCP with any model. macOS, Windows and Linux.",
+      "license": "Apache-2.0",
+      "forks": 41,
+      "topics": [
+        "ai-agent",
+        "claude",
+        "claude-code",
+        "codex",
+        "computer-use",
+        "desktop-agent",
+        "desktop-automation",
+        "gui-agent",
+        "linux",
+        "macos"
+      ]
+    },
+    {
+      "id": 1498824225,
+      "name": "MiG-NJU/MiniSkydive",
+      "stars": 371,
+      "language": "Python",
+      "created": "2026-12-16",
+      "description": "✨✨MiniSkydive: An Open-Source Exploration of OpenAI's Skydive",
+      "license": "Apache-2.0",
+      "forks": 31,
+      "topics": []
+    },
+    {
+      "id": 1503929857,
+      "name": "bizbox-asia/box-adb",
+      "stars": 87,
+      "language": "Rust",
+      "created": "2026-12-20",
+      "description": "ADB rewritten in Rust: Up to 823× Faster. Warm sessions, structured UI tree, direct UTF-8 input, fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30 MCP tools for AI agents. Works with your existing ADB server.",
+      "license": "Apache-2.0",
+      "forks": 25,
+      "topics": [
+        "adb",
+        "android",
+        "automation",
+        "bizbox",
+        "devtools",
+        "mcp",
+        "rust"
+      ]
+    },
+    {
+      "id": 1504974345,
+      "name": "yaojingang/AIChat",
+      "stars": 121,
+      "language": "TypeScript",
+      "created": "2026-12-21",
+      "description": "AIChat — 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验",
+      "license": "MIT",
+      "forks": 25,
+      "topics": [
+        "ai-agent",
+        "aichat",
+        "customer-service",
+        "faq-portal",
+        "fastapi",
+        "live-chat",
+        "nestjs",
+        "pgvector",
+        "rag",
+        "react"
+      ]
+    },
+    {
+      "id": 1500200357,
+      "name": "bigai-nlco/Doppio",
+      "stars": 137,
+      "language": "Python",
+      "created": "2026-12-17",
+      "description": "A full-duplex open-sourced SkyDive. Doppio listens while it speaks, and taking actions.",
+      "license": "MIT",
+      "forks": 19,
+      "topics": [
+        "computer-use-agent",
+        "decision-models",
+        "jev",
+        "skydive"
+      ]
+    },
+    {
+      "id": 1498040530,
+      "name": "meowsora/bloub",
+      "stars": 101,
+      "language": "TypeScript",
+      "created": "2026-12-15",
+      "description": "Bloub is a React library for animated avatars in flat and plush styles. Change a prop to make an avatar wink, follow the pointer, or show a badge when a new message arrives.",
+      "license": "MIT",
+      "forks": 8,
+      "topics": [
+        "animation",
+        "avatar",
+        "morphing",
+        "plush",
+        "react",
+        "svg"
+      ]
+    },
+    {
+      "id": 1502715236,
+      "name": "GloriousEggroll/openbnet",
+      "stars": 186,
+      "language": "Rust",
+      "created": "2026-12-19",
+      "description": "Open source battle.net client for Linux. Not affiliated with Blizzard Ent.",
+      "license": "GPL-3.0",
+      "forks": 12,
+      "topics": []
+    },
+    {
+      "id": 1501114364,
+      "name": "erkamyaman/rustify",
+      "stars": 193,
+      "language": "Rust",
+      "created": "2026-12-17",
+      "description": "Pick a repo. Bring your own AI. Port a function, CLI or HTTP server to Rust on your Mac and check it against the original with Rust Anything.",
+      "license": "MIT",
+      "forks": 21,
+      "topics": [
+        "ai-coding-agents",
+        "apple-silicon",
+        "claude-code",
+        "code-migration",
+        "desktop-app",
+        "developer-tools",
+        "iced",
+        "macos",
+        "opencode",
+        "rea"
+      ]
+    },
+    {
+      "id": 1499170247,
+      "name": "Souravdey777/notchling",
+      "stars": 197,
+      "language": "TypeScript",
+      "created": "2026-12-16",
+      "description": "Bob ⚫️ the Notchling: an open-source alternative to OpenAI's Skydive that lives in your Mac's notch. Watches your Claude Code sessions, uses your Mac, and types what you say.",
+      "license": "MIT",
+      "forks": 31,
+      "topics": [
+        "ai-agent",
+        "claude-code",
+        "computer-use",
+        "electron",
+        "macos",
+        "notch",
+        "open-source"
+      ]
+    },
+    {
+      "id": 1499397733,
+      "name": "knapcio/ds41-fast",
+      "stars": 226,
+      "language": "Cuda",
+      "created": "2026-12-16",
+      "description": "Lossless 4x NVIDIA DGX Spark TP4 inference engine for DeepSeek-V4.1-Flash-1214",
+      "license": "MIT",
+      "forks": 26,
+      "topics": []
+    }
+  ],
+  "picks_time": "2026-12-21T16:22+08:00"
 }
