@@ -53,9 +53,16 @@ python3 tracker.py --offline --readme-model MODEL --limit 5
 - **我的收藏** 用浏览器 localStorage 保存仓库 ID 和最近一次看到的记录，无需登录。每次打开网站，若近 30 份快照里仍有该仓库，会更新本机记录。离榜后只展示最后观测值。不同浏览器或离线副本之间不自动同步，清除站点数据会删除收藏。
 - **AI 解读** 汇总所选日期有 README 解读的仓库。**AI 资讯** 独立展示 OpenAI、Google AI、GitHub 官方 RSS 的标题、来源、日期和链接。每个来源保留最多 8 条，获取失败时沿用上次结果。中文标题由 headlines.json 按链接匹配，未翻译的新消息显示原题。发布时间按北京时间显示。
 
+## 详情与对比
+
+- 点击项目下方的「详情」，用左右方向键在当前筛选结果间切换，按 Esc 关闭。也可以搜索许可证（例如 MIT）和仓库主题标签。
+- 点击「对比」选择 2–3 个仓库。可跨热门榜、新秀榜和收藏选择。切换栏目会保留各栏的筛选条件，刷新页面会清空临时筛选和对比列表。
+- 详情和对比窗口的「复制链接」只分享公开仓库名。收件人看到各项目最近的记录，可能与分享时的数据不同。链接所指项目全部或部分离开最近 30 份快照后，页面会提供 GitHub 原仓库入口。
+- 「未识别」表示 GitHub 没有返回明确的许可证标识。请以仓库的许可证文件为准。历史记录缺少的数据以横线表示。
+
 ## 开发
 
-修改 template.html、style.css、app.js 或 chart.js 后运行 `python3 tracker.py --offline`。生成器将样式、脚本、项目数据和资讯内嵌到一个 HTML 文件中。提交源文件时请一并提交更新后的 index.html。主题分类规则在 app.js 的 rules 中。新闻来源及允许的域名在 news.py 的 FEEDS 中。更新新闻时无需 AI 密钥。
+修改 template.html、style.css、app.js、details.js 或 chart.js 后运行 `python3 tracker.py --offline`。生成器将样式、脚本、项目数据和资讯内嵌到一个 HTML 文件中。提交源文件时请一并提交更新后的 index.html。主题分类规则在 app.js 的 rules 中。新闻来源及允许的域名在 news.py 的 FEEDS 中。更新新闻时无需 AI 密钥。
 
 ## [新秀推荐](https://krrish127.github.io/star-radar/#picks)
 

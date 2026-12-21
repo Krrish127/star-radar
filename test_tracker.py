@@ -13,6 +13,12 @@ class TrackerTests(unittest.TestCase):
         yesterday = [dict(id=i, stars=n) for i,n in enumerate([6,12,10])]
         self.assertEqual([r["delta"] for r in compare(rows,yesterday,{})], [4,-2,0,None])
 
+    def test_repository_metadata(self):
+        self.assertEqual(tracker.metadata({}), dict(forks=None, license=None, topics=[]))
+        self.assertIsNone(tracker.metadata(dict(license={"spdx_id":"NOASSERTION"}))["license"])
+        data = tracker.metadata(dict(license={"spdx_id":"MIT"}, forks_count=0, topics=["ai"]))
+        self.assertEqual(data, dict(forks=0, license="MIT", topics=["ai"]))
+
     def test_missing_data(self):
         for result in [{}, {"items":[]}, {"items":[{}], "incomplete_results":True}]:
             with self.assertRaises(ValueError):

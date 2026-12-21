@@ -3,10 +3,16 @@ function showHistory(card,r,btn){
  const old=card.querySelector('.chart');
  btn.setAttribute('aria-expanded',String(!old));
  if(old){old.remove();return}
- const panel=node(card,'div','chart');
+ renderChart(node(card,'div','chart'),r)
+}
+function renderChart(panel,r){
  const points=dates.filter(d=>d<=r.asOf).reverse().map(d=>({
    day:d, stars:[...historyData[d].rows,...historyData[d].picks].find(row=>row.id===r.id)?.stars
  })).filter(p=>p.stars!==undefined);
+ if(!points.length){
+   node(panel,'p','','历史快照已过期，仅保留收藏时的记录。');
+   return
+ }
  const first=points[0],last=points[points.length-1],diff=last.stars-first.stars;
  node(panel,'strong','',points.length+' 次记录 · '+(points.length===1?'首次记录 '+first.stars.toLocaleString()+' Star':'观测期净变化 '+(diff>0?'+':'')+diff.toLocaleString()));
  if(points.length===1){

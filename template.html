@@ -63,6 +63,22 @@
  </section>
  <footer><div id="hint"></div><a href="https://github.com/Krrish127/star-radar#readme" target="_blank" rel="noopener noreferrer">数据说明 ↗</a></footer>
 </main>
+<aside id="tray" aria-label="已选对比项目" hidden>
+ <strong id="trayCount" role="status"></strong>
+ <div id="chosen"></div>
+ <button id="clearCompare">清空</button>
+ <button class="primary" id="compareNow">开始对比</button>
+</aside>
+<dialog id="inspector" aria-labelledby="panelTitle">
+ <div class="panelHead">
+  <strong id="panelTitle"></strong>
+  <button id="share" data-icon="copy">复制链接</button>
+  <button id="dismiss" data-icon="close" aria-label="关闭" title="关闭 (Esc)" autofocus></button>
+ </div>
+ <div id="panelNotice" role="status"></div>
+ <div id="shareFallback" hidden><label>请手动复制链接<input readonly id="shareText"></label></div>
+ <div id="panelBody"></div>
+</dialog>
 <div id="toast" role="status"></div>
 <script>
 const historyData=__HISTORY__;
@@ -70,6 +86,7 @@ const headlines=__NEWS__;
 __CHART__
 __MATCH__
 __APP__
+__DETAILS__
 </script>
 </body>
 </html>

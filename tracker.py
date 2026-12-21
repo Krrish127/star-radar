@@ -37,6 +37,12 @@ def fetch(day, *, stars=">5", sort="stars", limit=30):
     return json.loads(response)
 
 
+def metadata(repo):
+    license_id = (repo.get("license") or {}).get("spdx_id")
+    return dict(forks=repo.get("forks_count"), topics=(repo.get("topics") or [])[:10],
+                license=None if license_id in ("NOASSERTION", "NONE") else license_id)
+
+
 def extract(result):
     if result.get("incomplete_results") or not result.get("items"):
         raise ValueError("没有收到完整榜单，保留上一次记录")
@@ -47,7 +53,7 @@ def extract(result):
             continue
         rows.append(dict(id=repo["id"], name=name, stars=int(repo["stargazers_count"]),
                          language=repo["language"] or "其他", created=repo["created_at"][:10],
-                         description=repo["description"] or ""))
+                         description=repo["description"] or "", **metadata(repo)))
     if not rows:
         raise ValueError("没有有效仓库")
     return rows
@@ -143,6 +149,7 @@ def render(paths, notes):
     parts = {
         "STYLE": (ROOT / "style.css").read_text(encoding="utf-8"),
         "APP": (ROOT / "app.js").read_text(encoding="utf-8"),
+        "DETAILS": (ROOT / "details.js").read_text(encoding="utf-8"),
         "MATCH": (ROOT / "match.js").read_text(encoding="utf-8"),
         "CHART": (ROOT / "chart.js").read_text(encoding="utf-8"),
         "HISTORY": inline(history),

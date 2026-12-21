@@ -1,6 +1,12 @@
 const $ = id => document.getElementById(id);
 const dates = Object.keys(historyData).sort().reverse();
 const icons = {
+  info:'M3 4h18v16H3zM7 9h10M7 14h6',
+  compare:'M2 4h8v16H2zM14 4h8v16h-8z',
+  copy:'M9 9h12v12H9zM5 15H3V3h12v2',
+  close:'M5 5l14 14M19 5L5 19',
+  next:'M9 5l7 7-7 7',
+  prev:'M15 5l-7 7 7 7',
   compass:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0 M16 8l-2.5 5.5L8 16l2.5-5.5Z',
   spark:'M10 3Q10 12 2 12Q10 12 10 21Q10 12 18 12Q10 12 10 3ZM19 2v6m-3-3h6',
   paper:'M5 18V4h16v15a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7h2M9 8h8M9 12h8M9 16h5',
@@ -212,6 +218,11 @@ function project(row,i,list){
   const trend=button(meta,'','chart','走势');
   trend.setAttribute('aria-expanded','false');
   trend.onclick=()=>showHistory(card,row,trend);
+  const detail=button(meta,'openDetail','info','详情');
+  detail.setAttribute('aria-haspopup','dialog');
+  detail.setAttribute('aria-label','查看 '+row.name+' 详情');
+  detail.onclick=()=>openDetails(row,selection);
+  addCompareButton(meta,row);
   let reveal;
   if(row.insight){
     const more=button(meta,'insight','spark','AI 解读');
@@ -234,6 +245,7 @@ function project(row,i,list){
     delta==null?'—':(delta>0?'+':'')+delta.toLocaleString('en-US'));
   change.title=delta==null?'缺少前一日记录':'与前一日相比';
   const mark=button(card,'mark','bookmark','');
+  mark.dataset.project=row.id;
   markState(mark,row);
   mark.onclick=()=>toggleMark(mark,row)
   if(reveal)reveal.click()
@@ -275,7 +287,7 @@ function render(){
   }
   const visible=items.filter(r=>{
     if(tab==='picks'&&$('smallOnly').checked&&r.stars>=80)return false;
-    const fields=articles?[r.title,r.zh,r.source]:[r.name,r.summary,r.description,r.insight,r.language,r.category];
+    const fields=articles?[r.title,r.zh,r.source]:[r.name,r.summary,r.description,r.insight,r.language,r.category,r.license,...(r.topics||[])];
     return (!category||category===(articles?r.source:r.category))&&
       (articles||((!lang||lang===r.language)&&(!rising||r.delta>0)))&&
       fields.join(' ').toLowerCase().includes(q)
@@ -315,7 +327,25 @@ function reset(){
   category='';rising=false;$('query').value='';$('smallOnly').checked=false;$('order').value=tab==='picks'?'match':'stars';$('date').value=dates[0];
   languages();render()
 }
+// Preserve filters while switching between lists, without keeping private queries after reload.
+const tabFilters=new Map();
+function saveFilters(){
+  if(!tab)return;
+  tabFilters.set(tab,{category,rising,query:$('query').value,small:$('smallOnly').checked,
+    date:$('date').value,order:$('order').value,lang:$('lang').value})
+}
+function restoreFilters(){
+  const state=tabFilters.get(tab);
+  if(!state){reset();return}
+  category=state.category;rising=state.rising;
+  $('query').value=state.query;$('date').value=state.date;
+  $('order').value=state.order;$('smallOnly').checked=state.small;
+  languages();
+  if([...$('lang').options].some(item=>item.value===state.lang))$('lang').value=state.lang;
+  render()
+}
 function navigate(){
+  saveFilters();
   const pages={
     explore:['GitHub 新项目榜','近 7 个 UTC 自然日创建的公开仓库，按 Star 总数选取前 30 名。'],
     picks:['新秀推荐','发现热门榜之外的早期项目，近 7 天创建，拥有 10–499 个 Star。'],
@@ -324,6 +354,8 @@ function navigate(){
     news:['AI 资讯','来自 OpenAI、Google AI 和 GitHub 的官方消息，按发布时间排列。']
   };
   const hash=location.hash.slice(1);
+  if($('inspector').open)$('inspector').close();
+  const shared=parseShared(hash);
   tab=Object.hasOwn(pages,hash)?hash:'explore';
   const news=tab==='news';
   $('preferences').hidden=tab!=='picks';
@@ -336,9 +368,10 @@ function navigate(){
   $('date').parentElement.hidden=news||tab==='saved';
   for(const id of ['lang','order'])$(id).parentElement.hidden=news;
   $('rising').hidden=news;document.querySelector('.view').hidden=news;
-  $('query').placeholder=news?'搜索标题或来源':'搜索项目名称、作者或关键词';
+  $('query').placeholder=news?'搜索标题或来源':'搜索项目、作者、标签或许可证';
   document.querySelector('.filters').classList.toggle('articles',news);
-  reset()
+  restoreFilters();
+  if(shared.length)openShared(shared)
 }
 $('date').onchange=()=>{languages();rising=false;render()};
 $('rising').onclick=()=>{rising=!rising;render()};
@@ -356,9 +389,8 @@ $('download').onclick=()=>{
   a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
 };
 window.addEventListener('keydown',event=>{
+  if($('inspector').open)return;
   if(event.key==='/'&&!event.ctrlKey&&!event.metaKey&&!event.altKey&&document.activeElement!==$('query')){
     event.preventDefault();$('query').focus()
   }
 });
-window.addEventListener('hashchange',navigate);
-navigate();
