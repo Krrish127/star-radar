@@ -53,7 +53,7 @@ class NewsTests(unittest.TestCase):
 
     def test_week_rollover_no_notes(self):
         days = ["2026-12-27", "2026-12-28", "2027-01-03", "2027-01-04"]
-        items = [dict(title="Paper"+d, date=d, url=d, source="arXiv") for d in days]
+        items = [dict(title="LLM "+d, date=d, url=d, source="arXiv") for d in days]
         result = digest.build(dict(checked="2027-01-04", failed=[], articles=items), {}, {})
         self.assertEqual((result["start"], result["end"]), (days[1], days[2]))
         self.assertEqual([a["date"] for a in result["picks"]], [days[2], days[1]])
@@ -62,7 +62,7 @@ class NewsTests(unittest.TestCase):
         self.assertEqual(digest.build(dict(checked="2027-01-18", failed=[], articles=items), {}, {})["picks"], [])
 
     def test_week_limits_and_duplicates(self):
-        items = [dict(title=f"Paper {i}", date="2026-12-16", url=str(i), source=src)
+        items = [dict(title=f"AI model {i}", date="2026-12-16", url=str(i), source=src)
                  for i,src in enumerate(["arXiv"]*5+["GitHub"]*4+["Google AI"]*3)]
         items.append(dict(items[0],url="other"))
         picks = digest.build(dict(checked="2026-12-21", failed=[], articles=items), {}, {})["picks"]
@@ -72,3 +72,20 @@ class NewsTests(unittest.TestCase):
     def test_invalid_feed(self):
         with patch.object(news.subprocess, "check_output", return_value=b"<bad>"):
             self.assertEqual(news.fetch("GitHub"), [])
+
+    def test_focus_keeps_full_archive_and_suppresses_noise(self):
+        titles = ["智能体汽车预售", "OpenAI 模型曝光", "AI model deals", "AI for marketing",
+                  "New AI SDK released", "New AI SDK released!", "智能体框架开源"]
+        articles = [dict(title=t, url=str(i), source="IT之家", date="2026-12-16") for i,t in enumerate(titles)]
+        data = digest.build(dict(checked="2026-12-21", failed=[], articles=articles), {}, {})
+        self.assertEqual(len(data["articles"]), len(titles))
+        self.assertEqual(sum(bool(a["priority"]) for a in data["articles"]), 2)
+        self.assertEqual(len(data["picks"]), 2)
+        self.assertEqual(data["picks"][0]["title"], titles[-1])
+
+    def test_release_group_and_week_are_independent(self):
+        articles = [dict(title=f"Qwen Code v1.0.{i} 发布", url=str(i), source="Qwen Code", date=d)
+                    for i,d in enumerate(["2026-12-18", "2026-12-20", "2026-12-21"])]
+        data = digest.build(dict(checked="2026-12-21", failed=[], articles=articles), {}, {})
+        self.assertEqual([a["url"] for a in data["articles"] if a["priority"]], ["2"])
+        self.assertEqual([a["url"] for a in data["picks"]], ["1"])

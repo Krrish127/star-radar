@@ -18,6 +18,10 @@ GitHub Actions collects public data daily at approximately 08:17 Beijing time. I
 
 Open `index.html` offline to explore up to 30 snapshots. Bookmarks, preferences and study notes stay in the current browser. Export a backup before changing devices.
 
+## Recommended news
+
+The news feed ranks up to 18 stories by technical relevance, freshness, source and optional topic preferences. It reduces repeated coverage and highlights at most four items per publisher, including at most two preprints. Switch to the chronological view for the full archive. Preferences stay in the browser. Headlines and descriptions default to Chinese when available. Machine translations are labeled and originals remain accessible.
+
 ## Local checks
 
 The core build needs Python 3.9+ and curl. JavaScript tests run with Node.js.
@@ -27,6 +31,7 @@ python3 tracker.py --offline
 python3 -m unittest -q
 node test_growth.js
 node test_match.js
+node test_news_rank.js
 node test_study.js
 ```
 

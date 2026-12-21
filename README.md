@@ -61,6 +61,15 @@ python3 -m unittest -v         # 离线测试
 - [digest.py](digest.py) 每次构建都按快照时间选取上一个完整的周一至周日，周一自动换期。优先收录已有解读的文章，兼顾主题、来源和发布类消息，标题去重，每个来源最多两条，全期最多五条。文章不足时按实际数量展示。
 - 自动精选只提供原题和按主题匹配的中文阅读问题与练习。中文标题由 [headlines.json](headlines.json) 补充，专题解读由 [readings.json](readings.json) 单独维护，按原文链接匹配。两者都可留空，周报照常生成。
 
+## 最新动态如何推荐
+
+[推荐优先](https://krrish127.github.io/star-radar/#news) 默认给出最多 18 条。切到「全部 · 按时间」可以找回被过滤的报道和历史版本。筛选或搜索时，页面也会提示推荐列表之外的匹配项。
+
+- [digest.py](digest.py) 按标题和来源筛选。促销、传闻、客户案例等不进推荐候选。相似标题、同日论文与相关报道、通义千问编程工具的连续发布会尝试合并。上周精选在自己的日期范围内去重。
+- 开源和技术发布优先，官方来源加 10 分。时效最多加 32 分，每过 3 天减半。以采集日期为准，离线浏览也能复现同一份结果。
+- [news_rank.js](news_rank.js) 在浏览器里为感兴趣的主题加 24 分，逐个挑选下一条，对近期出现过的来源和重复主题降权。同一来源最多 4 条，预印本最多 2 条。选择「设置兴趣」即可调整，兴趣仅保存在本机。
+- 推荐依赖标题线索，可能误判，无法验证新闻真实性。媒体报道、官方动态和论文预印本会单独标注，点击标题可阅读原文。
+
 ## 自动更新与测试
 
 [每日工作流](.github/workflows/daily.yml) 计划在北京时间每天 08:17 执行，实际时间可能延迟。它在默认分支运行测试，获取榜单并提交 history、news.json、translations.json 和 index.html 的变化。需要允许 GitHub Actions 运行且允许工作流写入默认分支。也可以在 Actions → Refresh Star Radar → Run workflow 手动运行。采集成功后，同一次工作流会把 index.html 发布到 GitHub Pages。刷新在线榜单即可查看，本机旧副本不会自动同步。推送 index.html 或更改每日工作流也会触发部署，不重复采集。
@@ -71,7 +80,7 @@ python3 -m unittest -v         # 离线测试
 
 ## 自动英译中
 
-[translate.py](translate.py) 在 GitHub Actions 的 CPU 上翻译没有中文说明的英文简介和资讯标题，每次最多尝试 100 条。原文保留，点击「查看中文机译」展开译文。术语和专有名词可能有误，需以原文为准。
+[translate.py](translate.py) 在 GitHub Actions 的 CPU 上翻译没有中文说明的英文简介和资讯标题，每次最多尝试 100 条。优先显示已有中文标题和简介，再显示带有「机译」标记的可用译文。可展开「查看原标题」或「查看原始简介」核对，无可用译文时保留原文。术语和专有名词可能有误，需以原文为准。
 
 - 从 [Argos Translate 模型索引](https://github.com/argosopentech/argospm-index) 获取的英译中 1.9 模型基于 Jörg Tiedemann 和 Santhosh Thottingal 的 OPUS-MT（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。仓库未分发模型权重。依赖和模型均校验 SHA-256。
 - 原文摘要值作为缓存键，修改文本后会重新翻译。检测到数字不符、明显重复或截断时保留原文，空字符串记录被过滤的译文。清除相应缓存项可重新尝试。
@@ -79,7 +88,7 @@ python3 -m unittest -v         # 离线测试
 
 ## 可选中文摘要
 
-[notes.json](notes.json) 存放以仓库全名为键的中文说明，首批 30 个项目已配有简介。新项目默认显示原文。若已安装并启动 Ollama，执行 `python3 tracker.py --offline --ollama 模型名`，将模型名换成本机已安装的名称。只有缺少摘要的公开仓库名称和简介会发送给本机模型。请核对模型输出后再分享。每日工作流不会调用 Ollama。
+[notes.json](notes.json) 存放以仓库全名为键的中文说明，首批 30 个项目已配有简介。未匹配到中文说明时使用可用机译或原文。若已安装并启动 Ollama，执行 `python3 tracker.py --offline --ollama 模型名`，将模型名换成本机已安装的名称。只有缺少摘要的公开仓库名称和简介会发送给本机模型。请核对模型输出后再分享。每日工作流不会调用 Ollama。
 
 ## 根据 README 生成解读
 
@@ -123,9 +132,9 @@ python3 tracker.py --offline --readme-model MODEL --limit 5
 
 每天从最近 7 个 UTC 自然日创建的项目中，按最近更新分别取 10–79、80–499 Star 两组，每组最多 60 个。去除热门榜重复项、Fork、归档仓库、缺少语言、简介、代码体积或明确 SPDX 许可证的仓库，并按关键词过滤部分推广内容。某组获取失败会在页面提示。这里只是抽样，未审计项目代码或验证 Star 来源。
 
-推荐排序优先考虑所选主题，再参考已收藏项目的主分类（可关闭），最后按新鲜度、较小的 Star 规模、相邻快照的净增长和 Fork 数综合排序。规则见 match.js。没有前日记录时不推测增长。上榜记录可跨新秀和热门榜追踪。未配中文简介的项目默认展示原文，有机译时可展开。
+推荐排序优先考虑所选主题，再参考已收藏项目的主分类（可关闭），最后按新鲜度、较小的 Star 规模、相邻快照的净增长和 Fork 数综合排序。规则见 match.js。没有前日记录时不推测增长。上榜记录可跨新秀和热门榜追踪。中文简介、机译和原始说明都可以搜索。
 
-开发时运行 `node test_growth.js`、`node test_match.js`、`node test_study.js` 和 `python3 -m unittest -v` 检查趋势、排序、学习库和采集流程。
+开发时运行 `node test_growth.js`、`node test_match.js`、`node test_news_rank.js`、`node test_study.js` 和 `python3 -m unittest -v` 检查趋势、排序、学习库和采集流程。
 
 ## 许可状态
 

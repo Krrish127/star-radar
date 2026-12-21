@@ -250,15 +250,56 @@ function renderGrowth(visible){
       spark.append(point);prev={cx,cy,day:p.day}
     }
     stats.append(spark);
-    node(card,'small','',number(r.start)+' → '+number(r.stars)+' Star')
+    node(card,'small','',number(r.start)+' → '+number(r.stars)+' 星')
   }
 }
-function translation(parent,row){
-  if(!row.mt)return;
+const newsInterests=new Set(load('newsInterests',[]));
+const newsLabels={'Google AI':'谷歌 AI','DeepSeek':'深度求索','Qwen Code':'通义千问编程','arXiv':'arXiv 论文'};
+const sourceName=s=>newsLabels[s]||s;
+let recommended=true;
+function pickMode(on){
+  recommended=on;
+  $('recommended').setAttribute('aria-pressed',String(on));
+  $('chronological').setAttribute('aria-pressed',String(!on));
+  $('newsSettings').hidden=!on;
+}
+$('recommended').onclick=()=>{pickMode(true);render()};
+$('chronological').onclick=()=>{pickMode(false);render()};
+function updateTopics(){
+  $('newsTopicLabel').textContent=newsInterests.size?'我的兴趣 ('+newsInterests.size+')':'设置兴趣';
+  for(const btn of $('newsTopics').children){
+    btn.setAttribute('aria-pressed',String(newsInterests.has(btn.textContent)))
+  }
+  store('newsInterests',[...newsInterests]);render()
+}
+for(const topic of bulletin.topics){
+  const btn=node($('newsTopics'),'button','',topic);
+  btn.setAttribute('aria-pressed',String(newsInterests.has(topic)));
+  btn.onclick=()=>{
+    if(newsInterests.has(topic))newsInterests.delete(topic);
+    else newsInterests.add(topic);
+    updateTopics()
+  }
+}
+$('clearNewsTopics').onclick=()=>{newsInterests.clear();updateTopics()};
+function chinese(parent,item,kind){
+  const article=kind==='title';
+  const original=article?item.title:item.description;
+  const translated=article?item.zh:item.summary;
+  const automatic=!translated&&!!item.mt;
+  const label=translated||item.mt||original||'暂无简介';
+  const heading=node(parent,article?'h2':'p',article?'':'summary',label);
+  if(automatic)node(heading,'small','mtLabel','机译');
+  return heading
+}
+function originalText(parent,item,article=false){
+  const original=article?item.title:item.description;
+  const label=(article?item.zh:item.summary)||item.mt;
+  if(!original||!label||label===original)return;
   const fold=node(parent,'details','machine');
-  node(fold,'summary','','查看中文机译');
-  node(fold,'p','',row.mt);
-  node(fold,'small','','自动翻译仅供参考，以原文为准。')
+  node(fold,'summary','',article?'查看原标题':'查看原始简介');
+  node(fold,'p','',original);
+  if(item.mt)node(fold,'small','','自动翻译仅供参考，以原文为准。')
 }
 function project(row,i,list){
   const card=node(list,'article','projectRow');
@@ -270,8 +311,8 @@ function project(row,i,list){
   const name=node(title,'span');
   node(name,'span','owner',owner+' / ');
   name.append(repo);title.append(icon('external'));
-  node(info,'p','',row.summary||row.description||'暂无简介');
-  translation(info,row);
+  chinese(info,row,'description');
+  if(row.mt)originalText(info,row);
   if(tab==='picks'){
     const reason=node(info,'div','reason',row.reasons.join(' · '));
     reason.prepend(icon('spark'))
@@ -296,7 +337,7 @@ function project(row,i,list){
       more.setAttribute('aria-expanded',String(!open));
       if(open){open.remove();return}
       const panel=node(card,'div','analysis',row.insight);
-      link(panel,'',url+'#readme','核对 README ↗')
+      link(panel,'',url+'#readme','查看项目说明 ↗')
     };
     if(tab==='insights')reveal=more
   }
@@ -310,7 +351,7 @@ function project(row,i,list){
     delta==null?'—':(delta>0?'+':'')+delta.toLocaleString('en-US'));
   change.title=delta==null?'缺少前一日记录':'与前一日相比';
   if(tab==='growth'){
-    change.title=number(row.start)+' → '+number(row.stars)+' Star';
+    change.title=number(row.start)+' → '+number(row.stars)+' 星';
     node(change,'small','',percentage(row.rate))
   }
   const mark=button(card,'mark','bookmark','');
@@ -325,9 +366,10 @@ function showStory(index){
   panel.replaceChildren();
   const meta=node(panel,'div','newsTop');
   node(meta,'strong','',story.topic+' · '+(story.note?'专题解读':'自动精选'));
-  node(meta,'span','',story.source+' · '+story.date.slice(5,10));
-  node(panel,'h3','',story.zh||story.title);
-  translation(panel,story);
+  node(meta,'span','',sourceName(story.source)+' · '+story.date.slice(5,10));
+  node(panel,'h3','',story.zh||story.mt||story.title);
+  if(story.mt)node(panel.lastChild,'small','mtLabel','机译');
+  originalText(panel,story,true);
   const note=story.note;
   if(note){
     node(panel,'p','',note.event);
@@ -345,19 +387,20 @@ function showStory(index){
 }
 function renderBulletin(){
   const {start,end,picks,failed}=bulletin;
+  $('newsTopicLabel').textContent=newsInterests.size?'我的兴趣 ('+newsInterests.size+')':'设置兴趣';
   $('period').textContent=start+' 至 '+end;
   $('topics').replaceChildren();
   for(const [i,story] of picks.entries()){
     const btn=node($('topics'),'button');
     node(btn,'b','',String(i+1).padStart(2,'0'));
-    node(btn,'span','',story.zh||story.title);
+    node(btn,'span','',story.zh||story.mt||story.title);
     btn.onclick=()=>showStory(i)
   }
   if(picks.length)showStory(0);
   else $('reading').textContent='上周暂无可用记录，请查看最新动态。';
   $('feedInfo').textContent='近 14 天 · '+new Set(headlines.map(a=>a.source)).size+' 个来源';
   $('delayed').hidden=!failed.length;
-  $('delayed').textContent=failed.join('、')+' 本次未获取到数据，保留近两周已有记录。'
+  $('delayed').textContent=failed.map(sourceName).join('、')+' 本次未获取到数据，保留近两周已有记录。'
 }
 $('jumpNews').onclick=()=>{
   $('feedInfo').parentElement.scrollIntoView();
@@ -367,16 +410,30 @@ function newsItem(item,list){
   const box=node(list,'article','newsItem');
   const a=link(box,'newsLink',item.url,'');
   const top=node(a,'div','newsTop');
-  node(top,'strong','',item.source);
+  node(top,'strong','',sourceName(item.source));
   node(top,'span','',item.topic);
   node(top,'time','',item.date.slice(0,10));
   top.append(icon('external'));
-  node(a,'h2','',item.zh||item.title);
-  if(item.zh)node(a,'p','',item.title);
-  translation(box,item)
+  chinese(a,item,'title');
+  const bottom=node(box,'div','newsFoot');
+  const why=node(bottom,'span','newsReason');
+  if(recommended){
+    if(newsInterests.has(item.topic))node(why,'b','','符合兴趣');
+    const index=bulletin.picks.findIndex(a=>a.url===item.url);
+    if(index>=0&&bulletin.picks[index].note){
+      node(why,'span','',item.kind);
+      const jump=node(why,'button','readNote','查看专题解读 ↑');
+      jump.onclick=()=>{
+        showStory(index);
+        $('topics').children[index].focus({preventScroll:true});
+        $('reading').scrollIntoView({block:'center'})
+      }
+    }else node(why,'span','',item.kind+' · '+(item.why==='附专题解读'?'技术与行业动态':item.why))
+  }else node(why,'span','',item.kind);
+  originalText(bottom,item,true)
 }
 function dataset(){
-  if(tab==='news')return headlines;
+  if(tab==='news')return recommended?rankNews(headlines,newsInterests):headlines;
   if(tab==='growth')return growthData().rows;
   if(tab==='saved')return [...bookmarks.values()];
   const current=historyData[$('date').value];
@@ -395,18 +452,18 @@ function render(){
   $('rising').disabled=!comparable;
   $('rising').setAttribute('aria-pressed',String(rising));
   $('rising').title=comparable?'仅显示昨日净增大于零的项目':'连续两天上榜后可筛选增长';
-  const tags=articles?items.map(a=>a.source):items.map(r=>r.category);
+  const tags=articles?headlines.map(a=>a.source):items.map(r=>r.category);
   const categories=articles?[...new Set(tags)]:[...rules.map(([tag])=>tag),'其他'].filter(t=>tags.includes(t));
   if(!categories.includes(category))category='';
   $('categories').replaceChildren();
   for(const tag of ['',...categories]){
-    const btn=node($('categories'),'button','',tag||'全部');
+    const btn=node($('categories'),'button','',articles?(sourceName(tag)||'全部来源'):(tag||'全部'));
     btn.setAttribute('aria-pressed',String(category===tag));
     btn.onclick=()=>{category=tag;render();$('categories').querySelector('[aria-pressed=true]').focus({preventScroll:true})}
   }
-  const visible=items.filter(r=>{
+  const matches=r=>{
     if(tab==='picks'&&$('smallOnly').checked&&r.stars>=80)return false;
-    const fields=articles?[r.title,r.zh,r.source,r.topic,r.mt]:[r.name,r.summary,r.description,r.insight,r.mt,r.language,r.category,r.license,...(r.topics||[])];
+    const fields=articles?[r.title,r.zh,r.source,sourceName(r.source),r.topic,r.kind,r.mt]:[r.name,r.summary,r.description,r.insight,r.mt,r.language,r.category,r.license,...(r.topics||[])];
     if(tab==='saved'){
       const entry=studyEntry(r);
       if((stageFilter&&entry.stage!==stageFilter)||($('noted').checked&&!entry.note.trim()))return false;
@@ -415,7 +472,8 @@ function render(){
     return (!category||category===(articles?r.source:r.category))&&
       (articles||((!lang||lang===r.language)&&(!rising||r.delta>0)))&&
       fields.join(' ').toLowerCase().includes(q)
-  });
+  };
+  const visible=items.filter(matches);
   if(tab==='saved'&&sort==='edited')visible.sort((a,b)=>studyEntry(b).edited-studyEntry(a).edited||b.stars-a.stars);
   else if(!articles&&sort!=='match')visible.sort((a,b)=>sort==='created'?b.created.localeCompare(a.created):
     (b[sort]??-Infinity)-(a[sort]??-Infinity)||b.stars-a.stars);
@@ -434,16 +492,24 @@ function render(){
   $('stamp').textContent=(tab==='saved'?'榜单更新 ':articles?'资讯检查 ':'榜单采集 ')+time.slice(0,16).replace('T',' ')+'  北京时间';
   $('status').textContent='显示 '+visible.length+' / '+items.length+(articles?' 条资讯': ' 个项目')+
     (!growth&&!articles&&items.length&&!comparable?' · 暂无昨日可比数据':'');
+  if(articles&&recommended){
+    $('status').textContent='推荐 '+visible.length+' 条 · 共收录 '+headlines.length+' 条';
+    const extra=(q||category)?headlines.filter(matches).length-visible.length:0;
+    if(extra>0){
+      const show=node($('status'),'button','moreNews','另有 '+extra+' 条匹配，查看全部');
+      show.onclick=()=>{pickMode(false);render();$('chronological').focus({preventScroll:true})}
+    }
+  }
   if(tab==='picks'){
     const missing=historyData[$('date').value].missing;
-    if(missing.length)$('status').textContent+=' · 暂缺 '+missing.join('、')+' Star 数据'
+    if(missing.length)$('status').textContent+=' · 暂缺 '+missing.join('、')+' 星标数据'
   }
-  $('hint').textContent=growth?'统计热门榜和新秀样本，按仓库 ID 匹配。增长率 = 区间净增 ÷ 期初 Star 数，小基数项目的百分比可能很高。缺失日期不连线。':tab==='picks'?'每个区间取最近更新的 60 个样本，要求有简介、代码语言和明确的许可证。Star 仅反映关注度，使用前请核对原仓库。':articles?'按北京时间显示。精选由程序按主题和来源筛选，专题解读单独编写。媒体报道与预印本请结合原文判断。':
+  $('hint').textContent=growth?'统计热门榜和新秀样本，按仓库 ID 匹配。增长率 = 区间净增 ÷ 期初星标数，小基数项目的百分比可能很高。缺失日期不连线。':tab==='picks'?'每个区间取最近更新的 60 个样本，要求有简介、代码语言和明确的许可证。星标仅反映关注度，使用前请核对原仓库。':articles?'按北京时间显示。精选由程序按主题和来源筛选，专题解读单独编写。媒体报道与预印本请结合原文判断。':
     tab==='saved'?'收藏仅保存在此浏览器。离榜后显示最后一次记录，清除浏览器数据会删除收藏。':
     '净增按相邻两天的快照计算，缺少记录时显示「—」。分类由关键词匹配，项目功能请以原仓库为准。';
   const list=$('rows');list.replaceChildren();
-  if(!visible.length)node(list,'div','empty',items.length?'没有匹配的结果，试试重置筛选。':
-    growth?'该区间暂无可比较的增长项目，试试其他日期或区间。':tab==='picks'?'当日没有新秀样本，请选择其他日期。':tab==='saved'?'还没有收藏。在发现项目中点击书签即可保存。':articles?'暂无资讯，请稍后查看。':'当日暂无解读，试试其他日期。');
+  if(!visible.length)node(list,'div','empty',articles&&recommended&&(q||category)?'推荐中暂无匹配结果，试试全部资讯。':items.length?'没有匹配的结果，试试重置筛选。':
+    growth?'该区间暂无可比较的增长项目，试试其他日期或区间。':tab==='picks'?'当日没有新秀样本，请选择其他日期。':tab==='saved'?'还没有收藏。在发现项目中点击书签即可保存。':articles?(recommended?'暂无推荐，可切换到「全部 · 按时间」查看。':'暂无资讯，请稍后查看。'):'当日暂无解读，试试其他日期。');
   if(!items.length&&tab==='saved')node(list.firstChild,'a','findProjects','去发现项目 →').href='#explore';
   visible.forEach((r,i)=>articles?newsItem(r,list):project(r,i,list))
 }
@@ -455,6 +521,7 @@ function languages(){
 function reset(){
   if(tab==='saved'){stageFilter='';$('noted').checked=false}
   if(tab==='growth')windowKey='';
+  if(tab==='news')pickMode(true);
   category='';rising=false;$('query').value='';$('smallOnly').checked=false;$('order').value=tab==='growth'?'gain':tab==='picks'?'match':tab==='saved'?'edited':'stars';$('date').value=dates[0];
   languages();render()
 }
@@ -478,10 +545,10 @@ function restoreFilters(){
 function navigate(){
   saveFilters();
   const pages={
-    explore:['GitHub 新项目榜','近 7 个 UTC 自然日创建的公开仓库，按 Star 总数选取前 30 名。'],
-    growth:['Star 飙升榜','比较热门项目和新秀的 Star 变化，按净增或增长率发现潜力项目。'],
-    picks:['新秀推荐','发现热门榜之外的早期项目，近 7 天创建，拥有 10–499 个 Star。'],
-    insights:['AI 项目解读','从 README 了解使用场景、上手门槛和项目局限。'],
+    explore:['GitHub 新项目榜','近 7 天创建的公开仓库，按星标总数取前 30 名。日期按世界时计算。'],
+    growth:['星标飙升榜','比较热门项目和新秀的星标变化，按净增或增长率发现潜力项目。'],
+    picks:['新秀推荐','发现热门榜之外的早期项目，近 7 天创建，拥有 10–499 个星标。'],
+    insights:['AI 项目解读','从项目说明了解使用场景、上手门槛和项目局限。'],
     saved:['我的收藏','记录每个项目的学习进度，随时接着上次的笔记继续。'],
     news:['AI 资讯','每周回顾模型、研究与开发工具，每天追踪国内外新动态。']
   };

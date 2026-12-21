@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="每天发现 GitHub 近七天的新仓库，查看 Star 走势、中文解读和 AI 资讯。">
+<meta name="description" content="每天发现 GitHub 近七天的新仓库，查看 星标走势、中文解读和 AI 资讯。">
 <title>Star Radar · GitHub 新项目榜</title>
 <style>__STYLE__</style>
 </head>
@@ -44,8 +44,8 @@
   <div id="interests" role="group" aria-label="感兴趣的方向"></div>
   <div class="prefBottom">
    <label><input id="useSaved" type="checkbox">参考我的收藏</label>
-   <label><input id="smallOnly" type="checkbox">仅看 10–79 Star</label>
-   <details><summary>如何推荐？</summary><p>从近 7 个 UTC 自然日创建、近期更新的项目中选取两个 Star 区间的样本，排除当日热门榜重复项。优先匹配所选兴趣和收藏类别，再看创建时间、低 Star、昨日增长和 Fork 数。方向靠关键词识别，推荐不代表安全审查或增长预测。</p></details>
+   <label><input id="smallOnly" type="checkbox">仅看 10–79 星</label>
+   <details><summary>如何推荐？</summary><p>从近 7 个 UTC 自然日创建、近期更新的项目中选取两个星标区间的样本，排除当日热门榜重复项。优先匹配所选兴趣和收藏类别，再看创建时间、较少星标、昨日增长和 派生仓库数。方向靠关键词识别，推荐不代表安全审查或增长预测。</p></details>
   </div>
  </section>
  <section id="library" aria-label="学习进度" hidden>
@@ -68,13 +68,30 @@
   <div id="stories"><div id="topics" role="group" aria-label="选择重点资讯"></div><div id="reading" aria-live="polite"></div></div>
   <div class="issue"><h2>最新动态</h2><span id="feedInfo"></span></div>
   <p id="delayed" hidden></p>
+  <div class="feedControls">
+   <div class="feedModes" role="group" aria-label="资讯排序">
+    <button id="recommended" aria-pressed="true">推荐优先</button>
+    <button id="chronological" aria-pressed="false">全部 · 按时间</button>
+   </div>
+   <details id="newsSettings">
+    <summary id="newsTopicLabel">设置兴趣</summary>
+    <div class="topicPrefs">
+     <div id="newsTopics" role="group" aria-label="想多看的资讯主题"></div>
+     <button id="clearNewsTopics">清空兴趣</button>
+     <p>多选可提高这些主题的排名。偏好只保存在本机，清空后恢复默认推荐。</p>
+    </div>
+   </details>
+   <details id="whyNews"><summary>如何推荐？</summary>
+    <p>优先看近期技术发布、官方更新和研究进展，再按兴趣调整顺序。相似标题和连续发版会合并，促销、传闻和客户案例尽量排除。最多推荐 18 条，每个来源最多 4 条，其中预印本最多 2 条。自动筛选可能有遗漏，切到「全部 · 按时间」可查看所有收录内容。</p>
+   </details>
+  </div>
  </section>
  <section aria-label="筛选与排序">
   <div class="filters">
    <label class="search" data-icon="search"><input id="query" type="search" aria-label="搜索" autocomplete="off" placeholder="搜索项目名称、作者或关键词"><kbd>/</kbd></label>
    <label class="select" data-icon="calendar"><select aria-label="快照日期" id="date"></select></label>
    <label class="select" data-icon="code"><select aria-label="编程语言" id="lang"></select></label>
-   <label class="select" data-icon="sort"><select aria-label="排序" id="order"><option value="match" hidden>推荐排序</option><option id="recentEdit" value="edited" hidden>最近编辑</option><option value="gain" hidden>区间净增</option><option value="rate" hidden>增长率</option><option value="stars">Star 总数</option><option value="delta">昨日净增</option><option value="created">最新创建</option></select></label>
+   <label class="select" data-icon="sort"><select aria-label="排序" id="order"><option value="match" hidden>推荐排序</option><option id="recentEdit" value="edited" hidden>最近编辑</option><option value="gain" hidden>区间净增</option><option value="rate" hidden>增长率</option><option value="stars">星标总数</option><option value="delta">昨日净增</option><option value="created">最新创建</option></select></label>
    <button id="rising" class="control" aria-pressed="false" data-icon="rise">只看增长</button>
    <button id="download" class="control" data-icon="download" title="导出当前结果为 JSON" aria-label="导出 JSON"></button>
   </div>
@@ -85,7 +102,7 @@
  </section>
  <div class="line"><span id="status" role="status"></span><button id="reset" data-icon="reset">重置筛选</button></div>
  <section id="board" aria-label="项目">
-  <div id="columns" class="projectRow"><span>#</span><span>仓库与用途</span><span>语言</span><span class="metric">Star 总数</span><span id="changeLabel" class="metric">昨日净增</span><span></span></div>
+  <div id="columns" class="projectRow"><span>#</span><span>仓库与用途</span><span>语言</span><span class="metric">星标总数</span><span id="changeLabel" class="metric">昨日净增</span><span></span></div>
   <div id="rows"></div>
  </section>
  <footer><div id="hint"></div><a href="https://github.com/Krrish127/star-radar#readme" target="_blank" rel="noopener noreferrer">数据说明 ↗</a></footer>
@@ -132,6 +149,7 @@ const headlines=bulletin.articles;
 __GROWTH__
 __CHART__
 __MATCH__
+__NEWSRANK__
 __APP__
 __STUDY__
 __DETAILS__

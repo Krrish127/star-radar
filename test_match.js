@@ -16,5 +16,5 @@ assert.equal(top([],false).id,1);
 assert.equal(top(['AI 智能体'],true).id,2);
 assert.match(top([],true).reasons[0],/收藏/);
 assert.doesNotMatch(top([],false).reasons.join(' '),/收藏|新增/);
-assert.match(top(['AI 智能体'],false).reasons.join(' '),/新增 5 Star/);
+assert.match(top(['AI 智能体'],false).reasons.join(' '),/新增 5 星/);
 assert.equal(sample[0].score,undefined);

@@ -128,7 +128,7 @@ function openDetails(row,sequence){
   const heading=node(section,'h2','');
   const [owner,repo]=row.name.split('/');
   node(heading,'span','',owner+' / ');heading.append(repo);
-  node(section,'p','summary',row.summary||row.description||'暂无简介');
+  chinese(section,row,'description');
   const actions=node(section,'div','projectActions');
   const github=link(actions,'primary','https://github.com/'+row.name,'GitHub');
   github.append(icon('external'));
@@ -154,7 +154,7 @@ function openDetails(row,sequence){
   jump.id='compareFromDetail';jump.hidden=compareSet.size<2;
   jump.onclick=$('compareNow').onclick;
   const stats=node(section,'dl','stats');
-  for(const [label,value] of [['Star 总数',number(row.stars)],['昨日净增',net(row.delta)],['Fork 数',number(row.forks)]]){
+  for(const [label,value] of [['星标总数',number(row.stars)],['昨日净增',net(row.delta)],['派生仓库',number(row.forks)]]){
     const box=node(stats,'div','');node(box,'dt','',label);node(box,'dd','',value)
   }
   const info=node(section,'dl','facts');
@@ -169,13 +169,9 @@ function openDetails(row,sequence){
     node(section,'h3','','AI 解读');
     node(section,'p','readme',row.insight)
   }
-  if(row.description&&row.summary&&row.description!==row.summary){
-    const original=node(section,'details','original');
-    node(original,'summary','','查看仓库原始简介');node(original,'p','',row.description)
-  }
-  translation(section,row);
-  link(section,'readLink','https://github.com/'+row.name+'#readme','阅读 README ↗');
-  node(section,'h3','','Star 走势');
+  originalText(section,row);
+  link(section,'readLink','https://github.com/'+row.name+'#readme','阅读项目说明 ↗');
+  node(section,'h3','','星标走势');
   renderChart(node(section,'div','chart'),row)
 }
 
@@ -198,8 +194,8 @@ function openComparison(rows){
   }
   const body=node(table,'tbody');
   const fields=[
-    ['快照日期',r=>r.asOf],['主要用途',r=>r.summary||r.description||'—'],
-    ['Star',r=>number(r.stars)],['昨日净增',r=>net(r.delta)],['Fork',r=>number(r.forks)],
+    ['快照日期',r=>r.asOf],['主要用途',r=>r.summary||(r.mt?r.mt+'（机译）':r.description)||'—'],
+    ['星标',r=>number(r.stars)],['昨日净增',r=>net(r.delta)],['派生仓库',r=>number(r.forks)],
     ['对比起点',r=>r.from?.slice(0,16).replace('T',' ')||'—'],
     ['区间净增',r=>net(r.gain)],['增长率',r=>percentage(r.rate)],
     ['主要语言',r=>r.language],['许可证',r=>r.license||'未识别'],['创建日期',r=>r.created],
@@ -212,7 +208,7 @@ function openComparison(rows){
     node(tr,'th','',label).scope='row';
     for(const r of rows){
       const td=node(tr,'td','',read(r));
-      if(label==='Star'){
+      if(label==='星标'){
         const scale=Math.max(1,...rows.map(p=>p.stars));
         node(td,'div','scale').style.width=(100*r.stars/scale)+'%'
       }

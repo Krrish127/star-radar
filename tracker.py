@@ -173,6 +173,7 @@ def render(paths, notes):
         "APP": (ROOT / "app.js").read_text(encoding="utf-8"),
         "STUDY": (ROOT / "study.js").read_text(encoding="utf-8"),
         "DETAILS": (ROOT / "details.js").read_text(encoding="utf-8"),
+        "NEWSRANK": (ROOT / "news_rank.js").read_text(encoding="utf-8"),
         "MATCH": (ROOT / "match.js").read_text(encoding="utf-8"),
         "CHART": (ROOT / "chart.js").read_text(encoding="utf-8"),
         "HISTORY": inline(history),

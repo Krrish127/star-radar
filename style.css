@@ -415,3 +415,39 @@ dd{margin:0}
  .leaderStats svg{display:none}.leaderStats{display:flex;flex-direction:column;align-items:flex-end}
  nav{gap:5px}nav a{font-size:11px}
 }
+
+/* News preferences and bilingual headlines */
+.feedControls,.feedModes,#newsTopics,.newsFoot,.newsReason{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.feedControls{margin:0 0 16px;gap:12px 22px}
+.feedModes{padding:4px;background:var(--surface);border:1px solid var(--line);border-radius:12px;gap:4px}
+.feedModes button,#newsTopics button{padding:7px 14px;font-weight:550;color:var(--muted);border-radius:8px}
+.feedModes button[aria-pressed=true],#newsTopics button[aria-pressed=true]{background:var(--tint);color:var(--accent)}
+#whyNews{margin-left:auto;color:var(--muted)}
+.feedControls summary{cursor:pointer;font-size:13px}
+#newsSettings summary{color:var(--accent);font-weight:600}
+.feedControls details[open]{flex-basis:100%;background:var(--surface);border-radius:12px;border:1px solid var(--line);padding:12px 16px}
+.feedControls details p{font-size:13px;color:var(--muted);margin:9px 0 0;line-height:1.7}
+#newsTopics{gap:5px;margin-top:10px}
+#newsTopics button{background:var(--soft);padding:6px 11px;font-size:13px}
+#clearNewsTopics{margin-top:10px;font-size:13px;color:var(--accent)}
+.newsItem{display:flex;flex-direction:column;padding:19px 21px}
+.newsLink{flex:1}
+.newsItem h2{margin-top:12px;line-height:1.55}
+.newsFoot{font-size:12px;justify-content:space-between;align-items:baseline;margin-top:13px;gap:8px}
+.newsFoot .machine{margin:0;max-width:100%}
+.newsFoot .machine[open]{width:100%}
+.newsFoot summary,.moreNews{font-size:12px;color:var(--accent)}
+.newsReason{gap:7px;color:var(--muted)}
+.newsReason b,.mtLabel{display:inline-block;color:var(--green);font-size:12px;font-weight:550}
+.mtLabel{margin-left:6px;vertical-align:middle}
+.moreNews{display:inline-flex;margin-left:12px}
+#reading .machine p{color:var(--muted);font-size:13px}
+#reading .mtLabel{color:var(--green)}
+@media(max-width:620px){
+ .feedControls{gap:8px 12px}.feedModes button{padding:6px 9px;font-size:13px}
+ .feedControls summary{font-size:12px}.newsItem{padding:16px}
+ .newsItem h2{font-size:16px}.moreNews{display:flex;margin:5px 0 0}
+ #newsTopics button{padding:6px 8px}
+}
+
+.readNote{font-size:12px;color:var(--accent)}.readNote:hover,.moreNews:hover{text-decoration:underline}

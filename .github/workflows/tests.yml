@@ -14,5 +14,6 @@ jobs:
       - run: node test_growth.js
       - run: node test_match.js
       - run: node test_study.js
+      - run: node test_news_rank.js
       - run: python3 tracker.py --offline
       - run: git diff --exit-code -- index.html

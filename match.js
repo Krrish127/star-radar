@@ -20,9 +20,9 @@ function recommend(rows, interests, saved, useSaved, date){
     if(selected.length)reasons.push('符合兴趣：'+selected.join('、'));
     if(similar&&!selected.includes(similar))reasons.push('与你收藏的「'+similar+'」同类');
     if(age<=1)reasons.push(age===0?'采集当天创建':'采集前一天创建');
-    if(row.delta>0)reasons.push('较昨日新增 '+row.delta+' Star');
-    if(row.stars<80)reasons.push('仅 '+row.stars+' Star');
-    if(row.forks>0)reasons.push(row.forks.toLocaleString('en-US')+' 次 Fork');
+    if(row.delta>0)reasons.push('较昨日新增 '+row.delta+' 星');
+    if(row.stars<80)reasons.push('仅 '+row.stars+' 星');
+    if(row.forks>0)reasons.push(row.forks.toLocaleString('en-US')+' 个派生仓库');
     if(!reasons.length)reasons.push('使用 '+row.license+' 许可证');
     // Each tier dominates all lower tiers; no prediction of future growth.
     const score=(selected.length?100:0)+(similar?30:0)+(row.stars<80?5:0)

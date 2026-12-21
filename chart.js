@@ -13,7 +13,7 @@ function renderChart(panel,r){
    return
  }
  const first=points[0],last=points[points.length-1],diff=last.stars-first.stars;
- node(panel,'strong','',points.length+' 次记录 · '+(points.length===1?'首次记录 '+first.stars.toLocaleString()+' Star':'观测期净变化 '+(diff>0?'+':'')+diff.toLocaleString()));
+ node(panel,'strong','',points.length+' 次记录 · '+(points.length===1?'首次记录 '+first.stars.toLocaleString()+' 星':'观测期净变化 '+(diff>0?'+':'')+diff.toLocaleString()));
  if(points.length===1){
    node(panel,'p','','只有一次上榜记录，暂时无法绘制曲线。');
    return
@@ -21,7 +21,7 @@ function renderChart(panel,r){
  const counts=points.map(p=>p.stars),low=Math.min(...counts),high=Math.max(...counts);
  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
  svg.setAttribute('viewBox','0 0 620 145');
- svg.setAttribute('role','img');svg.setAttribute('aria-label','Star 走势，最低 '+low+'，最高 '+high);
+ svg.setAttribute('role','img');svg.setAttribute('aria-label','星标走势，最低 '+low+'，最高 '+high);
  panel.append(svg);
  function draw(tag,attrs){
    const el=document.createElementNS(svg.namespaceURI,tag);
@@ -36,7 +36,7 @@ function renderChart(panel,r){
    if(previous&&Date.parse(p.day)-Date.parse(previous.day)<=86400000)draw('line',{x1:previous.x,x2:x,y1:previous.y,y2:y,stroke:'var(--accent)','stroke-width':3});
    const circle=draw('circle',{cx:x,cy:y,r:5,fill:'var(--accent)'});
    const title=document.createElementNS(svg.namespaceURI,'title');
-   title.textContent=p.time.slice(0,16).replace('T',' ')+' · '+p.stars+' Star';circle.append(title);
+   title.textContent=p.time.slice(0,16).replace('T',' ')+' · '+p.stars+' 星';circle.append(title);
    previous={x,y,day:p.day}
  }
  const labels=node(panel,'div','labels');
