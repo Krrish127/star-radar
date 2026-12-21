@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-21T16:11+08:00",
+  "time": "2026-12-21T16:26+08:00",
   "rows": [
     {
       "id": 1497050842,
       "name": "walidboulanouar/freefall",
-      "stars": 37056,
+      "stars": 37087,
       "language": "Python",
       "created": "2026-12-15",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
@@ -12,7 +12,7 @@
     {
       "id": 1500835946,
       "name": "anthropics/rattle",
-      "stars": 27218,
+      "stars": 27263,
       "language": "Rust",
       "created": "2026-12-17",
       "description": ""
@@ -20,7 +20,7 @@
     {
       "id": 1503277210,
       "name": "the-shop/mitnc",
-      "stars": 16026,
+      "stars": 16157,
       "language": "其他",
       "created": "2026-12-19",
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
@@ -28,7 +28,7 @@
     {
       "id": 1500399727,
       "name": "jonathanmuller/NoModem",
-      "stars": 8279,
+      "stars": 8300,
       "language": "C",
       "created": "2026-12-17",
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner."
@@ -36,7 +36,7 @@
     {
       "id": 1498030094,
       "name": "azakhary/humanoit",
-      "stars": 5722,
+      "stars": 5734,
       "language": "JavaScript",
       "created": "2026-12-15",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
@@ -44,7 +44,7 @@
     {
       "id": 1497571407,
       "name": "lymvista/DeskDive",
-      "stars": 4667,
+      "stars": 4671,
       "language": "Rust",
       "created": "2026-12-15",
       "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
@@ -52,7 +52,7 @@
     {
       "id": 1502548912,
       "name": "Bndrwe/bob",
-      "stars": 2575,
+      "stars": 2580,
       "language": "Python",
       "created": "2026-12-18",
       "description": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies."
@@ -60,7 +60,7 @@
     {
       "id": 1499319429,
       "name": "SirilLM/siri-llm",
-      "stars": 2437,
+      "stars": 2440,
       "language": "JavaScript",
       "created": "2026-12-16",
       "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
@@ -68,7 +68,7 @@
     {
       "id": 1499823223,
       "name": "emberian/swarmholler",
-      "stars": 2127,
+      "stars": 2131,
       "language": "Python",
       "created": "2026-12-16",
       "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI."
@@ -76,7 +76,7 @@
     {
       "id": 1503106147,
       "name": "khanhduytran0/3uFPSync",
-      "stars": 1795,
+      "stars": 1802,
       "language": "Python",
       "created": "2026-12-19",
       "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps"
@@ -84,7 +84,7 @@
     {
       "id": 1499238862,
       "name": "TiElixir/blender-anything",
-      "stars": 1699,
+      "stars": 1706,
       "language": "Python",
       "created": "2026-12-16",
       "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses."
@@ -92,7 +92,7 @@
     {
       "id": 1499332805,
       "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "stars": 1593,
+      "stars": 1640,
       "language": "C++",
       "created": "2026-12-16",
       "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides"
@@ -108,7 +108,7 @@
     {
       "id": 1501017030,
       "name": "51bodila/101-percent-of-astra-6.3",
-      "stars": 1468,
+      "stars": 1469,
       "language": "PowerShell",
       "created": "2026-12-17",
       "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install"
@@ -124,7 +124,7 @@
     {
       "id": 1503702522,
       "name": "Sudhendra/pretrain-index",
-      "stars": 1306,
+      "stars": 1312,
       "language": "TypeScript",
       "created": "2026-12-19",
       "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP"
@@ -132,7 +132,7 @@
     {
       "id": 1500150563,
       "name": "web-casa/divemakeup",
-      "stars": 1220,
+      "stars": 1225,
       "language": "Go",
       "created": "2026-12-17",
       "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP."
@@ -148,7 +148,7 @@
     {
       "id": 1503565304,
       "name": "RitOnchain/opentick",
-      "stars": 1100,
+      "stars": 1104,
       "language": "HTML",
       "created": "2026-12-19",
       "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys."
@@ -156,10 +156,42 @@
     {
       "id": 1499845223,
       "name": "xzx34/PaperDraw",
-      "stars": 1024,
+      "stars": 1025,
       "language": "Python",
       "created": "2026-12-16",
       "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex"
+    },
+    {
+      "id": 1498042957,
+      "name": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+      "stars": 1024,
+      "language": "其他",
+      "created": "2026-12-15",
+      "description": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn"
+    },
+    {
+      "id": 1501058831,
+      "name": "erlansandi76/AI-Futa-Manhwa-Generator",
+      "stars": 986,
+      "language": "Python",
+      "created": "2026-12-17",
+      "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn"
+    },
+    {
+      "id": 1501052455,
+      "name": "arkanapatrick/AI-Waifu-Generator",
+      "stars": 985,
+      "language": "Python",
+      "created": "2026-12-17",
+      "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss"
+    },
+    {
+      "id": 1498066893,
+      "name": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+      "stars": 965,
+      "language": "其他",
+      "created": "2026-12-15",
+      "description": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn"
     },
     {
       "id": 1497848432,
@@ -170,12 +202,12 @@
       "description": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser."
     },
     {
-      "id": 1498042957,
-      "name": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
-      "stars": 908,
-      "language": "其他",
-      "created": "2026-12-15",
-      "description": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn"
+      "id": 1501091344,
+      "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
+      "stars": 947,
+      "language": "Python",
+      "created": "2026-12-17",
+      "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss"
     },
     {
       "id": 1498974460,
@@ -196,7 +228,7 @@
     {
       "id": 1499377149,
       "name": "xuliang2024/lowb",
-      "stars": 875,
+      "stars": 876,
       "language": "TypeScript",
       "created": "2026-12-16",
       "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker."
@@ -208,38 +240,6 @@
       "language": "其他",
       "created": "2026-12-15",
       "description": ""
-    },
-    {
-      "id": 1501058831,
-      "name": "erlansandi76/AI-Futa-Manhwa-Generator",
-      "stars": 822,
-      "language": "Python",
-      "created": "2026-12-17",
-      "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn"
-    },
-    {
-      "id": 1501052455,
-      "name": "arkanapatrick/AI-Waifu-Generator",
-      "stars": 822,
-      "language": "Python",
-      "created": "2026-12-17",
-      "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss"
-    },
-    {
-      "id": 1498578373,
-      "name": "naklecha/caramel-2",
-      "stars": 814,
-      "language": "Python",
-      "created": "2026-12-16",
-      "description": "Caramel-2, a voice model that runs on your MacBook"
-    },
-    {
-      "id": 1498066893,
-      "name": "kesnsandi/Uncensored-AI-Image-Video-Generator",
-      "stars": 799,
-      "language": "其他",
-      "created": "2026-12-15",
-      "description": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn"
     }
   ],
   "picks": [
@@ -255,9 +255,59 @@
       "topics": []
     },
     {
+      "id": 1497840950,
+      "name": "touchscale/Oplus-Multi-Root",
+      "stars": 12,
+      "language": "Java",
+      "created": "2026-12-15",
+      "description": "Oplus multi-model temporary root APK: CVE-2026-99491 / CVE-2026-98260 (Shark-en/Timer) with KernelSU manager integration",
+      "license": "GPL-2.0",
+      "forks": 2,
+      "topics": []
+    },
+    {
+      "id": 1500330797,
+      "name": "Poy-Coder/Trellis",
+      "stars": 11,
+      "language": "Rust",
+      "created": "2026-12-17",
+      "description": "Windows 和 macOS 本地优先的多 Agent 工作台，统一跟进会话任务、记忆、长期维护、产物与交接。A local-first desktop hub for AI agents, tasks, memory and handoffs.",
+      "license": "MIT",
+      "forks": 0,
+      "topics": [
+        "agent-management",
+        "agent-memory",
+        "ai-agents",
+        "codex",
+        "deepseek-harness",
+        "desktop-app",
+        "local-first",
+        "macos",
+        "macos-app",
+        "mcp"
+      ]
+    },
+    {
+      "id": 1504058215,
+      "name": "TarunTomar122/open-pi",
+      "stars": 17,
+      "language": "Python",
+      "created": "2026-12-20",
+      "description": "open-π: an unofficial, small, open rebuild of the π1 robot recipe. One idea per stage, with a plain-words note for each.",
+      "license": "Apache-2.0",
+      "forks": 1,
+      "topics": [
+        "flow-matching",
+        "imitation-learning",
+        "robot-learning",
+        "robotics",
+        "vla"
+      ]
+    },
+    {
       "id": 1502463345,
       "name": "mikamika06/awesome-rattle",
-      "stars": 24,
+      "stars": 23,
       "language": "HTML",
       "created": "2026-12-18",
       "description": "A curated list for Anthropic's Rattle and AnTT: official docs, papers, prebuilt compilers, 33 tools and 74 community projects, most starred first. Every entry checked. Unofficial.",
@@ -449,6 +499,17 @@
       "topics": []
     },
     {
+      "id": 1504127727,
+      "name": "shoval-dev/arad-forge",
+      "stars": 21,
+      "language": "Rust",
+      "created": "2026-12-20",
+      "description": "本地 PVF / NPK 工作台，支持脚本编辑、游戏数据可视化和 AI 协助。",
+      "license": "GPL-3.0",
+      "forks": 10,
+      "topics": []
+    },
+    {
       "id": 1499053638,
       "name": "LeemonWorks/HiProx",
       "stars": 12,
@@ -471,96 +532,9 @@
       ]
     },
     {
-      "id": 1501870930,
-      "name": "bingryan/rex-explorer",
-      "stars": 14,
-      "language": "Rust",
-      "created": "2026-12-18",
-      "description": "Workspace explorer and project manager for Rex Terminal: live sessions, agents, projects, and files in a sidebar panel(local only, Zero telemetry)",
-      "license": "MIT",
-      "forks": 1,
-      "topics": [
-        "rex",
-        "rex-explorer",
-        "rex-plugin",
-        "rex-terminal"
-      ]
-    },
-    {
-      "id": 1503947097,
-      "name": "Alakatraz1/MotoLink",
-      "stars": 11,
-      "language": "Kotlin",
-      "created": "2026-12-20",
-      "description": "Ultra-low-battery, zero-bloat offline Android rider-to-pillion intercom (C++20, Oboe, Opus, 5 GHz Wi-Fi Direct)",
-      "license": "MIT",
-      "forks": 0,
-      "topics": []
-    },
-    {
-      "id": 1500874552,
-      "name": "AkiR1n/DualFusion",
-      "stars": 17,
-      "language": "C#",
-      "created": "2026-12-17",
-      "description": "DualSense / DualSense Edge multi-protocol companion for Windows 11 — acrylic dual-orb flyout, in-game radial wheel, HVCI-safe USB 1000Hz overclock & native Direct haptics guard.",
-      "license": "MIT",
-      "forks": 0,
-      "topics": []
-    },
-    {
-      "id": 1500997839,
-      "name": "georgevibing/raysynapse",
-      "stars": 73,
-      "language": "C++",
-      "created": "2026-12-17",
-      "description": "A modular C++23 renderer for Direct3D 12 and WebGPU with a standalone model viewer and shared Slang shaders.",
-      "license": "MIT",
-      "forks": 12,
-      "topics": [
-        "cpp23",
-        "direct3d12",
-        "gltf",
-        "renderer",
-        "slang",
-        "wasm",
-        "webgpu"
-      ]
-    },
-    {
-      "id": 1500270056,
-      "name": "daniladev13/meow-browser",
-      "stars": 19,
-      "language": "Rust",
-      "created": "2026-12-17",
-      "description": "MeowBrowser",
-      "license": "GPL-3.0",
-      "forks": 1,
-      "topics": [
-        "browser",
-        "browser-engine",
-        "cross-platform",
-        "desktop-app",
-        "rust",
-        "web-browser",
-        "webview"
-      ]
-    },
-    {
-      "id": 1499712222,
-      "name": "wesbos/freshbos",
-      "stars": 412,
-      "language": "TypeScript",
-      "created": "2026-12-16",
-      "description": "Self-hosted invoicing and accounting software for Freshbooks refugees",
-      "license": "MIT",
-      "forks": 66,
-      "topics": []
-    },
-    {
       "id": 1497727887,
       "name": "Mars-CRM-Agent/OpenSkydive",
-      "stars": 175,
+      "stars": 176,
       "language": "JavaScript",
       "created": "2026-12-15",
       "description": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
@@ -578,9 +552,20 @@
       ]
     },
     {
+      "id": 1499712222,
+      "name": "wesbos/freshbos",
+      "stars": 412,
+      "language": "TypeScript",
+      "created": "2026-12-16",
+      "description": "Self-hosted invoicing and accounting software for Freshbooks refugees",
+      "license": "MIT",
+      "forks": 66,
+      "topics": []
+    },
+    {
       "id": 1499173545,
       "name": "M1ck0/halcyon",
-      "stars": 122,
+      "stars": 123,
       "language": "JavaScript",
       "created": "2026-12-16",
       "description": "Themes, cards, device panels and a pop-up for Home Assistant, with a matching look for its own pages",
@@ -600,7 +585,7 @@
     {
       "id": 1498392613,
       "name": "ThinkFlowLab/openSkydive",
-      "stars": 184,
+      "stars": 186,
       "language": "Python",
       "created": "2026-12-15",
       "description": "Open-source alternative to OpenAI Skydive. Control your desktop by voice, text or MCP with any model. macOS, Windows and Linux.",
@@ -622,7 +607,7 @@
     {
       "id": 1498824225,
       "name": "MiG-NJU/MiniSkydive",
-      "stars": 371,
+      "stars": 372,
       "language": "Python",
       "created": "2026-12-16",
       "description": "✨✨MiniSkydive: An Open-Source Exploration of OpenAI's Skydive",
@@ -633,7 +618,7 @@
     {
       "id": 1503929857,
       "name": "bizbox-asia/box-adb",
-      "stars": 87,
+      "stars": 88,
       "language": "Rust",
       "created": "2026-12-20",
       "description": "ADB rewritten in Rust: Up to 823× Faster. Warm sessions, structured UI tree, direct UTF-8 input, fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30 MCP tools for AI agents. Works with your existing ADB server.",
@@ -652,7 +637,7 @@
     {
       "id": 1504974345,
       "name": "yaojingang/AIChat",
-      "stars": 121,
+      "stars": 123,
       "language": "TypeScript",
       "created": "2026-12-21",
       "description": "AIChat — 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验",
@@ -769,5 +754,5 @@
       "topics": []
     }
   ],
-  "picks_time": "2026-12-21T16:22+08:00"
+  "missing": []
 }
