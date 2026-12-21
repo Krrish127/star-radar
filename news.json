@@ -1,8 +1,6 @@
 {
-  "checked": "2026-12-21T16:58+08:00",
-  "failed": [
-    "arXiv"
-  ],
+  "checked": "2026-12-21T17:02+08:00",
+  "failed": [],
   "articles": [
     {
       "title": "中国银联启动智能体支付开放合作计划，APOP 框架进入商业落地阶段",
@@ -57,6 +55,78 @@
       "url": "https://www.ithome.com/1/044/992.htm",
       "source": "IT之家",
       "date": "2026-12-21T13:02+08:00"
+    },
+    {
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "url": "https://arxiv.org/abs/2612.29581",
+      "source": "arXiv",
+      "date": "2026-12-21T13:00+08:00"
+    },
+    {
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "url": "https://arxiv.org/abs/2612.29645",
+      "source": "arXiv",
+      "date": "2026-12-21T13:00+08:00"
+    },
+    {
+      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+      "url": "https://arxiv.org/abs/2612.29654",
+      "source": "arXiv",
+      "date": "2026-12-21T13:00+08:00"
+    },
+    {
+      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+      "url": "https://arxiv.org/abs/2612.29685",
+      "source": "arXiv",
+      "date": "2026-12-21T13:00+08:00"
+    },
+    {
+      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+      "url": "https://arxiv.org/abs/2612.29693",
+      "source": "arXiv",
+      "date": "2026-12-21T13:00+08:00"
+    },
+    {
+      "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+      "url": "https://arxiv.org/abs/2612.29697",
+      "source": "arXiv",
+      "date": "2026-12-21T13:00+08:00"
+    },
+    {
+      "title": "Encoding Move Recommendations using Hanabi Hints",
+      "url": "https://arxiv.org/abs/2612.29698",
+      "source": "arXiv",
+      "date": "2026-12-21T13:00+08:00"
+    },
+    {
+      "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+      "url": "https://arxiv.org/abs/2612.29743",
+      "source": "arXiv",
+      "date": "2026-12-21T13:00+08:00"
+    },
+    {
+      "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+      "url": "https://arxiv.org/abs/2612.29747",
+      "source": "arXiv",
+      "date": "2026-12-21T13:00+08:00"
+    },
+    {
+      "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+      "url": "https://arxiv.org/abs/2612.29759",
+      "source": "arXiv",
+      "date": "2026-12-21T13:00+08:00"
+    },
+    {
+      "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+      "url": "https://arxiv.org/abs/2612.29776",
+      "source": "arXiv",
+      "date": "2026-12-21T13:00+08:00"
+    },
+    {
+      "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+      "url": "https://arxiv.org/abs/2612.29781",
+      "source": "arXiv",
+      "date": "2026-12-21T13:00+08:00"
     },
     {
       "title": "两款 PS1 老游戏悄然现身 Steam：原开发商不见踪影，玩家质疑有人用 AI 重编译制作",
