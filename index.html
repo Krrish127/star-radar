@@ -278,6 +278,71 @@ dd{margin:0}
 .panelHead button:focus:not(:focus-visible){outline:none}
 .compareBtn[aria-pressed=true]{font-weight:600}
 @media(max-width:560px){.meta{gap:5px 12px}.meta button{min-height:27px}}
+
+/* Personal library */
+#library{background:var(--surface);padding:20px 23px;margin-bottom:20px;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shade)}
+.libraryTop,.libraryActions,.libraryFoot,.studyLine,.stageCard span,.editorFoot,.editorActions,#noteStages{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.libraryTop h2{font-size:17px;margin:0}
+.libraryTop #mastery,.libraryFoot,.studyLine small,.editorFoot{font-size:13px;color:var(--muted)}
+.libraryActions{margin-left:auto}
+.libraryActions button,.writeNote,.findProjects{font-size:13px;color:var(--accent)}
+.libraryActions .icon,.studyLine .icon{width:15px;height:15px}
+.libraryActions button:disabled{color:var(--muted)}
+#stages{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}
+.stageCard,#noteStages button,.stageChoice{background:var(--soft);border:1px solid var(--line);border-radius:11px}
+.stageCard{padding:12px 16px;justify-content:space-between}
+.stageCard strong{font-size:23px;line-height:1.25}
+.stageCard[aria-pressed=true],#noteStages button[aria-pressed=true]{color:var(--accent);background:var(--tint);border-color:var(--accent)}
+.stageCard:hover,#noteStages button:hover,.stageChoice:hover{border-color:var(--accent)}
+[data-stage="-1"]{--stage:var(--accent)}
+[data-stage="0"]{--stage:#dc9432}
+[data-stage="1"]{--stage:#548cf2}
+[data-stage="2"]{--stage:#0eb58b}
+.stageCard span{gap:8px}
+.stageCard span:before,.stageChoice:before,#noteStages button:before{content:'';width:8px;height:8px;border-radius:50%;background:var(--stage);flex:none}
+.libraryFoot{justify-content:space-between}
+.libraryFoot small{font-size:12px}
+.libraryFoot input{margin:0;width:15px;height:15px;accent-color:var(--accent)}
+.libraryFoot label{cursor:pointer}
+.findProjects{margin:14px auto 0;width:fit-content}
+.studyRow{margin-top:14px}
+.studyLine{gap:14px}
+.stageChoice{position:relative;border-radius:8px;gap:0}
+.stageChoice:before{position:absolute;left:10px;pointer-events:none}
+.stageChoice:after{position:absolute;right:12px;content:'';width:5px;height:5px;transform:translateY(-2px) rotate(45deg);border:solid var(--muted);border-width:0 1.5px 1.5px 0;pointer-events:none}
+.stageChoice select{padding:5px 30px 5px 25px;font-size:13px}
+.stageChoice:focus-within{outline:2px solid var(--accent)}
+.studyLine small{font-size:12px}
+.excerpt{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;width:100%;margin-top:9px;text-align:left;padding:0 12px;overflow:hidden;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65;font-size:13px;color:var(--muted);border-left:2px solid var(--accent)}
+.excerpt:hover{color:var(--text)}
+.editor{padding:22px 24px;overflow:auto}
+.editor h2{font-size:20px;overflow-wrap:anywhere;margin:0 0 15px}
+#noteStages{gap:10px;margin:0 0 20px}
+#noteStages button{padding:9px 14px;flex:1;font-size:14px}
+.editor label{font-weight:600}
+#noteBody{width:100%;min-height:130px;max-height:42dvh;resize:vertical;border-radius:12px;display:block;padding:14px;margin-top:9px;font:inherit;line-height:1.75;background:var(--soft);color:var(--text);border:1px solid var(--line)}
+#noteBody::placeholder{color:var(--muted)}
+.editorFoot{justify-content:space-between;margin:10px 0;font-size:12px}
+.editorActions{justify-content:flex-end;margin-top:14px}
+#saveNote{min-width:98px}
+#confirmImport:disabled{opacity:.45;cursor:default}
+@media(max-width:820px){
+ .stageCard{display:grid;gap:5px;justify-content:center}
+ .studyLine{gap:12px}
+}
+@media(max-width:600px){
+ #library{padding:15px}
+ .libraryTop{gap:8px}.libraryActions{margin:0;width:100%;gap:16px}
+ .libraryFoot{gap:6px}
+ #stages{gap:5px;margin:13px 0}
+ .stageCard{padding:9px 3px;font-size:12px}
+ .stageCard span{gap:4px}.stageCard span:before{width:6px;height:6px}
+ .stageCard strong{font-size:19px}
+ .editor{padding:16px}
+ #noteBody{font-size:16px;max-height:36dvh}
+ #noteStages{gap:6px}#noteStages button{padding:9px 5px;font-size:13px}
+ .studyLine small{font-size:11px}
+}
 </style>
 </head>
 <body>
@@ -315,12 +380,27 @@ dd{margin:0}
    <details><summary>如何推荐？</summary><p>从近 7 个 UTC 自然日创建、近期更新的项目中选取两个 Star 区间的样本，排除当日热门榜重复项。优先匹配所选兴趣和收藏类别，再看创建时间、低 Star、昨日增长和 Fork 数。方向靠关键词识别，推荐不代表安全审查或增长预测。</p></details>
   </div>
  </section>
+ <section id="library" aria-label="学习进度" hidden>
+  <div class="libraryTop">
+   <h2>学习进度</h2><span id="mastery"></span>
+   <div class="libraryActions">
+    <button id="backup" data-icon="download" title="包含私人笔记的 JSON 备份">备份笔记与收藏</button>
+    <button id="restore" data-icon="upload">导入备份</button>
+    <input type="file" accept=".json,application/json" id="backupFile" hidden>
+   </div>
+  </div>
+  <div id="stages" role="group" aria-label="按学习进度筛选"></div>
+  <div class="libraryFoot">
+   <label><input id="noted" type="checkbox">仅看有笔记</label>
+   <small>保存在当前浏览器，换设备前请备份。</small>
+  </div>
+ </section>
  <section aria-label="筛选与排序">
   <div class="filters">
    <label class="search" data-icon="search"><input id="query" type="search" aria-label="搜索" autocomplete="off" placeholder="搜索项目名称、作者或关键词"><kbd>/</kbd></label>
    <label class="select" data-icon="calendar"><select aria-label="快照日期" id="date"></select></label>
    <label class="select" data-icon="code"><select aria-label="编程语言" id="lang"></select></label>
-   <label class="select" data-icon="sort"><select aria-label="排序" id="order"><option value="match" hidden>推荐排序</option><option value="stars">Star 总数</option><option value="delta">昨日净增</option><option value="created">最新创建</option></select></label>
+   <label class="select" data-icon="sort"><select aria-label="排序" id="order"><option value="match" hidden>推荐排序</option><option id="recentEdit" value="edited" hidden>最近编辑</option><option value="stars">Star 总数</option><option value="delta">昨日净增</option><option value="created">最新创建</option></select></label>
    <button id="rising" class="control" aria-pressed="false" data-icon="rise">只看增长</button>
    <button id="download" class="control" data-icon="download" title="导出当前结果为 JSON" aria-label="导出 JSON"></button>
   </div>
@@ -351,6 +431,24 @@ dd{margin:0}
  <div id="panelNotice" role="status"></div>
  <div id="shareFallback" hidden><label>请手动复制链接<input readonly id="shareText"></label></div>
  <div id="panelBody"></div>
+</dialog>
+<dialog id="journal" aria-labelledby="journalTitle">
+ <div class="panelHead"><strong id="journalTitle">学习笔记</strong><button id="finishNote" data-icon="close" aria-label="关闭笔记"></button></div>
+ <div class="editor">
+  <h2 id="noteRepo"></h2>
+  <div id="noteStages" role="group" aria-label="修改学习状态"></div>
+  <label for="noteBody">我的笔记</label>
+  <textarea id="noteBody" rows="9" maxlength="10000" placeholder="为什么收藏这个项目？&#10;试过哪些功能？&#10;下次想继续探索什么？"></textarea>
+  <div class="editorFoot"><span id="noteState" role="status"></span><span id="noteLength"></span></div>
+  <div class="editorActions"><button id="saveNote" class="primary">完成</button></div>
+ </div>
+</dialog>
+<dialog id="importDialog" aria-labelledby="importTitle">
+ <div class="editor">
+  <h2 id="importTitle">导入学习记录</h2>
+  <p id="importSummary"></p>
+  <div class="editorActions"><button id="cancelImport">取消</button><button class="primary" id="confirmImport">合并到我的收藏</button></div>
+ </div>
 </dialog>
 <div id="toast" role="status"></div>
 <script>
@@ -441,6 +539,8 @@ function recommend(rows, interests, saved, useSaved, date){
 const $ = id => document.getElementById(id);
 const dates = Object.keys(historyData).sort().reverse();
 const icons = {
+  pencil:'M4 16L17 3l4 4L8 20l-5 1zM14 6l4 4',
+  upload:'M12 16V3m-5 5 5-5 5 5M3 15v5h18v-5',
   info:'M3 4h18v16H3zM7 9h10M7 14h6',
   compare:'M2 4h8v16H2zM14 4h8v16h-8z',
   copy:'M9 9h12v12H9zM5 15H3V3h12v2',
@@ -627,7 +727,7 @@ function toggleMark(el,r){
   const removing=bookmarks.has(r.id);
   if(removing)bookmarks.delete(r.id);
   else bookmarks.set(r.id,latest.get(r.id)||r);
-  if(store('saved',[...bookmarks.values()]))notice(removing?'已取消收藏':'已收藏到当前浏览器');
+  if(store('saved',[...bookmarks.values()]))notice(removing?(study.has(r.id)?'已取消收藏，重新收藏后可查看学习记录':'已取消收藏'):'已收藏到当前浏览器');
   markState(el,r);$('count').textContent=bookmarks.size;
   if(tab==='picks'&&$('useSaved').checked)render();
   if(tab==='saved'){
@@ -676,6 +776,7 @@ function project(row,i,list){
     };
     if(tab==='insights')reveal=more
   }
+  if(tab==='saved')studyControls(info,row);
   const language=node(card,'span','language',row.language);
   const dot=document.createElement('i');dot.className='dot';
   dot.style.background=colors[row.language]||'#9098ae';language.prepend(dot);
@@ -711,6 +812,7 @@ function dataset(){
 function render(){
   const articles=tab==='news',items=dataset();
   const q=$('query').value.trim().toLowerCase(),lang=$('lang').value,sort=$('order').value;
+  if(tab==='saved')renderLibrary(items);
   const comparable=items.some(r=>r.delta!=null);
   if(!comparable)rising=false;
   $('rising').disabled=!comparable;
@@ -728,11 +830,17 @@ function render(){
   const visible=items.filter(r=>{
     if(tab==='picks'&&$('smallOnly').checked&&r.stars>=80)return false;
     const fields=articles?[r.title,r.zh,r.source]:[r.name,r.summary,r.description,r.insight,r.language,r.category,r.license,...(r.topics||[])];
+    if(tab==='saved'){
+      const entry=studyEntry(r);
+      if((stageFilter&&entry.stage!==stageFilter)||($('noted').checked&&!entry.note.trim()))return false;
+      fields.push(entry.note,entry.stage)
+    }
     return (!category||category===(articles?r.source:r.category))&&
       (articles||((!lang||lang===r.language)&&(!rising||r.delta>0)))&&
       fields.join(' ').toLowerCase().includes(q)
   });
-  if(!articles&&sort!=='match')visible.sort((a,b)=>sort==='created'?b.created.localeCompare(a.created):
+  if(tab==='saved'&&sort==='edited')visible.sort((a,b)=>studyEntry(b).edited-studyEntry(a).edited||b.stars-a.stars);
+  else if(!articles&&sort!=='match')visible.sort((a,b)=>sort==='created'?b.created.localeCompare(a.created):
     (b[sort]??-Infinity)-(a[sort]??-Infinity)||b.stars-a.stars);
   selection=visible;
   $('count').textContent=bookmarks.size;
@@ -756,6 +864,7 @@ function render(){
   const list=$('rows');list.replaceChildren();
   if(!visible.length)node(list,'div','empty',items.length?'没有匹配的结果，试试重置筛选。':
     tab==='picks'?'当日没有新秀样本，请选择其他日期。':tab==='saved'?'还没有收藏。在发现项目中点击书签即可保存。':articles?'暂无资讯，请稍后查看。':'当日暂无解读，试试其他日期。');
+  if(!items.length&&tab==='saved')node(list.firstChild,'a','findProjects','去发现项目 →').href='#explore';
   visible.forEach((r,i)=>articles?newsItem(r,list):project(r,i,list))
 }
 function languages(){
@@ -764,7 +873,8 @@ function languages(){
   for(const l of options)$('lang').add(new Option(l,l))
 }
 function reset(){
-  category='';rising=false;$('query').value='';$('smallOnly').checked=false;$('order').value=tab==='picks'?'match':'stars';$('date').value=dates[0];
+  if(tab==='saved'){stageFilter='';$('noted').checked=false}
+  category='';rising=false;$('query').value='';$('smallOnly').checked=false;$('order').value=tab==='picks'?'match':tab==='saved'?'edited':'stars';$('date').value=dates[0];
   languages();render()
 }
 // Preserve filters while switching between lists, without keeping private queries after reload.
@@ -790,14 +900,17 @@ function navigate(){
     explore:['GitHub 新项目榜','近 7 个 UTC 自然日创建的公开仓库，按 Star 总数选取前 30 名。'],
     picks:['新秀推荐','发现热门榜之外的早期项目，近 7 天创建，拥有 10–499 个 Star。'],
     insights:['AI 项目解读','从 README 了解使用场景、上手门槛和项目局限。'],
-    saved:['我的收藏','随时回看收藏的仓库，数据更新至项目最后一次上榜。'],
+    saved:['我的收藏','记录每个项目的学习进度，随时接着上次的笔记继续。'],
     news:['AI 资讯','来自 OpenAI、Google AI 和 GitHub 的官方消息，按发布时间排列。']
   };
   const hash=location.hash.slice(1);
+  if($('journal').open)closeNote();
   if($('inspector').open)$('inspector').close();
   const shared=parseShared(hash);
   tab=Object.hasOwn(pages,hash)?hash:'explore';
   const news=tab==='news';
+  $('library').hidden=tab!=='saved';
+  $('recentEdit').hidden=tab!=='saved';
   $('preferences').hidden=tab!=='picks';
   $('order').options[0].hidden=tab!=='picks';
   for(const a of document.querySelectorAll('nav a')){
@@ -808,7 +921,7 @@ function navigate(){
   $('date').parentElement.hidden=news||tab==='saved';
   for(const id of ['lang','order'])$(id).parentElement.hidden=news;
   $('rising').hidden=news;document.querySelector('.view').hidden=news;
-  $('query').placeholder=news?'搜索标题或来源':'搜索项目、作者、标签或许可证';
+  $('query').placeholder=news?'搜索标题或来源':tab==='saved'?'搜索笔记、仓库或关键词':'搜索项目、作者、标签或许可证';
   document.querySelector('.filters').classList.toggle('articles',news);
   restoreFilters();
   if(shared.length)openShared(shared)
@@ -829,11 +942,200 @@ $('download').onclick=()=>{
   a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
 };
 window.addEventListener('keydown',event=>{
-  if($('inspector').open)return;
+  if(document.querySelector('dialog[open]'))return;
   if(event.key==='/'&&!event.ctrlKey&&!event.metaKey&&!event.altKey&&document.activeElement!==$('query')){
     event.preventDefault();$('query').focus()
   }
 });
+
+// Private records are keyed by the stable GitHub repository ID, never added to public rows.
+const stages=['待体验','学习中','已掌握'];
+const study=new Map(load('study',[]));
+const blankStudy={stage:stages[0],note:'',edited:0};
+let stageFilter='',editing=null,dirty=false,pendingImport=[];
+const studyEntry=row=>study.get(row.id)||blankStudy;
+function paintStage(el,stage){
+  el.dataset.stage=stages.indexOf(stage);
+  el.setAttribute('aria-label',stage)
+}
+function persistStudy(row,entry){
+  // Retain changes to other repositories made in another open tab.
+  for(const [id,value] of load('study',[])){
+    if(!study.has(id)||study.get(id).edited<value.edited)study.set(id,value)
+  }
+  study.set(row.id,{...entry,edited:Date.now()});
+  return store('study',[...study])
+}
+function renderLibrary(items){
+  const counts=stages.map(stage=>items.filter(row=>studyEntry(row).stage===stage).length);
+  const percent=items.length?Math.round(100*counts[2]/items.length):0;
+  $('mastery').textContent=items.length?'已掌握 '+percent+'%':'还没有学习记录';
+  $('stages').replaceChildren();
+  for(const [i,label] of ['全部收藏',...stages].entries()){
+    const stage=i===0?'':label;
+    const el=node($('stages'),'button','stageCard');
+    el.dataset.stage=i-1;
+    el.setAttribute('aria-pressed',String(stageFilter===stage));
+    node(el,'span','',label);
+    node(el,'strong','',i===0?items.length:counts[i-1]);
+    el.onclick=()=>{
+      stageFilter=stage;render();
+      $('stages').children[i].focus({preventScroll:true})
+    }
+  }
+  $('backup').disabled=!bookmarks.size
+}
+$('noted').onchange=render;
+
+function studyControls(parent,row){
+  const entry=studyEntry(row),wrap=node(parent,'div','studyRow');
+  const line=node(wrap,'div','studyLine');
+  const label=node(line,'label','stageChoice');
+  paintStage(label,entry.stage);
+  const select=node(label,'select');
+  select.setAttribute('aria-label',row.name+' 的学习状态');
+  for(const name of stages)select.add(new Option(name,name));
+  select.value=entry.stage;
+  select.onchange=()=>{
+    if(persistStudy(row,{...studyEntry(row),stage:select.value}))notice('已标记为「'+select.value+'」');
+    render()
+  };
+  const edit=button(line,'writeNote','pencil',entry.note.trim()?'编辑笔记':'写笔记');
+  edit.onclick=()=>editStudy(row);
+  if(entry.edited)node(line,'small','',new Date(entry.edited).toLocaleDateString('zh-CN')+' 编辑');
+  if(entry.note.trim()){
+    const preview=node(wrap,'button','excerpt',entry.note);
+    preview.title='打开完整笔记';
+    preview.onclick=edit.onclick
+  }
+}
+
+function showEditorState(){
+  for(const btn of $('noteStages').children)btn.setAttribute('aria-pressed',String(btn.textContent===editing.stage));
+  $('noteLength').textContent=$('noteBody').value.length.toLocaleString('en-US')+' / 10,000'
+}
+function saveDraft(){
+  dirty=!persistStudy(editing.row,{stage:editing.stage,note:$('noteBody').value});
+  $('noteState').textContent=dirty?'保存失败，请先复制笔记或下载备份。':'已自动保存到本机';
+  $('noteState').classList.toggle('neg',dirty);
+  showEditorState()
+}
+function editStudy(row){
+  const entry=studyEntry(row);
+  editing={row,stage:entry.stage};
+  dirty=false;
+  $('noteRepo').textContent=row.name;
+  $('noteBody').value=entry.note;
+  $('noteState').textContent='仅保存在当前浏览器';
+  $('noteState').classList.remove('neg');
+  $('noteStages').replaceChildren();
+  for(const stage of stages){
+    const btn=node($('noteStages'),'button','',stage);
+    paintStage(btn,stage);
+    btn.onclick=()=>{editing.stage=stage;saveDraft()}
+  }
+  showEditorState();
+  $('journal').showModal();
+  $('noteBody').focus()
+}
+function closeNote(){
+  if(dirty&&!confirm('笔记未能写入浏览器，刷新后可能丢失。确定关闭吗？'))return;
+  const row=editing.row;
+  $('journal').close();
+  $('noteBody').value='';
+  editing=null;
+  if(tab==='saved'){
+    render();
+    if(!$('inspector').open)document.querySelector('[data-project="'+row.id+'"]')?.focus({preventScroll:true})
+  }
+}
+$('saveNote').onclick=$('finishNote').onclick=closeNote;
+$('noteBody').oninput=saveDraft;
+$('journal').oncancel=event=>{event.preventDefault();closeNote()};
+
+// A dedicated backup is the only export that includes private text.
+function backupData(){
+  return {format:'star-radar-library',version:1,exportedAt:new Date().toISOString(),
+    items:[...bookmarks.values()].map(row=>({row,record:studyEntry(row)}))}
+}
+$('backup').onclick=()=>{
+  const file=new Blob([JSON.stringify(backupData(),null,2)],{type:'application/json'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(file);
+  a.download='star-radar-private-'+new Date().toISOString().slice(0,10)+'.json';
+  a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+  notice('备份包含当前全部收藏与私人笔记，请妥善保管')
+};
+function parseBackup(data){
+  if(data?.format!=='star-radar-library'||data.version!==1||!Array.isArray(data.items)||!data.items.length)
+    throw Error('请选择 Star Radar 的笔记与收藏备份文件。');
+  const ids=new Set();
+  const text=(value,max=2000)=>typeof value==='string'&&value.length<=max;
+  const integer=value=>Number.isSafeInteger(value)&&value>=0;
+  return data.items.map(item=>{
+    const r=item?.row,entry=item?.record;
+    if(!r||!integer(r.id)||ids.has(r.id)||!text(r.name,140)||
+      !/^[\w-]+\/[\w.-]+$/.test(r.name)||/\/\.{1,2}$/.test(r.name)||
+      !integer(r.stars)||!(r.delta==null||Number.isSafeInteger(r.delta))||
+      ![r.created,r.asOf].every(d=>typeof d==='string'&&/^\d{4}-\d\d-\d\d$/.test(d)&&Number.isFinite(Date.parse(d)))||
+      !text(r.language,120)||![r.description,r.summary,r.insight].every(v=>text(v??''))||
+      !text(r.license??'',100)||!(r.forks==null||integer(r.forks))||
+      !(r.topics==null||Array.isArray(r.topics)&&r.topics.length<=10&&r.topics.every(t=>text(t,120)))||
+      !stages.includes(entry?.stage)||!text(entry.note,10000)||!integer(entry.edited)||entry.edited>8640000000000000)
+      throw Error('备份数据不完整或格式异常，未导入。');
+    ids.add(r.id);
+    const {id,name,created,asOf,description,summary,insight,language,license,forks,topics,stars,delta}=r;
+    const row={id,name,created,asOf,description,summary,insight,language,license,forks,topics,stars,delta};
+    row.category=classify(row);
+    return {row,record:{note:entry.note,stage:entry.stage,edited:entry.edited}}
+  })
+}
+function mergeBackup(entries){
+  const nextSaved=new Map(bookmarks), nextStudy=new Map(study);
+  for(const {row,record} of entries){
+    if(!nextSaved.has(row.id)){
+      const current=latest.get(row.id);
+      nextSaved.set(row.id,current&&current.asOf>=row.asOf?current:row)
+    }
+    if(!nextStudy.has(row.id)&&record.edited)nextStudy.set(row.id,record)
+  }
+  // Save before updating the view. Roll back the bookmark write on quota errors.
+  const previous=localStorage.getItem('radar.saved');
+  localStorage.setItem('radar.saved',JSON.stringify([...nextSaved.values()]));
+  try{localStorage.setItem('radar.study',JSON.stringify([...nextStudy]))}
+  catch(error){
+    if(previous===null)localStorage.removeItem('radar.saved');
+    else localStorage.setItem('radar.saved',previous);
+    throw error
+  }
+  nextSaved.forEach((v,k)=>bookmarks.set(k,v));
+  nextStudy.forEach((v,k)=>study.set(k,v))
+}
+$('restore').onclick=()=>$('backupFile').click();
+$('backupFile').onchange=async()=>{
+  const file=$('backupFile').files[0];
+  $('backupFile').value='';
+  if(!file)return;
+  if(file.size>16*1024*1024){notice('文件过大，备份不能超过 16 MB');return}
+  try{
+    pendingImport=parseBackup(JSON.parse(await file.text()));
+    const count=pendingImport.filter(x=>!bookmarks.has(x.row.id)).length;
+    const notes=pendingImport.filter(x=>x.record.edited&&!study.has(x.row.id)).length;
+    $('importSummary').textContent='将新增 '+count+' 个收藏、恢复 '+notes+' 条学习记录。相同项目已有的笔记和进度保持不变。';
+    $('confirmImport').disabled=!count&&!notes;
+    $('importDialog').showModal()
+  }catch(error){notice(error instanceof SyntaxError?'无法读取 JSON 备份。':error.message)}
+};
+$('cancelImport').onclick=()=>$('importDialog').close();
+$('importDialog').onclose=()=>{pendingImport=[]};
+$('confirmImport').onclick=()=>{
+  try{
+    mergeBackup(pendingImport);
+    $('importDialog').close();reset();notice('备份已合并，已有记录未覆盖')
+  }catch{
+    $('importSummary').textContent='浏览器未能保存备份，请检查存储空间或浏览器权限。'
+  }
+};
 
 // Links identify public repositories only. No saved preferences are serialized.
 function parseShared(hash){
@@ -970,7 +1272,13 @@ function openDetails(row,sequence){
   const github=link(actions,'primary','https://github.com/'+row.name,'GitHub');
   github.append(icon('external'));
   const save=button(actions,'saveDetail','bookmark','收藏');
+  const notebook=button(actions,'noteDetail','pencil','学习笔记');
+  notebook.onclick=()=>{
+    if(!bookmarks.has(row.id))save.click();
+    editStudy(row)
+  };
   function refreshSave(){
+    notebook.lastChild.textContent=bookmarks.has(row.id)?'学习笔记':'收藏并记笔记';
     markState(save,row);
     save.lastChild.textContent=bookmarks.has(row.id)?'已收藏':'收藏'
   }

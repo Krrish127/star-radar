@@ -1,6 +1,8 @@
 const $ = id => document.getElementById(id);
 const dates = Object.keys(historyData).sort().reverse();
 const icons = {
+  pencil:'M4 16L17 3l4 4L8 20l-5 1zM14 6l4 4',
+  upload:'M12 16V3m-5 5 5-5 5 5M3 15v5h18v-5',
   info:'M3 4h18v16H3zM7 9h10M7 14h6',
   compare:'M2 4h8v16H2zM14 4h8v16h-8z',
   copy:'M9 9h12v12H9zM5 15H3V3h12v2',
@@ -187,7 +189,7 @@ function toggleMark(el,r){
   const removing=bookmarks.has(r.id);
   if(removing)bookmarks.delete(r.id);
   else bookmarks.set(r.id,latest.get(r.id)||r);
-  if(store('saved',[...bookmarks.values()]))notice(removing?'已取消收藏':'已收藏到当前浏览器');
+  if(store('saved',[...bookmarks.values()]))notice(removing?(study.has(r.id)?'已取消收藏，重新收藏后可查看学习记录':'已取消收藏'):'已收藏到当前浏览器');
   markState(el,r);$('count').textContent=bookmarks.size;
   if(tab==='picks'&&$('useSaved').checked)render();
   if(tab==='saved'){
@@ -236,6 +238,7 @@ function project(row,i,list){
     };
     if(tab==='insights')reveal=more
   }
+  if(tab==='saved')studyControls(info,row);
   const language=node(card,'span','language',row.language);
   const dot=document.createElement('i');dot.className='dot';
   dot.style.background=colors[row.language]||'#9098ae';language.prepend(dot);
@@ -271,6 +274,7 @@ function dataset(){
 function render(){
   const articles=tab==='news',items=dataset();
   const q=$('query').value.trim().toLowerCase(),lang=$('lang').value,sort=$('order').value;
+  if(tab==='saved')renderLibrary(items);
   const comparable=items.some(r=>r.delta!=null);
   if(!comparable)rising=false;
   $('rising').disabled=!comparable;
@@ -288,11 +292,17 @@ function render(){
   const visible=items.filter(r=>{
     if(tab==='picks'&&$('smallOnly').checked&&r.stars>=80)return false;
     const fields=articles?[r.title,r.zh,r.source]:[r.name,r.summary,r.description,r.insight,r.language,r.category,r.license,...(r.topics||[])];
+    if(tab==='saved'){
+      const entry=studyEntry(r);
+      if((stageFilter&&entry.stage!==stageFilter)||($('noted').checked&&!entry.note.trim()))return false;
+      fields.push(entry.note,entry.stage)
+    }
     return (!category||category===(articles?r.source:r.category))&&
       (articles||((!lang||lang===r.language)&&(!rising||r.delta>0)))&&
       fields.join(' ').toLowerCase().includes(q)
   });
-  if(!articles&&sort!=='match')visible.sort((a,b)=>sort==='created'?b.created.localeCompare(a.created):
+  if(tab==='saved'&&sort==='edited')visible.sort((a,b)=>studyEntry(b).edited-studyEntry(a).edited||b.stars-a.stars);
+  else if(!articles&&sort!=='match')visible.sort((a,b)=>sort==='created'?b.created.localeCompare(a.created):
     (b[sort]??-Infinity)-(a[sort]??-Infinity)||b.stars-a.stars);
   selection=visible;
   $('count').textContent=bookmarks.size;
@@ -316,6 +326,7 @@ function render(){
   const list=$('rows');list.replaceChildren();
   if(!visible.length)node(list,'div','empty',items.length?'没有匹配的结果，试试重置筛选。':
     tab==='picks'?'当日没有新秀样本，请选择其他日期。':tab==='saved'?'还没有收藏。在发现项目中点击书签即可保存。':articles?'暂无资讯，请稍后查看。':'当日暂无解读，试试其他日期。');
+  if(!items.length&&tab==='saved')node(list.firstChild,'a','findProjects','去发现项目 →').href='#explore';
   visible.forEach((r,i)=>articles?newsItem(r,list):project(r,i,list))
 }
 function languages(){
@@ -324,7 +335,8 @@ function languages(){
   for(const l of options)$('lang').add(new Option(l,l))
 }
 function reset(){
-  category='';rising=false;$('query').value='';$('smallOnly').checked=false;$('order').value=tab==='picks'?'match':'stars';$('date').value=dates[0];
+  if(tab==='saved'){stageFilter='';$('noted').checked=false}
+  category='';rising=false;$('query').value='';$('smallOnly').checked=false;$('order').value=tab==='picks'?'match':tab==='saved'?'edited':'stars';$('date').value=dates[0];
   languages();render()
 }
 // Preserve filters while switching between lists, without keeping private queries after reload.
@@ -350,14 +362,17 @@ function navigate(){
     explore:['GitHub 新项目榜','近 7 个 UTC 自然日创建的公开仓库，按 Star 总数选取前 30 名。'],
     picks:['新秀推荐','发现热门榜之外的早期项目，近 7 天创建，拥有 10–499 个 Star。'],
     insights:['AI 项目解读','从 README 了解使用场景、上手门槛和项目局限。'],
-    saved:['我的收藏','随时回看收藏的仓库，数据更新至项目最后一次上榜。'],
+    saved:['我的收藏','记录每个项目的学习进度，随时接着上次的笔记继续。'],
     news:['AI 资讯','来自 OpenAI、Google AI 和 GitHub 的官方消息，按发布时间排列。']
   };
   const hash=location.hash.slice(1);
+  if($('journal').open)closeNote();
   if($('inspector').open)$('inspector').close();
   const shared=parseShared(hash);
   tab=Object.hasOwn(pages,hash)?hash:'explore';
   const news=tab==='news';
+  $('library').hidden=tab!=='saved';
+  $('recentEdit').hidden=tab!=='saved';
   $('preferences').hidden=tab!=='picks';
   $('order').options[0].hidden=tab!=='picks';
   for(const a of document.querySelectorAll('nav a')){
@@ -368,7 +383,7 @@ function navigate(){
   $('date').parentElement.hidden=news||tab==='saved';
   for(const id of ['lang','order'])$(id).parentElement.hidden=news;
   $('rising').hidden=news;document.querySelector('.view').hidden=news;
-  $('query').placeholder=news?'搜索标题或来源':'搜索项目、作者、标签或许可证';
+  $('query').placeholder=news?'搜索标题或来源':tab==='saved'?'搜索笔记、仓库或关键词':'搜索项目、作者、标签或许可证';
   document.querySelector('.filters').classList.toggle('articles',news);
   restoreFilters();
   if(shared.length)openShared(shared)
@@ -389,7 +404,7 @@ $('download').onclick=()=>{
   a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
 };
 window.addEventListener('keydown',event=>{
-  if($('inspector').open)return;
+  if(document.querySelector('dialog[open]'))return;
   if(event.key==='/'&&!event.ctrlKey&&!event.metaKey&&!event.altKey&&document.activeElement!==$('query')){
     event.preventDefault();$('query').focus()
   }

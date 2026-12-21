@@ -42,12 +42,27 @@
    <details><summary>如何推荐？</summary><p>从近 7 个 UTC 自然日创建、近期更新的项目中选取两个 Star 区间的样本，排除当日热门榜重复项。优先匹配所选兴趣和收藏类别，再看创建时间、低 Star、昨日增长和 Fork 数。方向靠关键词识别，推荐不代表安全审查或增长预测。</p></details>
   </div>
  </section>
+ <section id="library" aria-label="学习进度" hidden>
+  <div class="libraryTop">
+   <h2>学习进度</h2><span id="mastery"></span>
+   <div class="libraryActions">
+    <button id="backup" data-icon="download" title="包含私人笔记的 JSON 备份">备份笔记与收藏</button>
+    <button id="restore" data-icon="upload">导入备份</button>
+    <input type="file" accept=".json,application/json" id="backupFile" hidden>
+   </div>
+  </div>
+  <div id="stages" role="group" aria-label="按学习进度筛选"></div>
+  <div class="libraryFoot">
+   <label><input id="noted" type="checkbox">仅看有笔记</label>
+   <small>保存在当前浏览器，换设备前请备份。</small>
+  </div>
+ </section>
  <section aria-label="筛选与排序">
   <div class="filters">
    <label class="search" data-icon="search"><input id="query" type="search" aria-label="搜索" autocomplete="off" placeholder="搜索项目名称、作者或关键词"><kbd>/</kbd></label>
    <label class="select" data-icon="calendar"><select aria-label="快照日期" id="date"></select></label>
    <label class="select" data-icon="code"><select aria-label="编程语言" id="lang"></select></label>
-   <label class="select" data-icon="sort"><select aria-label="排序" id="order"><option value="match" hidden>推荐排序</option><option value="stars">Star 总数</option><option value="delta">昨日净增</option><option value="created">最新创建</option></select></label>
+   <label class="select" data-icon="sort"><select aria-label="排序" id="order"><option value="match" hidden>推荐排序</option><option id="recentEdit" value="edited" hidden>最近编辑</option><option value="stars">Star 总数</option><option value="delta">昨日净增</option><option value="created">最新创建</option></select></label>
    <button id="rising" class="control" aria-pressed="false" data-icon="rise">只看增长</button>
    <button id="download" class="control" data-icon="download" title="导出当前结果为 JSON" aria-label="导出 JSON"></button>
   </div>
@@ -79,6 +94,24 @@
  <div id="shareFallback" hidden><label>请手动复制链接<input readonly id="shareText"></label></div>
  <div id="panelBody"></div>
 </dialog>
+<dialog id="journal" aria-labelledby="journalTitle">
+ <div class="panelHead"><strong id="journalTitle">学习笔记</strong><button id="finishNote" data-icon="close" aria-label="关闭笔记"></button></div>
+ <div class="editor">
+  <h2 id="noteRepo"></h2>
+  <div id="noteStages" role="group" aria-label="修改学习状态"></div>
+  <label for="noteBody">我的笔记</label>
+  <textarea id="noteBody" rows="9" maxlength="10000" placeholder="为什么收藏这个项目？&#10;试过哪些功能？&#10;下次想继续探索什么？"></textarea>
+  <div class="editorFoot"><span id="noteState" role="status"></span><span id="noteLength"></span></div>
+  <div class="editorActions"><button id="saveNote" class="primary">完成</button></div>
+ </div>
+</dialog>
+<dialog id="importDialog" aria-labelledby="importTitle">
+ <div class="editor">
+  <h2 id="importTitle">导入学习记录</h2>
+  <p id="importSummary"></p>
+  <div class="editorActions"><button id="cancelImport">取消</button><button class="primary" id="confirmImport">合并到我的收藏</button></div>
+ </div>
+</dialog>
 <div id="toast" role="status"></div>
 <script>
 const historyData=__HISTORY__;
@@ -86,6 +119,7 @@ const headlines=__NEWS__;
 __CHART__
 __MATCH__
 __APP__
+__STUDY__
 __DETAILS__
 </script>
 </body>

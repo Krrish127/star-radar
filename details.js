@@ -133,7 +133,13 @@ function openDetails(row,sequence){
   const github=link(actions,'primary','https://github.com/'+row.name,'GitHub');
   github.append(icon('external'));
   const save=button(actions,'saveDetail','bookmark','收藏');
+  const notebook=button(actions,'noteDetail','pencil','学习笔记');
+  notebook.onclick=()=>{
+    if(!bookmarks.has(row.id))save.click();
+    editStudy(row)
+  };
   function refreshSave(){
+    notebook.lastChild.textContent=bookmarks.has(row.id)?'学习笔记':'收藏并记笔记';
     markState(save,row);
     save.lastChild.textContent=bookmarks.has(row.id)?'已收藏':'收藏'
   }

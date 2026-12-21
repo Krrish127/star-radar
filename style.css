@@ -271,3 +271,68 @@ dd{margin:0}
 .panelHead button:focus:not(:focus-visible){outline:none}
 .compareBtn[aria-pressed=true]{font-weight:600}
 @media(max-width:560px){.meta{gap:5px 12px}.meta button{min-height:27px}}
+
+/* Personal library */
+#library{background:var(--surface);padding:20px 23px;margin-bottom:20px;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shade)}
+.libraryTop,.libraryActions,.libraryFoot,.studyLine,.stageCard span,.editorFoot,.editorActions,#noteStages{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.libraryTop h2{font-size:17px;margin:0}
+.libraryTop #mastery,.libraryFoot,.studyLine small,.editorFoot{font-size:13px;color:var(--muted)}
+.libraryActions{margin-left:auto}
+.libraryActions button,.writeNote,.findProjects{font-size:13px;color:var(--accent)}
+.libraryActions .icon,.studyLine .icon{width:15px;height:15px}
+.libraryActions button:disabled{color:var(--muted)}
+#stages{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}
+.stageCard,#noteStages button,.stageChoice{background:var(--soft);border:1px solid var(--line);border-radius:11px}
+.stageCard{padding:12px 16px;justify-content:space-between}
+.stageCard strong{font-size:23px;line-height:1.25}
+.stageCard[aria-pressed=true],#noteStages button[aria-pressed=true]{color:var(--accent);background:var(--tint);border-color:var(--accent)}
+.stageCard:hover,#noteStages button:hover,.stageChoice:hover{border-color:var(--accent)}
+[data-stage="-1"]{--stage:var(--accent)}
+[data-stage="0"]{--stage:#dc9432}
+[data-stage="1"]{--stage:#548cf2}
+[data-stage="2"]{--stage:#0eb58b}
+.stageCard span{gap:8px}
+.stageCard span:before,.stageChoice:before,#noteStages button:before{content:'';width:8px;height:8px;border-radius:50%;background:var(--stage);flex:none}
+.libraryFoot{justify-content:space-between}
+.libraryFoot small{font-size:12px}
+.libraryFoot input{margin:0;width:15px;height:15px;accent-color:var(--accent)}
+.libraryFoot label{cursor:pointer}
+.findProjects{margin:14px auto 0;width:fit-content}
+.studyRow{margin-top:14px}
+.studyLine{gap:14px}
+.stageChoice{position:relative;border-radius:8px;gap:0}
+.stageChoice:before{position:absolute;left:10px;pointer-events:none}
+.stageChoice:after{position:absolute;right:12px;content:'';width:5px;height:5px;transform:translateY(-2px) rotate(45deg);border:solid var(--muted);border-width:0 1.5px 1.5px 0;pointer-events:none}
+.stageChoice select{padding:5px 30px 5px 25px;font-size:13px}
+.stageChoice:focus-within{outline:2px solid var(--accent)}
+.studyLine small{font-size:12px}
+.excerpt{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;width:100%;margin-top:9px;text-align:left;padding:0 12px;overflow:hidden;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65;font-size:13px;color:var(--muted);border-left:2px solid var(--accent)}
+.excerpt:hover{color:var(--text)}
+.editor{padding:22px 24px;overflow:auto}
+.editor h2{font-size:20px;overflow-wrap:anywhere;margin:0 0 15px}
+#noteStages{gap:10px;margin:0 0 20px}
+#noteStages button{padding:9px 14px;flex:1;font-size:14px}
+.editor label{font-weight:600}
+#noteBody{width:100%;min-height:130px;max-height:42dvh;resize:vertical;border-radius:12px;display:block;padding:14px;margin-top:9px;font:inherit;line-height:1.75;background:var(--soft);color:var(--text);border:1px solid var(--line)}
+#noteBody::placeholder{color:var(--muted)}
+.editorFoot{justify-content:space-between;margin:10px 0;font-size:12px}
+.editorActions{justify-content:flex-end;margin-top:14px}
+#saveNote{min-width:98px}
+#confirmImport:disabled{opacity:.45;cursor:default}
+@media(max-width:820px){
+ .stageCard{display:grid;gap:5px;justify-content:center}
+ .studyLine{gap:12px}
+}
+@media(max-width:600px){
+ #library{padding:15px}
+ .libraryTop{gap:8px}.libraryActions{margin:0;width:100%;gap:16px}
+ .libraryFoot{gap:6px}
+ #stages{gap:5px;margin:13px 0}
+ .stageCard{padding:9px 3px;font-size:12px}
+ .stageCard span{gap:4px}.stageCard span:before{width:6px;height:6px}
+ .stageCard strong{font-size:19px}
+ .editor{padding:16px}
+ #noteBody{font-size:16px;max-height:36dvh}
+ #noteStages{gap:6px}#noteStages button{padding:9px 5px;font-size:13px}
+ .studyLine small{font-size:11px}
+}
