@@ -6,9 +6,8 @@ function showHistory(card,r,btn){
  renderChart(node(card,'div','chart'),r)
 }
 function renderChart(panel,r){
- const points=dates.filter(d=>d<=r.asOf).reverse().map(d=>({
-   day:d, stars:[...historyData[d].rows,...historyData[d].picks].find(row=>row.id===r.id)?.stars
- })).filter(p=>p.stars!==undefined);
+ const points=observations(historyData,r);
+ const label=p=>p.day===r.asOf&&points[0].day===p.day?p.time.slice(11,16):p.day;
  if(!points.length){
    node(panel,'p','','历史快照已过期，仅保留收藏时的记录。');
    return
@@ -32,16 +31,16 @@ function renderChart(panel,r){
  for(const y of [20,72,124])draw('line',{x1:12,x2:607,y1:y,y2:y,stroke:'var(--line)'});
  let previous;
  for(const p of points){
-   const t=Date.parse(p.day),x=12+595*(t-Date.parse(first.day))/(Date.parse(last.day)-Date.parse(first.day));
+   const t=Date.parse(p.time),x=12+595*(t-Date.parse(first.time))/(Date.parse(last.time)-Date.parse(first.time));
    const y=low===high?72:124-104*(p.stars-low)/(high-low);
-   if(previous&&t-previous.t===86400000)draw('line',{x1:previous.x,x2:x,y1:previous.y,y2:y,stroke:'var(--accent)','stroke-width':3});
+   if(previous&&Date.parse(p.day)-Date.parse(previous.day)<=86400000)draw('line',{x1:previous.x,x2:x,y1:previous.y,y2:y,stroke:'var(--accent)','stroke-width':3});
    const circle=draw('circle',{cx:x,cy:y,r:5,fill:'var(--accent)'});
    const title=document.createElementNS(svg.namespaceURI,'title');
-   title.textContent=p.day+' · '+p.stars+' Star';circle.append(title);
-   previous={x,y,t}
+   title.textContent=p.time.slice(0,16).replace('T',' ')+' · '+p.stars+' Star';circle.append(title);
+   previous={x,y,day:p.day}
  }
  const labels=node(panel,'div','labels');
- for(const p of [first,last])node(labels,'span','',p.day+' · '+p.stars.toLocaleString()+' ★');
- const details=node(panel,'details','');node(details,'summary','','逐日数据（缺失日期不连线）');
- for(const p of points)node(details,'p','',p.day+'　'+p.stars.toLocaleString()+' ★');
+ for(const p of [first,last])node(labels,'span','',label(p)+' · '+p.stars.toLocaleString()+' ★');
+ const details=node(panel,'details','');node(details,'summary','','采样明细（缺失日期不连线）');
+ for(const p of points)node(details,'p','',p.time.slice(0,16).replace('T',' ')+'　'+p.stars.toLocaleString()+' ★');
 }

@@ -13,6 +13,7 @@
   <a class="logo" href="#explore"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M35 17a16 16 0 1 1-13-13M29 20a9 9 0 1 1-9-9M20 20l11-11"/></g><path fill="currentColor" d="M31 0q1 7 8 8-7 1-8 8-1-7-8-8 7-1 8-8"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg>Star Radar</a>
   <nav aria-label="栏目">
    <a href="#explore" data-icon="compass">发现项目</a>
+   <a href="#growth" data-icon="chart">飙升榜</a>
    <a href="#picks" data-icon="rise">新秀推荐</a>
    <a href="#insights" data-icon="spark">AI 解读</a>
    <a href="#news" data-icon="paper">AI 资讯</a>
@@ -32,6 +33,11 @@
    <h1 id="heading">GitHub 新项目榜</h1>
    <p id="sub"></p>
   </div>
+ </section>
+ <section id="growthPanel" hidden aria-label="飙升榜区间">
+  <div class="growthHead"><div id="windows" role="group" aria-label="对比区间"></div><span id="interval"></span></div>
+  <div id="leaders"></div>
+  <p id="coverage"></p>
  </section>
  <section id="preferences" hidden>
   <div class="prefTop"><strong>我的兴趣</strong><small>多选后优先展示，偏好仅保存在本机</small><button id="clearInterests">清空兴趣</button></div>
@@ -68,7 +74,7 @@
    <label class="search" data-icon="search"><input id="query" type="search" aria-label="搜索" autocomplete="off" placeholder="搜索项目名称、作者或关键词"><kbd>/</kbd></label>
    <label class="select" data-icon="calendar"><select aria-label="快照日期" id="date"></select></label>
    <label class="select" data-icon="code"><select aria-label="编程语言" id="lang"></select></label>
-   <label class="select" data-icon="sort"><select aria-label="排序" id="order"><option value="match" hidden>推荐排序</option><option id="recentEdit" value="edited" hidden>最近编辑</option><option value="stars">Star 总数</option><option value="delta">昨日净增</option><option value="created">最新创建</option></select></label>
+   <label class="select" data-icon="sort"><select aria-label="排序" id="order"><option value="match" hidden>推荐排序</option><option id="recentEdit" value="edited" hidden>最近编辑</option><option value="gain" hidden>区间净增</option><option value="rate" hidden>增长率</option><option value="stars">Star 总数</option><option value="delta">昨日净增</option><option value="created">最新创建</option></select></label>
    <button id="rising" class="control" aria-pressed="false" data-icon="rise">只看增长</button>
    <button id="download" class="control" data-icon="download" title="导出当前结果为 JSON" aria-label="导出 JSON"></button>
   </div>
@@ -79,7 +85,7 @@
  </section>
  <div class="line"><span id="status" role="status"></span><button id="reset" data-icon="reset">重置筛选</button></div>
  <section id="board" aria-label="项目">
-  <div id="columns" class="projectRow"><span>#</span><span>仓库与用途</span><span>语言</span><span class="metric">Star 总数</span><span class="metric">昨日净增</span><span></span></div>
+  <div id="columns" class="projectRow"><span>#</span><span>仓库与用途</span><span>语言</span><span class="metric">Star 总数</span><span id="changeLabel" class="metric">昨日净增</span><span></span></div>
   <div id="rows"></div>
  </section>
  <footer><div id="hint"></div><a href="https://github.com/Krrish127/star-radar#readme" target="_blank" rel="noopener noreferrer">数据说明 ↗</a></footer>
@@ -123,6 +129,7 @@
 const historyData=__HISTORY__;
 const bulletin=__NEWS__;
 const headlines=bulletin.articles;
+__GROWTH__
 __CHART__
 __MATCH__
 __APP__

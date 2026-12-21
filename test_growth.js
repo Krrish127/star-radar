@@ -1,0 +1,18 @@
+const assert=require('node:assert/strict');
+const {windowsFor,growthFor,observations}=require('./growth.js');
+const snap=(day,values)=>({time:day+'T08:17+08:00',rows:values.map((stars,id)=>({id,stars})),picks:[]});
+const day='2027-01-01',current=snap(day,[16,32,7,11,20]);
+const data={'2026-12-29':snap('2026-12-29',[9]),'2026-12-31':snap('2026-12-31',[15,32,8]),[day]:current};
+data['2026-12-31'].picks.push({id:3,stars:5});
+const [daily,three]=windowsFor(data,day);
+const result=growthFor(current,daily);
+assert.equal(result.comparable,4);
+assert.deepEqual(result.rows.map(r=>[r.id,r.gain]),[[0,1],[3,6]]);
+assert.equal(result.rows[1].rate,120);
+assert.equal(growthFor(current,three).rows[0].gain,7);
+assert.equal(windowsFor(data,'2026-12-31').length,0);
+current.samples=[{time:day+'T07:00+08:00',stars:{0:15,4:0}}];
+assert.equal(growthFor(current,windowsFor(data,day)[2]).rows[1].rate,null);
+assert.deepEqual(observations(data,{id:0,asOf:day}).map(p=>p.stars),[9,15,15,16]);
+assert.deepEqual(observations(data,{id:0,asOf:'2026-12-31'}).map(p=>p.stars),[9,15]);
+assert.equal(growthFor(current,undefined).rows.length,0);

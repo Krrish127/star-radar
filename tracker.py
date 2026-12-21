@@ -82,6 +82,17 @@ def compare(rows, yesterday, notes):
             for r in rows]
 
 
+def preserve_samples(record, previous):
+    """Keep bounded intraday checkpoints without treating them as daily growth."""
+    if previous and previous["time"] < record["time"]:
+        samples = previous.get("samples", []) + [dict(time=previous["time"], stars={
+            str(r["id"]):r["stars"] for r in previous["rows"] + previous.get("picks", [])
+        })]
+        record["samples"] = samples[:1] + samples[1:][-10:]
+    elif previous.get("samples"):
+        record["samples"] = previous["samples"]
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--offline", action="store_true", help="只读取本地历史")
@@ -103,6 +114,7 @@ def main():
             record["picks"], record["missing"] = collect(
                 now.astimezone(timezone.utc).date(), record["rows"], fetch, extract)
             print("新秀候选数", len(record["picks"]), "未取到的区间", record["missing"])
+        preserve_samples(record, read(DATA / f"{day}.json", {}))
         save(DATA / f"{day}.json", json.dumps(record, ensure_ascii=False, indent=2))
         from news import refresh
         news_path = ROOT / "news.json"
@@ -128,6 +140,8 @@ def main():
 
 def render(paths, notes):
     insights = read(ROOT / "insights.json", {})
+    from translate import key
+    machine = read(ROOT / "translations.json", {})
     history = {}
     for path in paths[-30:]:
         item = read(path, {})
@@ -137,9 +151,11 @@ def render(paths, notes):
         picks = compare(item.get("picks", []), yesterday, notes)
         rows = compare(item["rows"], yesterday, notes)
         for row in rows + picks:
+            if not row["summary"] and row.get("description"):
+                row["mt"] = machine.get(key(row["description"]), "")
             row["insight"] = insights.get(str(row["id"]), "")
         history[path.stem] = dict(time=item["time"], rows=rows, picks=picks, missing=item.get("missing", []),
-                                  picksTime=item.get("picks_time", item["time"]))
+                                  picksTime=item.get("picks_time", item["time"]), samples=item.get("samples", []))
     template = (ROOT / "template.html").read_text(encoding="utf-8")
     def inline(value):
         return json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
@@ -148,7 +164,11 @@ def render(paths, notes):
     from digest import build
     snapshot = read(ROOT / "news.json", dict(checked=item["time"], articles=[], failed=[]))
     bulletin = build(snapshot, translations, read(ROOT / "readings.json", {}))
+    for article in bulletin["articles"] + bulletin["picks"]:
+        if not article["zh"]:
+            article["mt"] = machine.get(key(article["title"]), "")
     parts = {
+        "GROWTH": (ROOT / "growth.js").read_text(encoding="utf-8"),
         "STYLE": (ROOT / "style.css").read_text(encoding="utf-8"),
         "APP": (ROOT / "app.js").read_text(encoding="utf-8"),
         "STUDY": (ROOT / "study.js").read_text(encoding="utf-8"),

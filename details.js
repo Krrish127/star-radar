@@ -173,6 +173,7 @@ function openDetails(row,sequence){
     const original=node(section,'details','original');
     node(original,'summary','','查看仓库原始简介');node(original,'p','',row.description)
   }
+  translation(section,row);
   link(section,'readLink','https://github.com/'+row.name+'#readme','阅读 README ↗');
   node(section,'h3','','Star 走势');
   renderChart(node(section,'div','chart'),row)
@@ -199,10 +200,13 @@ function openComparison(rows){
   const fields=[
     ['快照日期',r=>r.asOf],['主要用途',r=>r.summary||r.description||'—'],
     ['Star',r=>number(r.stars)],['昨日净增',r=>net(r.delta)],['Fork',r=>number(r.forks)],
+    ['对比起点',r=>r.from?.slice(0,16).replace('T',' ')||'—'],
+    ['区间净增',r=>net(r.gain)],['增长率',r=>percentage(r.rate)],
     ['主要语言',r=>r.language],['许可证',r=>r.license||'未识别'],['创建日期',r=>r.created],
     ['类别',r=>r.category],['标签',r=>r.topics?.join(' · ')||'—'],['AI 解读',r=>r.insight||'—']
   ];
   for(const [label,read] of fields){
+    if(['对比起点','区间净增','增长率'].includes(label)&&!rows.some(r=>r.from))continue;
     if(label==='AI 解读'&&!rows.some(r=>r.insight))continue;
     const tr=node(body,'tr');
     node(tr,'th','',label).scope='row';
