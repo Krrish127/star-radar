@@ -7,7 +7,7 @@ RANGES = ((10, 79), (80, 499))
 PROMOTION = re.compile(
     r"crack(ed)?\b|keygen|serial key|free download|activator|quota rotation|anti[- ]ban|bypass|"
     r"破解器|激活码|免激活|免登录|反封|防封|代理池|proxyip|翻墙|赌场|博彩|"
-    r"nsfw|uncensored|porn|exploit kit|stealer|ransomware|malware|girlfriend|"
+    r"nsfw|uncensored|porn|exploit kit|temporary root|root apk|kernel[s]u|提权|stealer|ransomware|malware|girlfriend|"
     r"\bairdrops?\b|\bcasino\b", re.I
 )
 

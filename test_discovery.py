@@ -27,7 +27,7 @@ class DiscoveryTests(unittest.TestCase):
         for change in [dict(archived=True), dict(fork=True), dict(private=True),
                        dict(language=None), dict(license=None), dict(size=0),
                        dict(license={"spdx_id":"NOASSERTION"}),
-                       dict(description="Free download keygen")]:
+                       dict(description="temporary root APK"), dict(description="Free download keygen")]:
             self.assertFalse(select([repo(1, **change)], set(), TODAY, extract))
 
     def test_partial_failure(self):

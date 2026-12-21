@@ -62,5 +62,8 @@
   "GloriousEggroll/openbnet": "第三方 Linux 战网客户端，与暴雪官方无隶属关系。",
   "erkamyaman/rustify": "接入自选 AI，尝试把现有项目的函数、命令行工具或 HTTP 服务移植到 Rust。",
   "Souravdey777/notchling": "把桌面 AI 助手放在屏幕顶部的刘海区域，方便随时调用。",
-  "knapcio/ds41-fast": "面向 NVIDIA DGX Spark 的 DeepSeek V4.1 Flash 推理引擎。"
+  "knapcio/ds41-fast": "面向 NVIDIA DGX Spark 的 DeepSeek V4.1 Flash 推理引擎。",
+  "Poy-Coder/Trellis": "在 Windows 和 Mac 上集中管理多个 AI 助手的任务、记忆和交接记录。",
+  "TarunTomar122/open-pi": "分步骤介绍 π1 机器人模型训练思路的非官方小型复现，每一步配有通俗说明。",
+  "shoval-dev/arad-forge": "在本地编辑 PVF 与 NPK 文件，提供脚本编辑、游戏数据可视化和 AI 辅助功能。"
 }
