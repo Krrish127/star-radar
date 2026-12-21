@@ -26,13 +26,16 @@ summary{cursor:pointer;color:#1556a5}
 .labels{display:flex;justify-content:space-between;font-size:12px;margin:0 auto;max-width:700px}
 .stat{color:#84f4c7;margin-top:14px;font-size:14px}
 @media(max-width:760px){.chart{padding:10px}.chartBtn{font-size:12px}.tools{gap:8px}}
+.project{float:right;font-size:14px;color:#e6f8ff;letter-spacing:0}
+.desc details{margin:7px 0;font-size:14px;color:#405373}
+.desc summary{font-size:13px}
 button:disabled{cursor:default;opacity:.5}</style>
-<main><header><b>✦ STAR RADAR</b><h1>GitHub 新项目榜</h1><span>近 7 个 UTC 自然日内创建 · 按 Star 总量选取前 30 名</span><div class="stat" id="overview"></div></header>
+<main><header><a class="project" href="https://github.com/Krrish127/star-radar" target="_blank" rel="noopener noreferrer">GitHub 源码 ↗</a><b>✦ STAR RADAR</b><h1>GitHub 新项目榜</h1><span>近 7 个 UTC 自然日内创建 · 按 Star 总量选取前 30 名</span><div class="stat" id="overview"></div></header>
 <nav><input id="query" aria-label="搜索" placeholder="搜索仓库或用途，如 桌面助手"><select id="lang" aria-label="编程语言"></select><select id="order" aria-label="排序"><option value="stars">Star 总数 ↓</option><option value="delta">昨日净增 ↓</option><option value="created">最近创建 ↓</option></select><select id="date" aria-label="快照日期"></select><button id="reset">重置</button></nav>
 <div class="tools"><div id="status" aria-live="polite"></div>
 <div class="controls"><button id="rising" aria-pressed="false">只看增长</button><button id="download">导出 JSON ↓</button></div></div>
 <section><div class="head"><span>#</span><span>仓库与用途</span><span>语言</span><span class="num">★ Star 总数</span><span class="num">昨日净增</span></div><div id="rows"></div></section>
-<footer>净增 = 当日快照 − 前一日快照。缺少任一记录时显示「—」。仅跟踪每天入榜的项目。<br>本地用户可双击「更新榜单.command」获取新数据。简介仅供发现项目，未逐一验证其功能或安全性。</footer></main>
+<footer>净增 = 当日快照 − 前一日快照。缺少任一记录时显示「—」。仅跟踪每天入榜的项目。<br>计划每天北京时间 08:17 更新，实际时间以采集记录为准。简介仅供发现项目，未逐一验证其功能或安全性。</footer></main>
 <script>
 const historyData=__HISTORY__;
 const $=id=>document.getElementById(id);
@@ -90,7 +93,7 @@ function showHistory(card,r,btn){
 let rising=false, selection=[];
 function render(){
  const {rows,time}=historyData[$('date').value], q=$('query').value.trim().toLowerCase(), language=$('lang').value, sort=$('order').value;
- const visible=rows.filter(r=>(!rising||r.delta>0)&&(!language||language===r.language)&&[r.name,r.language,r.description,r.summary].join(' ').toLowerCase().includes(q));
+ const visible=rows.filter(r=>(!rising||r.delta>0)&&(!language||language===r.language)&&[r.name,r.language,r.description,r.summary,r.insight].join(' ').toLowerCase().includes(q));
  visible.sort((a,b)=>sort==='created'?b.created.localeCompare(a.created):(b[sort]??-Infinity)-(a[sort]??-Infinity)||b.stars-a.stars);
  selection=visible;
  const comparable=rows.filter(r=>r.delta!==null);
@@ -107,6 +110,13 @@ function render(){
   const info=node(card,'div','desc'), link=node(info,'a','',r.name+' ↗');
   link.href='https://github.com/'+r.name;link.target='_blank';link.rel='noopener noreferrer';
   node(info,'p','',r.summary||r.description||'暂无简介');
+  if(r.insight){
+   const more=node(info,'details','');
+   node(more,'summary','','AI 解读 · 基于 README');
+   node(more,'p','',r.insight);
+   const source=node(more,'a','chartBtn','核对 README ↗');
+   source.href=link.href+'#readme';source.target='_blank';source.rel='noopener noreferrer';
+  }
   node(info,'small','',r.created+' 创建');
   const btn=node(info,'button','chartBtn','查看走势');
   btn.setAttribute('aria-expanded','false');

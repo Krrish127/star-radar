@@ -2,7 +2,7 @@
 
 每天从 GitHub 公开仓库中筛选最近 7 个 UTC 自然日内创建且超过 5 Star 的项目，按 Star 总数取前 30 名。可以按语言、关键词和昨日净增筛选，展开单个仓库的 Star 走势，或导出当前列表为 JSON。
 
-**快速体验**　下载 [index.html](index.html) 并在浏览器中打开。页面内含最近 30 份快照，无需服务器或第三方脚本。试试搜索仓库名称，点击「查看走势」，然后用日期菜单回看往期榜单。
+**[打开在线榜单 ↗](https://krrish127.github.io/star-radar/)**　或下载 [index.html](index.html) 并在浏览器中打开。页面内含最近 30 份快照，无需服务器或第三方脚本。试试搜索仓库名称，点击「查看走势」，然后用日期菜单回看往期榜单。
 
 ## 在本机更新
 
@@ -25,7 +25,9 @@ python3 -m unittest -v         # 离线测试
 
 ## 自动更新与测试
 
-[每日工作流](.github/workflows/daily.yml) 计划在北京时间每天 08:17 执行，实际时间可能延迟。它在默认分支运行测试，获取榜单并提交 history 和 index.html 的变化。需要允许 GitHub Actions 运行且允许工作流写入默认分支。也可以在 Actions → Refresh Star Radar → Run workflow 手动运行。查看结果时请下载最新页面，本机旧副本不会自动同步。
+[每日工作流](.github/workflows/daily.yml) 计划在北京时间每天 08:17 执行，实际时间可能延迟。它在默认分支运行测试，获取榜单并提交 history 和 index.html 的变化。需要允许 GitHub Actions 运行且允许工作流写入默认分支。也可以在 Actions → Refresh Star Radar → Run workflow 手动运行。采集成功后，同一次工作流会把 index.html 发布到 GitHub Pages。刷新在线榜单即可查看，本机旧副本不会自动同步。推送 index.html 或更改每日工作流也会触发部署，不重复采集。
+
+如果你 Fork 这个项目，请先在 Settings → Pages 选择 GitHub Actions 作为发布源，再手动运行一次工作流。
 
 [测试工作流](.github/workflows/tests.yml) 在推送和拉取请求时只读运行，检查单元测试及离线重建结果。GitHub 匿名搜索遇到限流时，稍后再试即可。
 
