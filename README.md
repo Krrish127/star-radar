@@ -73,7 +73,9 @@ python3 -m unittest -v         # 离线测试
 
 ## 自动更新与测试
 
-[每日工作流](.github/workflows/daily.yml) 计划在北京时间每天 08:17 执行，实际时间可能延迟。它在默认分支运行测试，获取榜单并提交 history、news.json、translations.json 和 index.html 的变化。需要允许 GitHub Actions 运行且允许工作流写入默认分支。也可以在 Actions → Refresh Star Radar → Run workflow 手动运行。采集成功后，同一次工作流会把 index.html 发布到 GitHub Pages。刷新在线榜单即可查看，本机旧副本不会自动同步。推送 index.html 或更改每日工作流也会触发部署，不重复采集。
+[每日工作流](.github/workflows/daily.yml) 计划在北京时间每天 08:17 采集，并在 08:47、09:17、12:37 补检。GitHub 可能延迟或跳过定时事件，不能保证准点。它在默认分支运行测试，获取榜单并提交 history、news.json、translations.json 和 index.html 的变化。需要允许 GitHub Actions 运行且允许工作流写入默认分支。也可以在 Actions → Refresh Star Radar → Run workflow 手动运行。采集成功后，同一次工作流会把 index.html 发布到 GitHub Pages。刷新在线榜单即可查看，本机旧副本不会自动同步。推送 index.html 或更改每日工作流也会触发部署，不重复采集。
+
+[补检逻辑](refresh_plan.py) 对所有定时触发一视同仁，排队后先读取默认分支最新提交。缺少今天的项目或资讯快照时重新采集。快照已就绪时，核对 GitHub Pages 和仓库中的 index.html，内容一致则跳过，否则只重新发布。手动运行默认强制采集，勾选 `only_if_due` 可模拟定时补检。工作流不会刷新已经打开的网页或同步个人电脑的离线副本。
 
 如果你 Fork 这个项目，请先在 Settings → Pages 选择 GitHub Actions 作为发布源，再手动运行一次工作流。
 

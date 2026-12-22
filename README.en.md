@@ -14,7 +14,7 @@ The growth view ranks positive gains against the previous day, three days ago, o
 
 ## How it runs
 
-GitHub Actions collects public data daily at approximately 08:17 Beijing time. It builds a standalone HTML file and publishes it to GitHub Pages. Optional CPU translation uses a checksum-verified English-to-Chinese Argos model based on OPUS-MT. Translations are cached by input text. The original stays available when translation fails. No paid inference API, Codex credentials or personal computer is required for updates.
+GitHub Actions collects public data daily at approximately 08:17 Beijing time. Recovery checks at 08:47, 09:17 and 12:37 collect missing snapshots or republish a stale site. They skip collection and publication if the site is current. Scheduled events may be delayed or dropped. It builds a standalone HTML file and publishes it to GitHub Pages. Optional CPU translation uses a checksum-verified English-to-Chinese Argos model based on OPUS-MT. Translations are cached by input text. The original stays available when translation fails. No paid inference API, Codex credentials or personal computer is required for updates.
 
 Open `index.html` offline to explore up to 30 snapshots. Bookmarks, preferences and study notes stay in the current browser. Export a backup before changing devices.
 
