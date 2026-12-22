@@ -4,7 +4,7 @@
 
 **今天哪些新项目涨得快？** 先看净增，再切换到增长率。点开一个项目，查看每次采集的 Star 数、仓库用途和许可证，或选两三个项目并排比较。
 
-[打开榜单](https://krrish127.github.io/star-radar/) · [飙升榜](https://krrish127.github.io/star-radar/#growth) · [AI 周报](https://krrish127.github.io/star-radar/#news) · [English](README.en.md) · [版本记录](CHANGELOG.md)
+[打开榜单](https://krrish127.github.io/star-radar/) · [开发资源](https://krrish127.github.io/star-radar/#coding) · [飙升榜](https://krrish127.github.io/star-radar/#growth) · [AI 周报](https://krrish127.github.io/star-radar/#news) · [English](README.en.md) · [版本记录](CHANGELOG.md)
 
 [![Star Radar 飙升榜，展示同一时段前三名的净增、增幅和走势](docs/growth.png)](https://krrish127.github.io/star-radar/#growth)
 
@@ -16,6 +16,15 @@
 | 这一周 AI 有哪些变化 | [AI 资讯](https://krrish127.github.io/star-radar/#news) 汇集 8 个来源，每周精选最多 5 篇 |
 
 下载 [index.html](index.html) 即可离线浏览最近 30 份快照。无需登录，收藏和笔记只保存在浏览器。
+
+## [开发资源](https://krrish127.github.io/star-radar/#coding)
+
+按开发任务调研 SDK、Skill、MCP 服务、框架与工具。比如在「Skill」里选择「测试与评估」，搜索 `webapp-testing`，可以直接查看对应的 `SKILL.md`。一个技能库可能匹配多个开发环节，数量按仓库统计。导出调研清单会将筛选结果、来源、建议验证任务和评估项写入 Markdown，每个技能库最多附上 5 个匹配文件。笔记保存在本机，不会写入调研清单。
+
+- **持续跟踪**　[resources.txt](resources.txt) 维护环节、验证任务和重点仓库，不限创建日期。自动读取 GitHub 公开元数据。
+- **自动发现**　[coding.py](coding.py) 每天搜索 AI SDK、编程助手、Agent Skills 和 MCP 服务，其他主题分 4 组轮换。每个主题从近 90 天推送过、有至少 20 星的公开非归档非派生项目中取最近更新的 30 个样本，要求能识别许可证、有开发相关描述，优先保留较新项目，每个主题至多 3 个。动态结果会变化，值得跟进的项目可加入收藏。
+- **如何判断**　分类来自人工标注和关键词，只有 Skill 类型会额外核对仓库文件树，每库最多展示 400 个常规技能文件。文件存在无法证明兼容性、安全性或使用许可。请检查原仓库和各子目录授权，在隔离测试环境用模拟数据验证。推送日期按 UTC 显示，表示仓库发生过推送。
+- **刷新**　随每日采集在 GitHub Actions 中运行，使用内置令牌。个别查询失败时保留上次的采集日期，自动候选最多沿用 7 天。整体失败沿用旧快照。本机如需刷新，可在已登录 GitHub CLI 的环境依次执行 `python3 coding.py` 和 `python3 tracker.py --offline`。仅浏览不需要令牌。
 
 ## 数据流
 

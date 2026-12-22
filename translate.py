@@ -45,6 +45,9 @@ def pending():
             if not story['note']:
                 yield story['title']
                 yield from story.get('excerpt', [])
+    for row in read(ROOT/'coding.json', {}).get('items', []):
+        if not row['summary'] and not notes.get(row['name']):
+            yield row['description']
     for row in latest['rows'] + latest.get('picks', []):
         if not notes.get(row['name']):
             yield row['description']

@@ -486,3 +486,45 @@ dd{margin:0}
 .storyHint{display:block;font-weight:400;font-size:12px;color:var(--muted);margin-top:4px}
 #topics button[aria-pressed=true] .storyHint{color:var(--accent)}
 @media(max-width:760px){.storyHint{display:none}}
+
+/* Development resources */
+nav a,.logo{white-space:nowrap}
+@media(min-width:821px){.top{gap:24px}nav{gap:clamp(12px,1.6vw,24px)}}
+@media(max-width:1150px){nav .icon{display:none}}
+@media(max-width:910px) and (min-width:821px){nav{font-size:13px;gap:10px}.top{gap:12px}}
+#codingPanel,#kinds,.resourceHead,.resourceFacts,.skillFiles div{display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+#codingPanel{margin-bottom:16px}
+#kinds{gap:4px;margin-right:auto}
+#kinds button{padding:8px 13px;gap:6px;font-weight:600;color:var(--muted);border-radius:9px}
+#kinds button[aria-pressed=true],#kinds button:hover{background:var(--tint);color:var(--accent)}
+#kinds span{font-size:12px;font-weight:500}
+#sourceMode{height:40px;width:auto;appearance:auto;padding:0 10px}
+#report:disabled{opacity:.55;cursor:default}
+#board .resource{padding:21px 22px;position:relative;align-self:stretch;display:flex;flex-direction:column;gap:11px;overflow-wrap:anywhere}
+.resourceHead{padding-right:32px;font-size:13px;color:var(--muted)}
+.resourceHead b{background:var(--tint);color:var(--accent);border-radius:6px;padding:3px 9px}
+.resourceHead small{margin-left:auto;font-size:12px}
+.resourceHead .found{color:var(--green)}
+.resource .summary{margin:0;line-height:1.7;color:var(--text)}
+.trial{border-radius:8px;background:var(--soft);padding:11px 13px;font-size:13px;line-height:1.7;color:var(--muted)}
+.trial strong{color:var(--text);margin-right:10px}
+.resourceFacts{color:var(--muted);font-size:12px;margin-top:auto;gap:6px 15px}
+.resource .meta{padding-top:11px;border-top:1px solid var(--line)}
+.resource .stars{margin-right:auto}
+.skillFiles{color:var(--accent);font-size:13px}
+.skillFiles summary{cursor:pointer;width:fit-content}
+.skillFiles div{margin-top:10px;max-height:172px;overflow:auto}
+.skillFiles a{display:block;background:var(--tint);padding:3px 8px;border-radius:6px;overflow-wrap:anywhere}
+.skillFiles a:hover{text-decoration:underline}
+@media(max-width:820px){
+ #kinds{width:100%}#codingPanel{justify-content:space-between}
+ #board .resource{padding:16px}
+ #kinds button{font-size:13px;padding:7px 8px}
+}
+@media(max-width:560px){
+ #kinds{justify-content:space-between;gap:2px}
+ #kinds button{flex-direction:column;gap:1px;padding:5px 7px;min-width:44px}
+ #sourceMode,#report{height:36px;font-size:13px;padding:7px 10px}
+ main:has(#codingPanel:not([hidden])) .filters:not(.articles) label:has(#order){grid-column:2;grid-row:2}
+ main:has(#codingPanel:not([hidden])) .filters #download{grid-row:2}
+}

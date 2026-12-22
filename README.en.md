@@ -2,7 +2,7 @@
 
 Find new GitHub projects, compare their Star growth and follow AI news in one Chinese-language dashboard.
 
-[Live dashboard](https://krrish127.github.io/star-radar/) · [Fastest growing](https://krrish127.github.io/star-radar/#growth) · [Weekly AI digest](https://krrish127.github.io/star-radar/#news) · [中文](README.md)
+[Live dashboard](https://krrish127.github.io/star-radar/) · [Developer resources](https://krrish127.github.io/star-radar/#coding) · [Fastest growing](https://krrish127.github.io/star-radar/#growth) · [Weekly AI digest](https://krrish127.github.io/star-radar/#news) · [中文](README.md)
 
 ![Star gains and percentage growth over a measured interval](docs/growth.png)
 
@@ -11,6 +11,10 @@ Find new GitHub projects, compare their Star growth and follow AI news in one Ch
 The daily sample includes the 30 most starred public repositories created in the past seven UTC calendar days with more than five stars. A second sample covers smaller projects with 10–499 stars. Star Radar matches repository IDs across both lists.
 
 The growth view ranks positive gains against the previous day, three days ago, or the first observation on the same day. Only available intervals appear. Missing observations are excluded. A project growing from 10 to 20 stars has gained 10 stars and grown by 100%. Small starting counts can exaggerate percentage gains.
+
+## Developer resources
+
+Explore SDKs, Skill repositories, MCP servers and development tools by engineering task. The catalog combines a [watchlist](resources.txt) with daily GitHub topic searches and a four-day rotation for additional topics. Only repositories with matching skill files appear under Skill. File paths and GitHub metadata do not establish safety, compatibility or permission to use a component. Export the filtered results as a Markdown evaluation checklist without private notes.
 
 ## How it runs
 

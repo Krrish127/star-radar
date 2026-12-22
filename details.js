@@ -129,6 +129,11 @@ function openDetails(row,sequence){
   const [owner,repo]=row.name.split('/');
   node(heading,'span','',owner+' / ');heading.append(repo);
   chinese(section,row,'description');
+  if(row.stage){
+    const stage=tab==='coding'&&category||row.stage;
+    node(section,'p','trial',stage+' · '+(resources.tasks[stage]||''));
+    showSkills(section,row)
+  }
   const actions=node(section,'div','projectActions');
   const github=link(actions,'primary','https://github.com/'+row.name,'GitHub');
   github.append(icon('external'));
@@ -154,7 +159,7 @@ function openDetails(row,sequence){
   jump.id='compareFromDetail';jump.hidden=compareSet.size<2;
   jump.onclick=$('compareNow').onclick;
   const stats=node(section,'dl','stats');
-  for(const [label,value] of [['星标总数',number(row.stars)],['昨日净增',net(row.delta)],['派生仓库',number(row.forks)]]){
+  for(const [label,value] of [['星标总数',number(row.stars)],row.stage?['最近推送',row.pushed]:['昨日净增',net(row.delta)],['派生仓库',number(row.forks)]]){
     const box=node(stats,'div','');node(box,'dt','',label);node(box,'dd','',value)
   }
   const info=node(section,'dl','facts');
@@ -171,6 +176,7 @@ function openDetails(row,sequence){
   }
   originalText(section,row);
   link(section,'readLink','https://github.com/'+row.name+'#readme','阅读项目说明 ↗');
+  if(row.stage)return;
   node(section,'h3','','星标走势');
   renderChart(node(section,'div','chart'),row)
 }
@@ -201,7 +207,10 @@ function openComparison(rows){
     ['主要语言',r=>r.language],['许可证',r=>r.license||'未识别'],['创建日期',r=>r.created],
     ['类别',r=>r.category],['标签',r=>r.topics?.join(' · ')||'—'],['AI 解读',r=>r.insight||'—']
   ];
+  if(rows.some(r=>r.stage))fields.splice(2,0,
+    ['开发环节',r=>r.stage||'—'],['资源类型',r=>r.kind||'—'],['最近推送',r=>r.pushed||'—']);
   for(const [label,read] of fields){
+    if(label==='昨日净增'&&rows.every(r=>r.stage))continue;
     if(['对比起点','区间净增','增长率'].includes(label)&&!rows.some(r=>r.from))continue;
     if(label==='AI 解读'&&!rows.some(r=>r.insight))continue;
     const tr=node(body,'tr');

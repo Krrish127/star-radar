@@ -1,0 +1,74 @@
+# 环节 | 验证任务
+[需求与设计] 把一句报销需求拆成角色、字段、状态和可执行的验收条件。
+github/spec-kit|项目|用规格文档、实施计划和任务清单组织 AI 开发。
+Fission-AI/OpenSpec|项目|把变更提案与既有规格分开，跟踪需求的增量修改。
+obra/superpowers|Skill|查看需求澄清、开发计划、测试驱动和调试技能。
+[Agent 编排] 模拟工具调用失败和人工确认，观察任务能否恢复且不重复提交。
+openai/openai-agents-python|SDK|在 Python 中定义智能体、工具和任务交接。
+langchain-ai/langgraph|项目|用有状态的图管理多步任务、检查点和人工介入。
+vercel/ai|SDK|在 TypeScript 应用中接入模型、流式输出和工具调用。
+microsoft/agent-framework|SDK|用 Python 或 .NET 组织智能体与工作流。
+[上下文与检索] 给出字段名，从文档和代码中找出定义、调用位置与相关测试。
+tree-sitter/tree-sitter|项目|把源码解析为语法树，定位函数、类型和修改范围。
+run-llama/llama_index|项目|把文档接入检索流程，为生成代码提供上下文。
+upstash/context7|MCP|通过工具为编程助手提供库文档和用法示例。
+[代码生成] 在现有项目中新增一个字段，检查模型、接口、表单和测试是否同步变更。
+openai/codex|项目|研究终端编程助手如何读取项目、修改代码并运行测试。
+Aider-AI/aider|项目|研究代码地图、跨文件编辑和 Git 变更管理。
+OpenHands/OpenHands|项目|参考软件开发智能体的任务执行和环境交互。
+openai/skills|Skill|按任务查看编程助手可用的技能说明与配套文件。
+[应用搭建] 用相同需求搭建一个客户管理页，检查数据绑定、编辑保存和权限配置。
+appsmithorg/appsmith|项目|参考内部工具如何连接数据源、配置组件并触发操作。
+ToolJet/ToolJet|项目|研究可视化应用搭建、查询绑定和业务操作的组合。
+nocobase/nocobase|项目|研究数据模型驱动的业务页面、插件和权限管理。
+[界面与表单] 用字段定义生成报销单，验证必填、金额联动和编辑回填。
+rjsf-team/react-jsonschema-form|项目|从 JSON Schema 生成 React 表单与校验规则。
+alibaba/formily|项目|组织动态表单、字段依赖和复杂联动。
+shadcn-ui/ui|项目|复用可修改的界面组件，统一生成页面的样式。
+vercel-labs/agent-skills|Skill|查看前端开发、性能优化与界面检查相关技能。
+[表格与报表] 用模拟订单做分页、筛选和月度汇总，核对导出结果与界面数据。
+TanStack/table|项目|为数据表格实现排序、筛选和分页逻辑。
+apache/echarts|项目|把业务数据渲染为交互式图表和看板。
+exceljs/exceljs|项目|读写 Excel 工作簿，生成带格式的报表。
+[接口与后端] 从接口契约生成增删改查调用，核对校验错误与分页字段。
+fastapi/fastapi|项目|以 Python 类型定义请求参数、校验和接口文档。
+nestjs/nest|项目|用 TypeScript 模块、控制器和服务组织后端。
+OpenAPITools/openapi-generator|项目|从 OpenAPI 定义生成客户端 SDK 或服务端骨架。
+[数据与迁移] 给已有数据增加必填字段，测试迁移、历史数据回填与恢复。
+prisma/orm|项目|为应用定义数据模型、迁移脚本和类型化查询。
+supabase/supabase|项目|研究如何组合数据库、身份认证、存储和数据接口。
+drizzle-team/drizzle-orm|项目|在 TypeScript 中定义表结构并构建 SQL 查询。
+[身份与权限] 用员工、主管和财务三个测试账号核对读取、编辑与审批权限。
+apache/casbin|项目|将角色、资源与操作组合成可配置的授权策略。
+keycloak/keycloak|项目|集中管理登录、单点登录和用户身份。
+openfga/openfga|项目|按用户、组织和资源关系判断访问权限。
+[流程与审批] 模拟请假申请的提交、驳回、修改和重提，核对状态与操作记录。
+bpmn-io/bpmn-js|项目|在浏览器里绘制和编辑 BPMN 流程图。
+flowable/flowable-engine|项目|参考流程引擎处理人工任务、条件分支与审批节点。
+temporalio/sdk-python|SDK|用 Python 定义支持持久化和重试的工作流。
+[办公与文档] 用模拟表格导入申请单，生成文档并预览通知，核对字段映射。
+microsoftgraph/msgraph-sdk-python|SDK|通过 Microsoft Graph 操作授权范围内的邮件、日历和文件。
+larksuite/oapi-sdk-python|SDK|通过飞书开放平台接入消息、文档等办公能力。
+anthropics/skills|Skill|查看文档、电子表格、演示文稿及网页测试技能。
+[工具与集成] 在测试环境只接入一个只读工具，核对参数校验、超时和返回格式。
+modelcontextprotocol/typescript-sdk|SDK|用 TypeScript 构建 MCP 客户端和服务端。
+modelcontextprotocol/python-sdk|SDK|用 Python 将业务接口封装成 MCP 工具。
+github/github-mcp-server|MCP|让智能体通过 MCP 查询仓库、议题和代码评审信息。
+microsoft/skills|Skill|查看面向开发工具与云服务的技能和示例。
+[运行与预览] 用空白测试环境预览生成页面，检查编译报错能否定位到源码。
+codesandbox/sandpack|项目|在网页中嵌入可编辑和预览的代码示例。
+e2b-dev/E2B|SDK|研究如何为生成代码创建、操作和释放执行环境。
+microsoft/monaco-editor|项目|在浏览器中嵌入代码编辑器，展示生成结果和诊断信息。
+[测试与评估] 让生成的系统跑通提交、退回和重提，再用同一组用例验证修改。
+microsoft/playwright|项目|自动操作浏览器，执行端到端验收测试。
+microsoft/playwright-mcp|MCP|让智能体通过浏览器工具检查页面并执行操作。
+vitest-dev/vitest|项目|为前端业务逻辑编写单元测试和回归测试。
+promptfoo/promptfoo|项目|用固定样例和断言对比模型输出，发现生成质量回退。
+[代码审查] 提交一份带边界条件错误的示例改动，检查工具能否定位问题并给出可验证的修改。
+reviewdog/reviewdog|项目|把静态检查结果关联到代码变更，在评审中提示具体位置。
+biomejs/biome|项目|对生成的前端代码统一执行格式化和静态检查。
+astral-sh/ruff|项目|快速检查并格式化生成的 Python 代码。
+[交付与监控] 在测试环境部署应用，追踪一次失败请求并演练恢复上一版。
+docker/compose|项目|用配置文件组装应用、数据库和依赖服务。
+open-telemetry/opentelemetry-js|SDK|给 JavaScript 服务接入链路追踪与指标采集。
+cloudflare/skills|Skill|查看云端应用开发、配置和部署相关技能。

@@ -171,7 +171,14 @@ def render(paths, notes):
     for article in bulletin["articles"] + bulletin["picks"]:
         if not article["zh"]:
             article["mt"] = machine.get(key(article["title"]), "")
+    coding = read(ROOT / "coding.json", dict(checked="", items=[], tasks={}, missing=[]))
+    for row in coding["items"]:
+        row["summary"] = row["summary"] or notes.get(row["name"], "")
+        if not row["summary"]:
+            row["mt"] = machine.get(key(row["description"]), "")
     parts = {
+        "CODING": inline(coding),
+        "RESOURCES": (ROOT / "resources.js").read_text(encoding="utf-8"),
         "GROWTH": (ROOT / "growth.js").read_text(encoding="utf-8"),
         "STYLE": (ROOT / "style.css").read_text(encoding="utf-8"),
         "APP": (ROOT / "app.js").read_text(encoding="utf-8"),

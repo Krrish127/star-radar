@@ -57,6 +57,13 @@ jobs:
       - name: Collect public repositories
         if: steps.plan.outputs.action == 'collect'
         run: python3 tracker.py
+      - name: Discover development resources
+        if: steps.plan.outputs.action == 'collect'
+        continue-on-error: true
+        timeout-minutes: 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 coding.py
       - name: Translate public titles and descriptions locally on CPU
         if: steps.plan.outputs.action == 'collect'
         id: translate
@@ -66,15 +73,15 @@ jobs:
           python3.12 -m pip install --disable-pip-version-check --only-binary=:all: --require-hashes --target "$RUNNER_TEMP/mt" -r translation-requirements.txt
           curl -qfsSL --proto '=https' --retry 1 --max-time 55 --max-filesize 80000000 https://argos-net.com/v1/translate-en_zh-1_9.argosmodel -o "$RUNNER_TEMP/model.zip"
           PYTHONPATH="$RUNNER_TEMP/mt" python3.12 translate.py "$RUNNER_TEMP/model.zip"
-      - name: Apply translated text
-        if: steps.translate.outcome == 'success'
+      - name: Render all available snapshots
+        if: steps.plan.outputs.action == 'collect'
         run: python3 tracker.py --offline
       - name: Save snapshot and dashboard
         if: steps.plan.outputs.action == 'collect'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- history/*.json news.json translations.json index.html
+          git add -- history/*.json news.json coding.json translations.json index.html
           if ! git diff --cached --quiet; then
             git commit -m "data: refresh daily leaderboard"
             git push
