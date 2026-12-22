@@ -590,6 +590,8 @@ function navigate(){
   if($('inspector').open)$('inspector').close();
   const shared=parseShared(hash);
   tab=Object.hasOwn(pages,hash)?hash:'explore';
+  $('offlineCopy').hidden=location.protocol!=='file:';
+  $('onlineSite').hash=tab==='saved'?'explore':tab;
   const news=tab==='news';
   $('growthPanel').hidden=tab!=='growth';
   for(const opt of $('order').options){

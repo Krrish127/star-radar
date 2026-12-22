@@ -34,6 +34,8 @@ nav a[aria-current]:after{content:"";position:absolute;bottom:-1px;width:100%;he
 .updated span{width:7px;height:7px;background:#69ecc6;box-shadow:0 0 0 4px #69ecc61a,0 0 12px #66ffd3aa;border-radius:50%;margin-right:4px}
 h1{margin:10px 0 4px;font-size:36px;line-height:1.4;letter-spacing:-1px}
 .intro p{color:#d1d8f4;font-size:15px;margin:0}
+#offlineCopy{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;margin-top:12px;color:#d1d8f4;font-size:12px}
+#onlineSite{font-weight:600;color:#90f7e0;text-decoration:underline;text-underline-offset:3px}
 .filters{gap:12px}
 .filters label,.control{background:var(--surface);border:1px solid var(--line);border-radius:10px;height:43px;box-shadow:var(--shade);padding:0 14px;position:relative}
 .filters .icon{color:var(--muted)}
@@ -518,6 +520,10 @@ dd{margin:0}
    <div class="updated"><span></span><time id="stamp"></time></div>
    <h1 id="heading">GitHub 新项目榜</h1>
    <p id="sub"></p>
+   <div id="offlineCopy" hidden>
+    本地副本不会自动更新
+    <a id="onlineSite" href="https://krrish127.github.io/star-radar/" target="_blank" rel="noopener noreferrer">查看在线版 ↗</a>
+   </div>
   </div>
  </section>
  <section id="growthPanel" hidden aria-label="飙升榜区间">
@@ -1377,6 +1383,8 @@ function navigate(){
   if($('inspector').open)$('inspector').close();
   const shared=parseShared(hash);
   tab=Object.hasOwn(pages,hash)?hash:'explore';
+  $('offlineCopy').hidden=location.protocol!=='file:';
+  $('onlineSite').hash=tab==='saved'?'explore':tab;
   const news=tab==='news';
   $('growthPanel').hidden=tab!=='growth';
   for(const opt of $('order').options){
@@ -1624,7 +1632,7 @@ function parseShared(hash){
     !['.','..'].includes(n.split('/')[1]))?names:[]
 }
 function publicLink(rows){
-  const base=location.protocol==='file:'?'https://krrish127.github.io/star-radar/':location.origin+location.pathname;
+  const base=location.protocol==='file:'?$('onlineSite').href.split('#')[0]:location.origin+location.pathname;
   return base+(rows.length===1?'#project/':'#compare/')+rows.map(r=>r.name).join(',')
 }
 const compareSet=new Map();

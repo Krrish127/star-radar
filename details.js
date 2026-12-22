@@ -9,7 +9,7 @@ function parseShared(hash){
     !['.','..'].includes(n.split('/')[1]))?names:[]
 }
 function publicLink(rows){
-  const base=location.protocol==='file:'?'https://krrish127.github.io/star-radar/':location.origin+location.pathname;
+  const base=location.protocol==='file:'?$('onlineSite').href.split('#')[0]:location.origin+location.pathname;
   return base+(rows.length===1?'#project/':'#compare/')+rows.map(r=>r.name).join(',')
 }
 const compareSet=new Map();
