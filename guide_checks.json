@@ -1,0 +1,250 @@
+{
+  "frappe/gantt": {
+    "digest": "aa83fe0b14d069ec82a09639bf6d6f1c806aecab56b5b6abeaf13b2f0099ab44",
+    "tested": "Chromium · frappe-gantt 1.4.2"
+  },
+  "DHTMLX/gantt": {
+    "digest": "44f5f09491cb5860e2268b9c428fa4c2c4417721a0036639dadba36d1db15f88",
+    "tested": "Chromium · dhtmlx-gantt 10.1.2"
+  },
+  "fullcalendar/fullcalendar": {
+    "digest": "795bef3a25fbed74c0b203141742a54cad6bd5fda5d9cb825fa65ee2877f8d0d",
+    "tested": "Chromium · @fullcalendar/core 6.1.22"
+  },
+  "bigcalendar/react-big-calendar": {
+    "digest": "d3db3b9cbee21131296ccc32882ba8b54d9f3ed329f408fa1055ff86b356dede",
+    "tested": "Chromium · react-big-calendar 1.20.0"
+  },
+  "google/or-tools": {
+    "digest": "ca3c43c7eb7cef50b8def2665612e69baf82d854d29a2bbb43e6bea3883b897e",
+    "tested": "Python 3.12 · ortools 9.15.6755"
+  },
+  "clauderic/dnd-kit": {
+    "digest": "ea3771b3b5a51cd9e8049e26efe629c3c9f7da8793a07a4ce25f8eff970d3a05",
+    "tested": "Chromium · @dnd-kit/core 6.3.1"
+  },
+  "SortableJS/Sortable": {
+    "digest": "af7d42f1e28a5b349365ffbe4869fdca04b5f73b636a9de5f47bd9c5dc67e8a1",
+    "tested": "Chromium · sortablejs 1.15.7"
+  },
+  "bpmn-io/bpmn-js": {
+    "digest": "e6e0f8fa92fb37a7379fcfc33417407676aa2a724e222de4b1c0fe92747a7bbd",
+    "tested": "Chromium · bpmn-js 18.33.1"
+  },
+  "xyflow/xyflow": {
+    "digest": "c9176c55de641ffbea5215002fb541e8c342d52d65326c5543e0fe4919e606e0",
+    "tested": "Chromium · @xyflow/react 13.1.0"
+  },
+  "didi/LogicFlow": {
+    "digest": "f76e1da7486bc86fe0c7c3cb33e50f15c78a9b14eef347a2eb3b41fbfeab50ea",
+    "tested": "Chromium · @logicflow/core 2.2.5"
+  },
+  "temporalio/sdk-python": {
+    "digest": "e68b63bfd32dc886204bd2866f05843a7399b3feb53cf6a3140b5b8557104c1f",
+    "tested": "Python 3.12 · temporalio 1.38.0"
+  },
+  "gorules/zen": {
+    "digest": "fe0c4af26ea7d6cc226b049d1cd97c93b53ff202e38401cdbdfda129e38de24e",
+    "tested": "Python 3.12 · zen-engine 2.1.8"
+  },
+  "rjsf-team/react-jsonschema-form": {
+    "digest": "0b8a1a1d59eaf7676ea8c4811014d35857b3f35691c7266e940c0a803279a857",
+    "tested": "Chromium · @rjsf/core 5.24.13"
+  },
+  "alibaba/formily": {
+    "digest": "c4e09870af2e4487a8eca15f93b5bbf3322c006e97ab2072a9027d099d43124f",
+    "tested": "Node.js 24 · @formily/core 2.3.7"
+  },
+  "colinhacks/zod": {
+    "digest": "ef038b6b34e35dffaf7dd5159cd7cecf53eee900128f53ff648e0e475c3fc763",
+    "tested": "Node.js 24 · zod 4.6.7"
+  },
+  "jquense/yup": {
+    "digest": "9aa2ef1ebefdbe3593dbae3e0f83f1a18399d6164ba5f28fe540764d77151939",
+    "tested": "Node.js 24 · yup 1.7.1"
+  },
+  "TanStack/table": {
+    "digest": "a5c860f65a0654d23f84555f7bb82fe4af455f4f67007be815062617f81f0653",
+    "tested": "Node.js 24 · @tanstack/table-core 8.21.3"
+  },
+  "exceljs/exceljs": {
+    "digest": "dc0944cbd91c9f7e2c04c7e46389f82308bf35d241e08240cfe10a047b464fd5",
+    "tested": "Node.js 24 · exceljs 4.4.0"
+  },
+  "react-querybuilder/react-querybuilder": {
+    "digest": "04f1402cad0ea595b6654018d60ac78a582faf92096ba45628b15d3879991b3e",
+    "tested": "Chromium · react-querybuilder 8.29.4"
+  },
+  "parallax/jsPDF": {
+    "digest": "4a4daff9db4f394ffa6a1869dbf5c7abd8de52bdce9fcab16597ac804accb517",
+    "tested": "Node.js 24 · jspdf 4.2.1"
+  },
+  "foliojs/pdfkit": {
+    "digest": "010615e93c6b3e41be77d6ce09dc0584dce23dade420e115e7c36b7ac088a247",
+    "tested": "Node.js 24 · pdfkit 0.21.0"
+  },
+  "Hopding/pdf-lib": {
+    "digest": "8f36fa2f758c1ae094449b7e67eefca371b9f1181d37160bafe6986a8bb50e96",
+    "tested": "Node.js 24 · pdf-lib 1.17.1"
+  },
+  "pdfme/pdfme": {
+    "digest": "e66d498e53b60516bdd01ccc8993bcb27121755e1d9bf08f5b49a952a51ff88a",
+    "tested": "Node.js 24 · @pdfme/generator 6.2.8"
+  },
+  "guigrpa/docx-templates": {
+    "digest": "de06e03cd65e5459ed5778e7fdbbdea8622ee5c3e2e942ecf95cc231c1c1ab43",
+    "tested": "Node.js 24 · docx-templates 4.15.1"
+  },
+  "dolanmiu/docx": {
+    "digest": "c6055ceacf56c1ed0c717db7141477323e2479bfb35459b042428d6071f4d361",
+    "tested": "Node.js 24 · docx 9.19.0"
+  },
+  "python-openxml/python-docx": {
+    "digest": "6a2a034cce5d04a5ba588f781e7b07be652d2546075fb56e4dab91d110013cfa",
+    "tested": "Python 3.12 · python-docx 1.2.0"
+  },
+  "gitbrent/PptxGenJS": {
+    "digest": "c3c1cae5dfaf40bf1bd54bb81be93477c0adcee301e3c73b9ec5424de3dbc7f5",
+    "tested": "Node.js 24 · pptxgenjs 4.0.1"
+  },
+  "scanny/python-pptx": {
+    "digest": "41abbed940c851f49bf1313b15eb5c65fcf9fdfec96e0f9720a97056a7cb8fa8",
+    "tested": "Python 3.12 · python-pptx 1.0.2"
+  },
+  "szimek/signature_pad": {
+    "digest": "db7c782f3ad6722bce6c2e924c741dfb451693ed70df5531803fd57841f7733e",
+    "tested": "Chromium · signature_pad 5.1.9"
+  },
+  "receiptline/receiptline": {
+    "digest": "f8a7f59d5d1d08abac0a577150a8ddfe205f51934b11d4a0bc2868b7995d50de",
+    "tested": "Node.js 24 · receiptline 4.0.4"
+  },
+  "python-escpos/python-escpos": {
+    "digest": "4d15e5d64e1f64c7a2176b87f4a971b88536574bfe2adb46a77d2a1dcf4a1361",
+    "tested": "Python 3.12 · python-escpos 3.1"
+  },
+  "lindell/JsBarcode": {
+    "digest": "5b8a1479b3e335d4c6a6977e125f3bd7b5fe6808a9cc92e74d1faafc940f2786",
+    "tested": "Chromium · jsbarcode 3.12.3"
+  },
+  "metafloor/bwip-js": {
+    "digest": "cbb5cf898e7feb2e1f51c79d267fab12ba21194241e2837bf6f3326288defd15",
+    "tested": "Node.js 24 · bwip-js 4.11.4"
+  },
+  "soldair/node-qrcode": {
+    "digest": "7ec3b8be82f0e7c092bcec6ecb925233014db3c0cb63a8773058da567e8b551c",
+    "tested": "Node.js 24 · qrcode 1.5.4"
+  },
+  "nayuki/QR-Code-generator": {
+    "digest": "0879faa132397b954ab37806023531ff943afd3de635a0ea7c21885f48d2c262",
+    "tested": "Python 3.12 · qrcodegen 1.8.0"
+  },
+  "zxing-cpp/zxing-cpp": {
+    "digest": "6c407eb8cdf49fd0624ecf386fe8452d6221ac6f9ed898b69f8ea92599f44904",
+    "tested": "Python 3.12 · zxing-cpp 3.2.2"
+  },
+  "ValentinH/react-easy-crop": {
+    "digest": "3213f75b13c82fd1f3842e1f5702f3db15ac864dc2a6df601cf1695847b2dbae",
+    "tested": "Chromium · react-easy-crop 6.2.5"
+  },
+  "Leaflet/Leaflet": {
+    "digest": "813f51bf88128a26c1941cabc686db68fa119d294eee2a58ad41bce3acd6dc87",
+    "tested": "Chromium · leaflet 1.9.4"
+  },
+  "openlayers/openlayers": {
+    "digest": "0ea83901dce306df087b710535ea05bd39a0a90dc391e8482798916d93f820e1",
+    "tested": "Chromium · ol 10.11.0"
+  },
+  "Turfjs/turf": {
+    "digest": "2fc6b9306c9e700440be389a459f47861860d5b8c7187b6f06cae58b6d52588d",
+    "tested": "Node.js 24 · @turf/helpers 7.5.1"
+  },
+  "apache/echarts": {
+    "digest": "91705d417c675ecafb3fdea1d45580cb2c82d16396d1b0da2ef55cbadc98326e",
+    "tested": "Chromium · echarts 5.6.0"
+  },
+  "chartjs/Chart.js": {
+    "digest": "3ef7efefd5e4453076350f28b7bb592696c5942ce8ddc32112e724c00c239ed8",
+    "tested": "Chromium · chart.js 4.6.3"
+  },
+  "gridstack/gridstack.js": {
+    "digest": "f5970e1e7f501aaa033ee49344a79723582355bfc2e786ab5fb914eacda78fa1",
+    "tested": "Chromium · gridstack 14.1.1"
+  },
+  "MikeMcl/decimal.js": {
+    "digest": "ba0db836c36c987dc35fce9b1b889c1974ed4dcf7c2daade30d9c2d1adf7017b",
+    "tested": "Node.js 24 · decimal.js 10.6.0"
+  },
+  "dinerojs/dinero.js": {
+    "digest": "921ace9c7cfb0489e89f6510b1b5e2f85723749140d82a805d68865c5b2e57dc",
+    "tested": "Node.js 24 · dinero.js 1.9.1"
+  },
+  "date-fns/date-fns": {
+    "digest": "8fa6ef5a7dd14a3f4d6a8e72a2f117a9acf95258fbdbde2d0750618aa73f6f3e",
+    "tested": "Node.js 24 · date-fns 4.4.0"
+  },
+  "iamkun/dayjs": {
+    "digest": "0f582a67b063f1e0f69adf3d6628d45479dccd393be55c3b57b87245f20d0ad7",
+    "tested": "Node.js 24 · dayjs 1.11.23"
+  },
+  "ueberdosis/tiptap": {
+    "digest": "d9e8adbe0425439b78090a797cd30ad47ec6fd37cfac9afa06e1d330a31eacac",
+    "tested": "Chromium · @tiptap/core 3.35.3"
+  },
+  "yjs/yjs": {
+    "digest": "095707dd9082377e0a46e79fd4effc5ca7d6a9698b9a612d467d3f20e177bf13",
+    "tested": "Node.js 24 · yjs 13.6.33"
+  },
+  "automerge/automerge": {
+    "digest": "8abb301a126cfbac67eadbaee77cf33b345ce935ccd590a655e5f4b236b1953a",
+    "tested": "Node.js 24 · @automerge/automerge 3.6.0"
+  },
+  "transloadit/uppy": {
+    "digest": "b88f5ce2eb7c058125b524e3dcf97641dd6b95b3ecf007a39369bdf099b31277",
+    "tested": "Chromium · @uppy/core 6.4.0"
+  },
+  "pqina/filepond": {
+    "digest": "910ca09f1fd5ebcdc65cf8474464a7a9bf8f763e15af490ffd19409e086eb6ac",
+    "tested": "Chromium · filepond 4.32.16"
+  },
+  "surveyjs/survey-library": {
+    "digest": "53536a3a12066066e484c37c9730f5a5bc0979a3e8fa2354615b91236ce956f3",
+    "tested": "Chromium · survey-core 3.4.0"
+  },
+  "krisk/Fuse": {
+    "digest": "b3d3f147acd7927c91981008d5613eebd26e949d583dbc7bdfb0da8e2d853aca",
+    "tested": "Node.js 24 · fuse.js 7.5.0"
+  },
+  "nextapps-de/flexsearch": {
+    "digest": "206bcfaa0c22d7aac2a27db9213359f22e05749ff88b92cbefb9bd5242c19d9a",
+    "tested": "Node.js 24 · flexsearch 0.8.212"
+  },
+  "caronc/apprise": {
+    "digest": "02d5ee47c458a567d3874845389f0f9c28e66394ac40d74bd8d9d62e7d21df1f",
+    "tested": "Python 3.12 · apprise 2.4.0"
+  },
+  "socketio/socket.io": {
+    "digest": "094d921c4e12d16e50a087207944e29c28f16e140fc168ea815bd3b98d00c7b1",
+    "tested": "Node.js 24 · socket.io 4.8.4"
+  },
+  "pymodbus-dev/pymodbus": {
+    "digest": "3a332365a71a65437104aa705f0cd9f6ecdd66868fe262b10273028c059f87d0",
+    "tested": "Python 3.12 · pymodbus 3.16.3"
+  },
+  "celery/celery": {
+    "digest": "582983db010f6b357056227d096f0d5f85100b6a09f6fd5188942f3cc81b3e32",
+    "tested": "Python 3.12 · celery 5.7.0"
+  },
+  "node-schedule/node-schedule": {
+    "digest": "fc0765ffb3a63e1cbf93c2263c5245dfde80d672fdce388eb6a89113ef9222b3",
+    "tested": "Node.js 24 · node-schedule 2.1.2"
+  },
+  "open-telemetry/opentelemetry-js": {
+    "digest": "24bdfa004e57e5dfbf98bd454f536f1170512e3483294df56535ada1fa32c5ba",
+    "tested": "Node.js 24 · @opentelemetry/api 1.10.0"
+  },
+  "open-telemetry/opentelemetry-python": {
+    "digest": "872bcb1ba0e1c16bf303ab6f7157bdca71f6e4a18b76f92445015de30db74799",
+    "tested": "Python 3.12 · opentelemetry-sdk 1.46.2"
+  }
+}

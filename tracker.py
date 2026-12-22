@@ -174,6 +174,8 @@ def render(paths, notes):
     coding = read(ROOT / "coding.json", dict(checked="", items=[], tasks={}, missing=[]))
     from systems import scenarios
     from components import components
+    from guides import integration_guides
+    coding["guides"] = integration_guides()
     coding["components"] = components()
     coding["industries"] = scenarios()
     coding.pop("seen", None)
@@ -183,6 +185,7 @@ def render(paths, notes):
             row["mt"] = machine.get(key(row["description"]), "")
     parts = {
         "CODING": inline(coding),
+        "GUIDE": (ROOT / "guide.js").read_text(encoding="utf-8"),
         "COMPONENTS": (ROOT / "components.js").read_text(encoding="utf-8"),
         "SYSTEMS": (ROOT / "systems.js").read_text(encoding="utf-8"),
         "RESOURCES": (ROOT / "resources.js").read_text(encoding="utf-8"),

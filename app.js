@@ -610,7 +610,17 @@ function restoreFilters(){
   if([...$('lang').options].some(item=>item.value===state.lang))$('lang').value=state.lang;
   render()
 }
+$('closeGuide').onclick=()=>$('guideDialog').close();
+$('guideDialog').addEventListener('click',event=>{
+  if(event.target!==$('guideDialog'))return;
+  const rect=event.target.getBoundingClientRect();
+  if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)event.target.close()
+});
+$('guideDialog').addEventListener('close',()=>{
+  if(!$('guideDialog').open&&location.hash.startsWith('#coding/components/guide/'))history.replaceState(null,'','#coding/components')
+});
 function navigate(){
+  if($('guideDialog').open)$('guideDialog').close();
   saveFilters();
   const pages={
     explore:['GitHub 新项目榜','近 7 天创建的公开仓库，按星标总数取前 30 名。日期按世界时计算。'],

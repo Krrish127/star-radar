@@ -144,6 +144,17 @@
  <div id="shareFallback" hidden><label>请手动复制链接<input readonly id="shareText"></label></div>
  <div id="panelBody"></div>
 </dialog>
+<dialog id="guideDialog" aria-labelledby="guideLabel">
+ <div class="panelHead">
+  <strong id="guideLabel">接入指南</strong>
+  <span id="guideShare"></span>
+  <button id="guideDownload" data-icon="download">下载</button>
+  <button id="closeGuide" data-icon="close" aria-label="关闭接入指南" autofocus></button>
+ </div>
+ <div id="guideMessage" role="status"></div>
+ <textarea hidden id="guideFallback" aria-label="手动复制内容" readonly></textarea>
+ <div id="guideBody"></div>
+</dialog>
 <dialog id="journal" aria-labelledby="journalTitle">
  <div class="panelHead"><strong id="journalTitle">学习笔记</strong><button id="finishNote" data-icon="close" aria-label="关闭笔记"></button></div>
  <div class="editor">
@@ -172,6 +183,7 @@ __GROWTH__
 __CHART__
 __MATCH__
 __NEWSRANK__
+__GUIDE__
 __COMPONENTS__
 __SYSTEMS__
 __RESOURCES__

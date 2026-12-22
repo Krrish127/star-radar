@@ -18,6 +18,10 @@ Browse [industry systems](https://krrish127.github.io/star-radar/#coding/industr
 
 The [component library](https://krrish127.github.io/star-radar/#coding/components) maps industry systems to reusable tools. Compare alternatives, copy a development brief with an acceptance check, or export the filtered shortlist. Additional repositories rotate over four daily collections. These are research suggestions. Check licensing, deployment and service costs before integration.
 
+Open the [ExcelJS guide](https://krrish127.github.io/star-radar/#coding/components/guide/27786663) or search by package or API. Export one guide or the filtered selection as Markdown. The [137 guides](guides.txt) include setup, key APIs, examples, expected outcomes and alternatives. 62 basic examples have [recorded checks](guide_checks.json) and pinned direct dependencies. Some examples require a host project, hardware or a running service. Validate the business workflow separately.
+
+Guides are maintained in the repository. A change to the environment type, packages or sample code invalidates its check badge. Daily jobs refresh repository metadata. The static site displays samples as text without installing their dependencies, running them or calling Codex or paid models.
+
 Explore SDKs, Skill repositories, MCP servers and development tools by engineering task. The catalog combines a [watchlist](resources.txt) with daily GitHub topic searches and a four-day rotation for additional topics. Only repositories with matching skill files appear under Skill. File paths and GitHub metadata do not establish safety, compatibility or permission to use a component. Export the filtered results as a Markdown evaluation checklist without private notes.
 
 ## How it runs

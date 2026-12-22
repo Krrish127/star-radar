@@ -1,0 +1,731 @@
+@frappe/gantt|Web|frappe-gantt@1.4.2|Gantt · refresh|显示一条为期三天的备料任务。|按包内说明加载 frappe-gantt.css。时间冲突由业务端判断。
+import Gantt from 'frappe-gantt'
+new Gantt('#app', [{id:'p1', name:'备料', start:'2026-10-05', end:'2026-10-07', progress:40}])
+@DHTMLX/gantt|Web|dhtmlx-gantt@10.1.2|init · parse|左侧显示工单，右侧出现计划条。|需要有高度的容器。按实际使用的发行版核对插件授权。
+import { gantt } from 'dhtmlx-gantt'
+import 'dhtmlx-gantt/codebase/dhtmlxgantt.css'
+gantt.init('app')
+gantt.parse({data:[{id:1,text:'装配',start_date:new Date(2026,9,5),duration:2}]})
+@fullcalendar/fullcalendar|Web|@fullcalendar/core@6.1.22 @fullcalendar/daygrid@6.1.22|Calendar · render|月视图在 10 月 6 日显示巡检。|示例固定使用 v6 模块，升级其他大版本时按对应文档修改插件和样式。
+import { Calendar } from '@fullcalendar/core'
+import dayGrid from '@fullcalendar/daygrid'
+new Calendar(document.querySelector('#app'), {
+  plugins:[dayGrid], initialView:'dayGridMonth', initialDate:'2026-10-06',
+  events:[{title:'巡检',start:'2026-10-06'}]
+}).render()
+@bigcalendar/react-big-calendar|React|react-big-calendar@1.20.0 moment@2.31.0|momentLocalizer · Calendar|当天日历出现值班记录。|排班服务统一时区，给日历显式高度。
+import {Calendar,momentLocalizer} from 'react-big-calendar'
+import moment from 'moment'
+import 'react-big-calendar/lib/css/react-big-calendar.css'
+export default function App(){
+  const start=new Date()
+  return <Calendar localizer={momentLocalizer(moment)} style={{height:520}}
+    events={[{title:'值班',start,end:new Date(+start+3600000)}]}/>
+}
+@google/or-tools|Python|ortools==9.15.6755|CpModel · CpSolver.solve|输出 True，两个工序被分配到不同时段。|用整数表示时间槽。求解失败时不读取未生成的排程。
+from ortools.sat.python import cp_model
+model = cp_model.CpModel()
+a, b = [model.new_int_var(0, 1, n) for n in ('A', 'B')]
+model.add(a != b)
+solver = cp_model.CpSolver()
+assert solver.solve(model) in (cp_model.OPTIMAL, cp_model.FEASIBLE)
+print(solver.value(a) != solver.value(b))
+@TimefoldAI/timefold-solver|Java|ai.timefold.solver:timefold-solver-core|SolverFactory · solve|得到包含排班结果的 Schedule 对象。|在已定义 Schedule、Shift 和排班约束的项目中准备 solverConfig.xml 与 problem。模型及配置须同版本。
+import ai.timefold.solver.core.api.solver.SolverFactory;
+// 在服务方法内调用
+SolverFactory<Schedule> factory =
+    SolverFactory.createFromXmlResource("solverConfig.xml");
+Schedule result = factory.buildSolver().solve(problem);
+@clauderic/dnd-kit|React|@dnd-kit/core@6.3.1|DndContext · onDragEnd|拖动工单松开时控制台显示工单 ID。|这里使用经典 core 接口。跨列移动需加接收区和后端状态检查。
+import {DndContext,useDraggable} from '@dnd-kit/core'
+function Card(){
+  const {setNodeRef,attributes,listeners}=useDraggable({id:'WO-7'})
+  return <button ref={setNodeRef} {...attributes} {...listeners}>工单 7</button>
+}
+export default function App(){
+  return <DndContext onDragEnd={e=>console.log(e.active.id)}><Card/></DndContext>
+}
+@SortableJS/Sortable|Web|sortablejs@1.15.7|Sortable.create · toArray|拖动列表后输出新顺序。|业务主键放在 data-id，不要使用排序后的索引作主键。
+import Sortable from 'sortablejs'
+const el=document.querySelector('#app')
+el.innerHTML='<div data-id="a">备料</div><div data-id="b">装配</div>'
+const list=Sortable.create(el,{onEnd:()=>console.log(list.toArray())})
+@bpmn-io/bpmn-js|Web|bpmn-js@18.33.1|createDiagram · saveXML|页面显示初始流程，控制台得到 BPMN XML。|建模器负责画图。发布前单独校验流程并交由执行引擎运行。
+import Modeler from 'bpmn-js/lib/Modeler'
+import 'bpmn-js/dist/assets/diagram-js.css'
+import 'bpmn-js/dist/assets/bpmn-font/css/bpmn.css'
+const editor=new Modeler({container:'#app'})
+await editor.createDiagram()
+console.log((await editor.saveXML({format:true})).xml)
+@xyflow/xyflow|React|@xyflow/react@13.1.0|ReactFlow · nodes · edges|画布中显示一个申请节点。|父容器必须有高度，保存时另行校验缺失节点与连线。
+import {ReactFlow} from '@xyflow/react'
+import '@xyflow/react/dist/style.css'
+export default function App(){
+  return <div style={{height:360}}><ReactFlow fitView
+    nodes={[{id:'1',position:{x:0,y:0},data:{label:'申请'}}]} edges={[]}/></div>
+}
+@didi/LogicFlow|Web|@logicflow/core@2.2.5|LogicFlow · render|画布出现审核节点。|加载核心样式。流程状态、节点权限和回退规则应在业务层实现。
+import LogicFlow from '@logicflow/core'
+import '@logicflow/core/lib/style/index.css'
+const lf=new LogicFlow({container:document.querySelector('#app')})
+lf.render({nodes:[{id:'audit',type:'rect',x:140,y:100,text:'审核'}],edges:[]})
+@flowable/flowable-engine|Java|org.flowable:flowable-engine|RuntimeService · startProcessInstanceByKey|返回一个新流程实例 ID。|使用测试库和已部署的 expense 流程，将 runtimeService 注入服务。重复请求须由业务端去重。
+var instance = runtimeService.startProcessInstanceByKey(
+    "expense", "TEST-001", java.util.Map.of("amount", 120));
+System.out.println(instance.getId());
+@temporalio/sdk-python|Python|temporalio==1.38.0|workflow.defn · workflow.run|本地调用返回 WO-7，不连接集群。|示例只测工作流逻辑。分布式执行需单独启动 Temporal 与 Worker，并注册任务队列。
+import asyncio
+from temporalio import workflow
+
+@workflow.defn
+class Order:
+    @workflow.run
+    async def run(self, number: str) -> str:
+        return "WO-" + number
+
+print(asyncio.run(Order().run("7")))
+@gorules/zen|Python|zen-engine==2.1.8|evaluate_expression|输出 True，金额命中模拟审批规则。|只使用经过评审的固定表达式，生产环境单独记录规则版本和命中原因。
+import zen
+print(zen.evaluate_expression("amount <= 200", {"amount": 120}))
+@microsoft/RulesEngine|.NET|RulesEngine|ExecuteAllRulesAsync|打印规则 Allow 的匹配结果 True。|放在可用 await 的程序中。规则表达式只取受信配置。
+using RulesEngine.Models;
+var rule = new Rule { RuleName="Allow", Expression="input1.Amount <= 200",
+    RuleExpressionType=RuleExpressionType.LambdaExpression };
+var flow = new Workflow { WorkflowName="Expense", Rules=new[] { rule } };
+var engine = new RulesEngine.RulesEngine(new[] { flow });
+var hits = await engine.ExecuteAllRulesAsync("Expense", new { Amount=120 });
+Console.WriteLine(hits[0].IsSuccess);
+@rjsf-team/react-jsonschema-form|React|@rjsf/core@5.24.13 @rjsf/utils@5.24.13 @rjsf/validator-ajv8@5.24.13|Form · schema · validator|呈现金额表单，负数不能通过提交校验。|各 rjsf 包保持同一主版本，服务端应重复校验。
+import Form from '@rjsf/core'
+import validator from '@rjsf/validator-ajv8'
+export default function App(){
+  return <Form validator={validator} schema={{type:'object',required:['amount'],
+    properties:{amount:{type:'number',title:'金额',minimum:0}}}}/>
+}
+@alibaba/formily|Node|@formily/core@2.3.7|createForm · setValues|控制台输出 120。|先验证表单数据模型，界面另配 React 或 Vue 渲染层。
+import {createForm} from '@formily/core'
+const form=createForm()
+form.setValues({amount:120})
+console.log(form.values.amount)
+@vueform/vueform|Vue|!npm create vueform@latest|Vueform · TextElement|出现带必填规则的姓名输入。|在空测试目录按向导创建 Vueform 工程，确认插件及主题已加载。
+<template>
+  <Vueform><TextElement name="name" label="姓名" rules="required"/></Vueform>
+</template>
+@colinhacks/zod|Node|zod@4.6.7|object · safeParse|输出 false，负金额被拒绝。|注意表单字符串与数字的区别，空值应单独校验。
+import {z} from 'zod'
+const row=z.object({amount:z.number().positive()})
+console.log(row.safeParse({amount:-1}).success)
+@jquense/yup|Node|yup@1.7.1|object · isValid|输出 true，样例通过金额校验。|需要拒绝隐式类型转换时使用 strict。
+import {object,number} from 'yup'
+const row=object({amount:number().required().positive()}).strict()
+console.log(await row.isValid({amount:120}))
+@TanStack/table|Node|@tanstack/table-core@8.21.3|createTable · getRowModel|得到第一行的金额 120。|示例只用无界面核心，页面渲染另配对应框架适配器。
+import {createTable,getCoreRowModel} from '@tanstack/table-core'
+const table=createTable({data:[{amount:120}],columns:[{accessorKey:'amount'}],
+  state:{},getCoreRowModel:getCoreRowModel()})
+console.log(table.getRowModel().rows[0].getValue('amount'))
+@x-extends/vxe-table|Vue|vxe-table@4 vxe-pc-ui xe-utils|VxeTable · VxeColumn|显示工单号 WO-7。|在 main.js 中按上游教程注册表格及配套 UI 插件并导入样式。
+<template>
+  <vxe-table :data="[{id:'WO-7'}]"><vxe-column field="id" title="工单"/></vxe-table>
+</template>
+@ag-grid/ag-grid|Web|ag-grid-community@33|ModuleRegistry · createGrid|显示一列可编辑金额。|固定 v33 社区模块，单元格编辑后仍需显式保存。
+import {ModuleRegistry,AllCommunityModule,createGrid} from 'ag-grid-community'
+ModuleRegistry.registerModules([AllCommunityModule])
+createGrid(document.querySelector('#app'),{
+  columnDefs:[{field:'amount',editable:true}],rowData:[{amount:120}]
+})
+@dream-num/univer|Web|@univerjs/presets @univerjs/preset-sheets-core|createUniver · createWorkbook|浏览器显示名为 Orders 的工作簿。|确保预设和核心包版本匹配，持久化与协作需另做集成。
+import {createUniver,LocaleType} from '@univerjs/presets'
+import {UniverSheetsCorePreset} from '@univerjs/preset-sheets-core'
+import en from '@univerjs/preset-sheets-core/locales/en-US'
+import '@univerjs/preset-sheets-core/lib/index.css'
+const {univerAPI}=createUniver({locale:LocaleType.EN_US,locales:{[LocaleType.EN_US]:en},
+  presets:[UniverSheetsCorePreset({container:'app'})]})
+univerAPI.createWorkbook({name:'Orders'})
+@glideapps/glide-data-grid|React|@glideapps/glide-data-grid lodash marked react-responsive-carousel|DataEditor · getCellContent|一个只读网格单元格显示 WO-7。|如需弹层编辑，按文档在根页面添加 portal 容器。
+import {DataEditor,GridCellKind} from '@glideapps/glide-data-grid'
+import '@glideapps/glide-data-grid/dist/index.css'
+export default function App(){
+  return <DataEditor columns={[{title:'工单',width:150}]} rows={1}
+    getCellContent={()=>({kind:GridCellKind.Text,data:'WO-7',displayData:'WO-7',allowOverlay:false})}/>
+}
+@exceljs/exceljs|Node|exceljs@4.4.0|Workbook · addRow · xlsx.writeFile|生成 orders.xlsx，编号保留前导零。|用字符串保存编号。写入不可信内容时只用普通单元格值。
+import ExcelJS from 'exceljs'
+const book=new ExcelJS.Workbook()
+const sheet=book.addWorksheet('订单')
+sheet.addRow(['编号','数量'])
+sheet.addRow(['0007',3])
+await book.xlsx.writeFile('orders.xlsx')
+@qax-os/excelize|Go|github.com/xuri/excelize/v2|NewFile · SetCellValue · SaveAs|生成 orders.xlsx，A1 为文本 0007。|模块路径与仓库名不同，使用 xuri 路径。
+package main
+import "github.com/xuri/excelize/v2"
+func main() {
+  f := excelize.NewFile()
+  defer f.Close()
+  if err := f.SetCellValue("Sheet1", "A1", "0007"); err != nil { panic(err) }
+  if err := f.SaveAs("orders.xlsx"); err != nil { panic(err) }
+}
+@apache/poi|Java|org.apache.poi:poi-ooxml|XSSFWorkbook · createSheet · write|生成 orders.xlsx，第一行是文本编号。|放入声明 throws IOException 的方法。大批量导出另评估流式工作簿。
+try (var wb = new org.apache.poi.xssf.usermodel.XSSFWorkbook();
+     var out = new java.io.FileOutputStream("orders.xlsx")) {
+    wb.createSheet("Orders").createRow(0).createCell(0).setCellValue("0007");
+    wb.write(out);
+}
+@react-querybuilder/react-querybuilder|React|react-querybuilder@8.29.4|QueryBuilder · onQueryChange|改变金额条件后输出查询树。|后端应按允许的字段和操作符解析查询树。
+import {QueryBuilder} from 'react-querybuilder'
+import 'react-querybuilder/dist/query-builder.css'
+export default function App(){
+  return <QueryBuilder fields={[{name:'amount',label:'金额'}]} onQueryChange={console.log}/>
+}
+@ukrbublik/react-awesome-query-builder|React|@react-awesome-query-builder/ui|BasicConfig · Utils.loadTree|页面打印初始化的条件组。|先验证条件树序列化，再按选定 UI 包接入 Query 与 Builder。
+import {Utils} from '@react-awesome-query-builder/ui'
+const tree=Utils.loadTree({id:Utils.uuid(),type:'group'})
+export default function App(){
+  return <pre>{JSON.stringify(Utils.getTree(tree))}</pre>
+}
+@Kozea/WeasyPrint|Python|weasyprint|HTML.write_pdf|生成 invoice.pdf。|先按操作系统说明安装 Pango 和字体。模板应由应用控制，避免直接处理任意外部 URL。
+from weasyprint import HTML
+HTML(string="<h1>Order 0007</h1><p>120.00</p>").write_pdf("invoice.pdf")
+@parallax/jsPDF|Node|jspdf@4.2.1|jsPDF · text · save|生成含 Order 7 的 order.pdf。|示例用内置拉丁字体。中文需要另行嵌入有授权的字库。
+import {jsPDF} from 'jspdf'
+const doc=new jsPDF()
+doc.text('Order 7',20,20)
+doc.save('order.pdf')
+@foliojs/pdfkit|Node|pdfkit@0.21.0|pipe · text · end|生成一页 ticket.pdf。|在服务端等待写入完成再返回下载链接。生产单据另配字体。
+import PDFDocument from 'pdfkit'
+import {createWriteStream} from 'node:fs'
+const doc=new PDFDocument()
+doc.pipe(createWriteStream('ticket.pdf'))
+doc.text('Ticket 7')
+doc.end()
+@mozilla/pdf.js|Web|pdfjs-dist|GlobalWorkerOptions · getDocument|控制台输出 PDF 页数。|在 public 放 sample.pdf，Worker 文件必须与主包版本匹配。
+import * as pdf from 'pdfjs-dist'
+import worker from 'pdfjs-dist/build/pdf.worker.min.mjs?url'
+pdf.GlobalWorkerOptions.workerSrc=worker
+const doc=await pdf.getDocument('/sample.pdf').promise
+console.log(doc.numPages)
+@wojtekmaj/react-pdf|React|react-pdf|Document · Page|显示样例 PDF 第一页。|将 sample.pdf 放在 public，使用与 react-pdf 匹配的 pdfjs-dist 版本。
+import {Document,Page,pdfjs} from 'react-pdf'
+pdfjs.GlobalWorkerOptions.workerSrc=new URL('pdfjs-dist/build/pdf.worker.min.mjs',import.meta.url).toString()
+export default function App(){
+  return <Document file="/sample.pdf"><Page pageNumber={1}
+    renderAnnotationLayer={false} renderTextLayer={false}/></Document>
+}
+@Hopding/pdf-lib|Node|pdf-lib@1.17.1|PDFDocument.create · drawText · save|生成 label.pdf，首行包含编号。|坐标原点在页面左下。已有模板可改用 PDFDocument.load 读取受控文件。
+import {PDFDocument} from 'pdf-lib'
+import {writeFile} from 'node:fs/promises'
+const doc=await PDFDocument.create()
+doc.addPage([240,120]).drawText('WO-7',{x:20,y:75})
+await writeFile('label.pdf',await doc.save())
+@pdfme/pdfme|Node|@pdfme/generator@6.2.8 @pdfme/schemas@6.2.8 @pdfme/common@6.2.8|generate · schemas · inputs|生成含 A-07 的 form.pdf。|字段位置与尺寸使用毫米。生成器和字段插件的版本保持一致。
+import {generate} from '@pdfme/generator'
+import {text} from '@pdfme/schemas'
+import {writeFile} from 'node:fs/promises'
+const template={basePdf:{width:210,height:297,padding:[0,0,0,0]},
+  schemas:[[{name:'id',type:'text',position:{x:15,y:15},width:60,height:12}]]}
+const data=await generate({template,inputs:[{id:'A-07'}],plugins:{text}})
+await writeFile('form.pdf',data)
+@guigrpa/docx-templates|Node|docx-templates@4.15.1|createReport · template · data|生成 report.docx 并填入订单号。|先在可信模板 template.docx 中完整输入 +++INS id+++。模板可包含代码，仅使用自己审核过的文件。
+import {createReport} from 'docx-templates'
+import {readFile,writeFile} from 'node:fs/promises'
+const template=await readFile('template.docx')
+const out=await createReport({template,data:{id:'WO-7'}})
+await writeFile('report.docx',out)
+@dolanmiu/docx|Node|docx@9.19.0|Document · Paragraph · Packer|生成含订单编号的 order.docx。|按模板约束指定段落和分页，中文字体需在阅读端可用。
+import {Document,Paragraph,Packer} from 'docx'
+import {writeFile} from 'node:fs/promises'
+const doc=new Document({sections:[{children:[new Paragraph('订单 0007')]}]})
+await writeFile('order.docx',await Packer.toBuffer(doc))
+@python-openxml/python-docx|Python|python-docx==1.2.0|Document · add_heading · save|生成 order.docx，可查看订单标题和数量。|安装名为 python-docx，代码导入名为 docx。
+from docx import Document
+doc = Document()
+doc.add_heading("订单 0007", 1)
+doc.add_paragraph("数量 3")
+doc.save("order.docx")
+@VolodymyrBaydalka/docxjs|Web|docx-preview|renderAsync|在网页中显示示例 Word 文档。|准备 public/order.docx，复杂分页应与原件交叉核对。先用自有文件。
+import {renderAsync} from 'docx-preview'
+const res=await fetch('/order.docx')
+if(!res.ok)throw Error('没有找到样例文件')
+await renderAsync(await res.blob(),document.querySelector('#app'))
+@gotenberg/gotenberg|Shell|!docker run --rm -p 127.0.0.1:3000:3000 gotenberg/gotenberg:9|POST /forms/libreoffice/convert|生成 preview.pdf。|在测试目录放入 order.docx。独立转换服务应限制文件大小、网络和处理时间。
+curl -fsS -F 'files=@order.docx' http://127.0.0.1:3000/forms/libreoffice/convert -o preview.pdf
+@gitbrent/PptxGenJS|Node|pptxgenjs@4.0.1|addSlide · addText · writeFile|生成含标题的 weekly.pptx。|演示使用默认页面尺寸，实际排版应预留长文本空间。
+import PptxGenJS from 'pptxgenjs'
+const slides=new PptxGenJS()
+slides.addSlide().addText('本周交付 7 项',{x:1,y:1,w:6,h:1})
+await slides.writeFile({fileName:'weekly.pptx'})
+@scanny/python-pptx|Python|python-pptx==1.0.2|Presentation · slides.add_slide|生成单页 weekly.pptx。|使用默认模板中的标题页布局，换用自定义模板时先核对占位符。
+from pptx import Presentation
+deck = Presentation()
+slide = deck.slides.add_slide(deck.slide_layouts[0])
+slide.shapes.title.text = "本周交付"
+deck.save("weekly.pptx")
+@szimek/signature_pad|Web|signature_pad@5.1.9|SignaturePad · isEmpty · toDataURL|可以手写，松笔后输出是否为空。|这里只采集笔迹。处理高分屏与旋转，签署身份和文件版本另行记录。
+import SignaturePad from 'signature_pad'
+const canvas=document.createElement('canvas')
+canvas.width=320
+canvas.height=150
+canvas.style.border='1px solid'
+document.querySelector('#app').append(canvas)
+const pad=new SignaturePad(canvas)
+pad.addEventListener('endStroke',()=>console.log(pad.isEmpty()))
+@neighborhood999/vue-signature-pad|Vue|vue-signature-pad@3|VueSignaturePad · saveSignature|画布可书写，点击检查显示是否为空。|使用 Vue 3 对应的插件版本，导出前检查空白签名。
+<script setup>
+import {ref} from 'vue'
+import {VueSignaturePad} from 'vue-signature-pad'
+const pad=ref(null)
+function check(){ console.log(pad.value.saveSignature().isEmpty) }
+</script>
+<template><VueSignaturePad ref="pad" width="300px" height="140px"/><button @click="check">检查</button></template>
+@documenso/documenso|Shell|按 README 的 Docker Compose 部署指南启动本地测试实例与数据库，应用端口映射至 127.0.0.1:3000。|Web 入口 · 文档 · 签署人|得到首页响应码，随后在测试界面新建文档并添加两名模拟签署人。|只检查页面可达性。邮件需配置本地测试收件箱，另核对所选版本开放的 API。
+curl -sS -o /dev/null -w '%{http_code}\n' http://127.0.0.1:3000/
+@docusealco/docuseal|Shell|!docker run --rm -p 127.0.0.1:3000:3000 docuseal/docuseal|Web 入口 · 模板 · 提交记录|返回安装页或页面重定向状态。用样例 PDF 在本地配置一个签名字段。|临时实例不保留文件，只验证网页入口。使用 API、嵌入和邮件前确认版本要求。
+curl -sS -o /dev/null -w '%{http_code}\n' http://127.0.0.1:3000/
+@receiptline/receiptline|Node|receiptline@4.0.4|transform · cpl|生成 receipt.svg，可用浏览器核对小票。|先做虚拟打印预览，真实设备的纸宽、字符集和指令集另测。
+import receipt from 'receiptline'
+import {writeFile} from 'node:fs/promises'
+const svg=receipt.transform('Order 7\nTea | 2.00',{cpl:32,encoding:'multilingual'})
+await writeFile('receipt.svg',svg)
+@python-escpos/python-escpos|Python|python-escpos==3.1|Dummy · text · output|输出 True，虚拟打印机收到字节。|示例不会连接真实设备，接入实体打印机前先核对编码和纸宽。
+from escpos.printer import Dummy
+printer = Dummy()
+printer.text("Order 0007\n")
+print(len(printer.output) > 0)
+@lindell/JsBarcode|Web|jsbarcode@3.12.3|JsBarcode · CODE128|出现条码和文本 0007。|编号保持字符串，不要先转整数。
+import JsBarcode from 'jsbarcode'
+const svg=document.createElementNS('http://www.w3.org/2000/svg','svg')
+document.querySelector('#app').append(svg)
+JsBarcode(svg,'0007',{format:'CODE128',height:54})
+@metafloor/bwip-js|Node|bwip-js@4.11.4|toBuffer · bcid|生成 barcode.png，条码对应 0007。|用目标打印分辨率核对留白、倍率和扫码效果。
+import bwip from 'bwip-js'
+import {writeFile} from 'node:fs/promises'
+const png=await bwip.toBuffer({bcid:'code128',text:'0007',scale:3,includetext:true})
+await writeFile('barcode.png',png)
+@soldair/node-qrcode|Node|qrcode@1.5.4|toFile|生成 qr.png，扫码得到 WO-0007。|二维码只放模拟编号，真实链接应在访问时重新校验权限。
+import QRCode from 'qrcode'
+await QRCode.toFile('qr.png','WO-0007',{margin:4,width:240})
+@nayuki/QR-Code-generator|Python|qrcodegen==1.8.0|QrCode.encode_text · get_size|输出二维码的边长模块数，例如 21。|该包生成编码矩阵，输出图片时需另外绘制并保留静区。
+from qrcodegen import QrCode
+qr = QrCode.encode_text("WO-0007", QrCode.Ecc.MEDIUM)
+print(qr.get_size())
+@zxing-js/browser|Web|@zxing/browser @zxing/library|BrowserMultiFormatReader · decodeFromImageUrl|控制台显示条码内容。|准备 public/barcode.png。先用图片测试，再处理相机权限和重复扫描。
+import {BrowserMultiFormatReader} from '@zxing/browser'
+const reader=new BrowserMultiFormatReader()
+console.log((await reader.decodeFromImageUrl('/barcode.png')).getText())
+@nimiq/qr-scanner|Web|qr-scanner|QrScanner.scanImage|输出二维码内容 WO-0007。|准备 public/qr.png，打包时保留 Worker 文件。
+import QrScanner from 'qr-scanner'
+const result=await QrScanner.scanImage('/qr.png',{returnDetailedScanResult:true})
+console.log(result.data)
+@zxing-cpp/zxing-cpp|Python|zxing-cpp==3.2.2 pillow==13.0.0|read_barcodes|打印识别出的编码列表。|使用官方 Python 绑定访问原生识别器。测试目录中放 qr.png。
+from PIL import Image
+import zxingcpp
+print([x.text for x in zxingcpp.read_barcodes(Image.open("qr.png"))])
+@PaddlePaddle/PaddleOCR|Python|paddleocr|PaddleOCR · predict|输出每页识别文本及置信信息。|先按 Paddle 官方兼容表安装 CPU 版 paddlepaddle，准备 sample.png 并预留模型下载空间。仅用模拟票据。
+from paddleocr import PaddleOCR
+ocr = PaddleOCR(lang="ch")
+for page in ocr.predict("sample.png"):
+    page.print()
+@naptha/tesseract.js|Web|tesseract.js|createWorker · recognize · terminate|输出样图上的英文。|准备 public/sample.png；默认可能下载语言与引擎文件，离线部署需配置本地资源路径。
+import {createWorker} from 'tesseract.js'
+const worker=await createWorker('eng')
+try { console.log((await worker.recognize('/sample.png')).data.text) }
+finally { await worker.terminate() }
+@tesseract-ocr/tesseract|Shell|按官方安装页安装 Tesseract 与英文语言包，在当前目录放 sample.png。|tesseract · stdout · -l|输出图片中提取的英文文本。|中文资料需另装 chi_sim 模型。结果应允许人工改正。
+tesseract sample.png stdout -l eng
+@fengyuanchen/cropperjs|Web|cropperjs@2|Cropper · getCropperSelection|页面出现裁切区域。|准备 public/sample.png。v2 的元素接口与 v1 不同，导出时核对旋转方向。
+import Cropper from 'cropperjs'
+const image=new Image()
+image.src='/sample.png'
+await image.decode()
+const cropper=new Cropper(image,{container:document.querySelector('#app')})
+console.log(cropper.getCropperSelection())
+@ValentinH/react-easy-crop|React|react-easy-crop@6.2.5|Cropper · onCropComplete|拖动照片后输出选区像素坐标。|准备 public/sample.png。坐标用于后续裁切，回调本身不写入图片。
+import {useState} from 'react'
+import Cropper from 'react-easy-crop'
+export default function App(){
+  const [crop,set]=useState({x:0,y:0})
+  return <div style={{position:'relative',height:320}}>
+    <Cropper image="/sample.png" crop={crop} zoom={1}
+      onCropChange={set} onCropComplete={(_,pixels)=>console.log(pixels)}/>
+  </div>
+}
+@dexie/Dexie.js|Web|dexie|version · stores · put · get|输出本地草稿 WO-7。|使用独立测试源。数据库按浏览器和站点隔离，不能替代服务器备份。
+import Dexie from 'dexie'
+const db=new Dexie('radar-demo')
+db.version(1).stores({drafts:'id'})
+await db.drafts.put({id:'WO-7'})
+console.log((await db.drafts.get('WO-7')).id)
+@apache/pouchdb|Web|pouchdb-browser|post · get|返回带修订号的草稿。|示例创建唯一记录。修改同一文档需带原修订号，跨端同步要处理冲突。
+import PouchDB from 'pouchdb-browser'
+const db=new PouchDB('radar-demo-docs')
+const saved=await db.post({title:'巡检'})
+console.log(await db.get(saved.id))
+@Leaflet/Leaflet|Web|leaflet@1.9.4|map · setView · circleMarker|页面中心显示一个模拟站点圆点。|示例不请求地图瓦片，底图留空。上线前单独核对瓦片来源和坐标系。
+import L from 'leaflet'
+import 'leaflet/dist/leaflet.css'
+const map=L.map('app').setView([31.23,121.47],12)
+L.circleMarker([31.23,121.47]).addTo(map).bindPopup('站点 A')
+@maplibre/maplibre-gl-js|Web|maplibre-gl|Map · Marker|空白样式上出现一个标记。|需 WebGL，坐标顺序为经度、纬度。示例不依赖付费底图。
+import {Map,Marker} from 'maplibre-gl'
+import 'maplibre-gl/dist/maplibre-gl.css'
+const map=new Map({container:'app',style:{version:8,sources:{},layers:[]},
+  center:[121.47,31.23],zoom:11})
+new Marker().setLngLat([121.47,31.23]).addTo(map)
+@openlayers/openlayers|Web|ol@10.11.0|Map · View · fromLonLat|控制台打印转换后的平面坐标，地图区显示缩放控件。|示例不加载外部图层，核对业务坐标系后再接实际地图。
+import Map from 'ol/Map.js'
+import View from 'ol/View.js'
+import {fromLonLat} from 'ol/proj.js'
+import 'ol/ol.css'
+const view=new View({center:fromLonLat([121.47,31.23]),zoom:11})
+new Map({target:'app',layers:[],view})
+console.log(view.getCenter())
+@Turfjs/turf|Node|@turf/helpers@7.5.1 @turf/boolean-point-in-polygon@7.5.1|polygon · booleanPointInPolygon|输出 true，测试点位于区域内。|闭合多边形首尾点必须相同，边界策略应另测。
+import {polygon} from '@turf/helpers'
+import inside from '@turf/boolean-point-in-polygon'
+const area=polygon([[[0,0],[2,0],[2,2],[0,2],[0,0]]])
+console.log(inside([1,1],area))
+@locationtech/jts|Java|org.locationtech.jts:jts-core|WKTReader · covers|输出 true，边界点包含在区域内。|放在可抛异常的服务方法内。先统一坐标系与单位。
+var reader = new org.locationtech.jts.io.WKTReader();
+var area = reader.read("POLYGON ((0 0,2 0,2 2,0 2,0 0))");
+System.out.println(area.covers(reader.read("POINT (0 1)")));
+@Project-OSRM/osrm-backend|Shell|按官方 README 准备柏林路网，完成 extract、partition 和 customize，启动本机 osrm-routed 的 5000 端口。|GET /route/v1/driving|可达时返回 code 为 Ok 及距离、时长。|经度在前，服务必须已加载覆盖样例坐标的路网。路网许可与更新需独立管理。
+curl -fsS 'http://127.0.0.1:5000/route/v1/driving/13.38886,52.51704;13.39763,52.52941?overview=false'
+@graphhopper/graphhopper|Shell|根据 README 的本地快速入门用柏林 PBF 和示例配置启动 Java 路由服务。|GET /route|返回 paths 数组及距离。|point 的顺序是纬度、经度。需在本地配置 car 路由模式。
+curl -fsS 'http://127.0.0.1:8989/route?point=52.51704,13.38886&point=52.52941,13.39763&profile=car'
+@CesiumGS/cesium|Web|cesium|Cartesian3.fromDegrees|输出地心坐标的三个分量。|示例仅验证坐标转换。三维场景另配静态资源和有授权的地形服务。
+import {Cartesian3} from 'cesium'
+console.log(Cartesian3.fromDegrees(121.47,31.23,10))
+@visgl/deck.gl|Web|@deck.gl/core @deck.gl/layers|Deck · ScatterplotLayer|显示一个蓝色站点。|需要 WebGL 运行环境，不接入外部瓦片。position 数组使用经纬度顺序。
+import {Deck} from '@deck.gl/core'
+import {ScatterplotLayer} from '@deck.gl/layers'
+new Deck({parent:document.querySelector('#app'),
+  initialViewState:{longitude:121.47,latitude:31.23,zoom:11},
+  layers:[new ScatterplotLayer({id:'sites',data:[[121.47,31.23]],
+    getPosition:p=>p,getRadius:150,getFillColor:[30,90,220]})]})
+@ThatOpen/engine_components|Web|@thatopen/components @thatopen/fragments three web-ifc|Components · Worlds · create|创建空的场景对象，控制台显示 world。|示例只验证组件容器，实际显示 IFC 还需配置渲染器、相机和 WASM 文件。
+import * as OBC from '@thatopen/components'
+const components=new OBC.Components()
+const world=components.get(OBC.Worlds).create()
+console.log(world)
+@xeokit/xeokit-sdk|Web|@xeokit/xeokit-sdk|Viewer · XKTLoaderPlugin.load|加载完成后输出模型 ID。|在 public 放自有 sample.xkt，浏览器需支持 WebGL。检查模型转换版本。
+import {Viewer,XKTLoaderPlugin} from '@xeokit/xeokit-sdk'
+document.querySelector('#app').innerHTML='<canvas id="bim" width="600" height="400"></canvas>'
+const viewer=new Viewer({canvasId:'bim'})
+const model=new XKTLoaderPlugin(viewer).load({id:'floor',src:'/sample.xkt'})
+model.on('loaded',()=>console.log(model.id))
+@apache/echarts|Web|echarts@5.6.0|init · setOption|两列分别显示 12 和 18。|先设置容器尺寸。组件卸载时调用 dispose，布局变化后调用 resize。
+import * as echarts from 'echarts'
+const chart=echarts.init(document.querySelector('#app'))
+chart.setOption({xAxis:{type:'category',data:['A','B']},
+  yAxis:{type:'value'},series:[{type:'bar',data:[12,18]}]})
+@chartjs/Chart.js|Web|chart.js@4.6.3|Chart · destroy|显示两天的订单量折线。|重用画布前销毁旧图表，缺失值要与零值分开。
+import Chart from 'chart.js/auto'
+const canvas=document.createElement('canvas')
+document.querySelector('#app').append(canvas)
+new Chart(canvas,{type:'line',data:{labels:['Mon','Tue'],datasets:[{label:'Orders',data:[7,12]}]}})
+@antvis/G2|Web|@antv/g2@5|Chart · interval · encode|展示一条数量为 12 的柱形。|用字段名绑定数据，更新数据时保持字段类型一致。
+import {Chart} from '@antv/g2'
+const chart=new Chart({container:'app',height:300})
+chart.interval().data([{team:'A',count:12}]).encode('x','team').encode('y','count')
+await chart.render()
+@gridstack/gridstack.js|Web|gridstack@14.1.1|init · addWidget · save|页面中的指标卡可以拖动。|示例使用文本。持久化仅保存业务 ID 和布局，内容由应用重新渲染。
+import {GridStack} from 'gridstack'
+import 'gridstack/dist/gridstack.min.css'
+const root=document.querySelector('#app')
+root.classList.add('grid-stack')
+const grid=GridStack.init({},root)
+grid.addWidget({id:'sales',w:4,h:2,content:'Sales'})
+@react-grid-layout/react-grid-layout|React|react-grid-layout@1 react-resizable|GridLayout · layout|显示可拖动和缩放的销售卡片。|示例采用 v1 的固定宽度接口，v3 使用新版布局和宽度设置。
+import GridLayout from 'react-grid-layout'
+import 'react-grid-layout/css/styles.css'
+import 'react-resizable/css/styles.css'
+export default function App(){
+  return <GridLayout width={800} cols={12} layout={[{i:'a',x:0,y:0,w:4,h:2}]}>
+    <div key="a">销售</div></GridLayout>
+}
+@apache/superset|Shell|按官方 Docker Compose 快速入门初始化本地测试环境和示例数据，确认 8088 端口。|GET /health|服务就绪时返回 OK。|健康检查不验证看板授权。另以两个模拟角色查看同一数据集。
+curl -fsS http://127.0.0.1:8088/health
+@metabase/metabase|Shell|!docker run --rm -p 127.0.0.1:3000:3000 metabase/metabase|GET /api/health|初始化完成后返回含 status 的 JSON。|临时实例只用示例数据。持久化、嵌入方式和功能授权应分别核对。
+curl -fsS http://127.0.0.1:3000/api/health
+@duckdb/duckdb-wasm|Web|@duckdb/duckdb-wasm|AsyncDuckDB · instantiate · query|控制台显示合计 5。|使用 Vite 的本地资源导入方式，需能加载 WASM 和 Worker。大文件应评估浏览器内存。
+import * as duckdb from '@duckdb/duckdb-wasm'
+import wasm from '@duckdb/duckdb-wasm/dist/duckdb-mvp.wasm?url'
+import worker from '@duckdb/duckdb-wasm/dist/duckdb-browser-mvp.worker.js?url'
+const db=new duckdb.AsyncDuckDB(new duckdb.ConsoleLogger(),new Worker(worker))
+await db.instantiate(wasm)
+const conn=await db.connect()
+console.log((await conn.query('select 2+3 as total')).toString())
+await conn.close()
+await db.terminate()
+@perspective-dev/perspective|Python|perspective-python|Server · new_local_client · view|输出分组合计，A 组数量为 5。|用支持相应 wheel 的 Python 环境，长期运行时及时释放视图。
+import perspective
+server = perspective.Server()
+client = server.new_local_client()
+table = client.table([{"team": "A", "n": 2}, {"team": "A", "n": 3}])
+view = table.view(group_by=["team"], columns=["n"])
+print(view.to_records())
+@MikeMcl/decimal.js|Node|decimal.js@10.6.0|Decimal · plus · toFixed|输出 0.30。|以字符串输入金额，明确小数位与舍入时点。
+import Decimal from 'decimal.js'
+console.log(new Decimal('0.10').plus('0.20').toFixed(2))
+@dinerojs/dinero.js|Node|dinero.js@1.9.1|Dinero · allocate · getAmount|分摊为 3334、3333、3333 分。|使用 v1 对象接口。v2 为不同的函数式接口，不能混用。
+import Dinero from 'dinero.js'
+const sum=Dinero({amount:10000,currency:'CNY'})
+console.log(sum.allocate([1,1,1]).map(x=>x.getAmount()))
+@date-fns/date-fns|Node|date-fns@4.4.0|differenceInCalendarDays|输出 2，跨月共两晚。|在同一业务时区比较日期，不以毫秒除以一天代替自然日计算。
+import {differenceInCalendarDays} from 'date-fns'
+console.log(differenceInCalendarDays(new Date(2026,1,2),new Date(2026,0,31)))
+@iamkun/dayjs|Node|dayjs@1.11.23|utc · tz · format|输出上海时间 2026-01-02 00:30。|先注册 UTC 再注册时区插件，输入时间带明确偏移。
+import dayjs from 'dayjs'
+import utc from 'dayjs/plugin/utc.js'
+import timezone from 'dayjs/plugin/timezone.js'
+dayjs.extend(utc)
+dayjs.extend(timezone)
+console.log(dayjs.utc('2026-01-01T16:30Z').tz('Asia/Shanghai').format('YYYY-MM-DD HH:mm'))
+@ueberdosis/tiptap|Web|@tiptap/core@3.35.3 @tiptap/starter-kit@3.35.3 @tiptap/pm@3.35.3|Editor · getJSON|出现可编辑的交接记录和初始文档结构。|保存结构化内容，并限制允许的节点与链接。
+import {Editor} from '@tiptap/core'
+import StarterKit from '@tiptap/starter-kit'
+const editor=new Editor({element:document.querySelector('#app'),extensions:[StarterKit],content:'<p>交接记录</p>'})
+console.log(editor.getJSON())
+@ianstormtaylor/slate|React|slate slate-react slate-dom|createEditor · Slate · Editable|页面显示可编辑文本。|示例使用基础节点，编辑器实例需跨渲染复用。
+import {useState} from 'react'
+import {createEditor} from 'slate'
+import {Slate,Editable,withReact} from 'slate-react'
+export default function App(){
+  const [editor]=useState(()=>withReact(createEditor()))
+  return <Slate editor={editor} initialValue={[{children:[{text:'交接记录'}]}]}><Editable/></Slate>
+}
+@codex-team/editor.js|Web|@editorjs/editorjs|EditorJS · isReady · save|控制台打印包含段落的 blocks 数组。|按允许列表注册工具，渲染保存的内容时核查 HTML。
+import EditorJS from '@editorjs/editorjs'
+const editor=new EditorJS({holder:'app',data:{blocks:[{type:'paragraph',data:{text:'巡检记录'}}]}})
+await editor.isReady
+console.log((await editor.save()).blocks)
+@yjs/yjs|Node|yjs@13.6.33|Doc · encodeStateAsUpdate · applyUpdate|副本输出一个 A，重复应用不新增文本。|只演示内存同步，实际协作还需传输、授权和存储。
+import * as Y from 'yjs'
+const a=new Y.Doc(), b=new Y.Doc()
+a.getText('note').insert(0,'A')
+const patch=Y.encodeStateAsUpdate(a)
+Y.applyUpdate(b,patch)
+Y.applyUpdate(b,patch)
+console.log(b.getText('note').toString())
+@automerge/automerge|Node|@automerge/automerge@3.6.0|from · change · merge|合并后两个字段均为 1。|同一字段并发修改要另设冲突处理策略。使用支持 WASM 的环境。
+import * as A from '@automerge/automerge'
+const start=A.from({x:0,y:0})
+const left=A.change(A.clone(start),d=>{d.x=1})
+const right=A.change(A.clone(start),d=>{d.y=1})
+console.log(A.merge(left,right))
+@transloadit/uppy|Web|@uppy/core@6.4.0|Uppy · addFile · getFiles|本地队列显示 1 个模拟文件，不发生上传。|上传前先校验类型和大小，实际传输需另接上传插件与后端。
+import Uppy from '@uppy/core'
+const queue=new Uppy()
+queue.addFile({name:'demo.txt',type:'text/plain',data:new Blob(['demo'])})
+console.log(queue.getFiles().length)
+@pqina/filepond|Web|filepond@4.32.16|create · getFiles|出现附件选择区，可加入两个本地文件。|示例固定 v4，未配置服务器时文件只在浏览器内。不要将加入队列当作上传成功。
+import {create} from 'filepond'
+import 'filepond/dist/filepond.min.css'
+const input=document.createElement('input')
+input.type='file'
+document.querySelector('#app').append(input)
+create(input,{allowMultiple:true,maxFiles:2})
+@tus/tus-js-client|Web|tus-js-client|Upload · start · onSuccess|本地 tus 服务返回模拟文件地址。|先启动同组 tusd 示例并允许测试页来源。断线后应查找上次上传记录再续传。
+import {Upload} from 'tus-js-client'
+const upload=new Upload(new Blob(['demo']),{
+  endpoint:'http://127.0.0.1:1080/files/',
+  onSuccess:()=>console.log(upload.url),onError:console.error
+})
+upload.start()
+@tus/tusd|Shell|!go install github.com/tus/tusd/v2/cmd/tusd@latest|POST /files/ · Upload-Length|创建空的上传会话，响应 201 和 Location。|在独立临时目录运行。先启动服务，再从另一终端执行请求。不要将演示服务直接对外开放。
+"$(go env GOPATH)/bin/tusd" -host 127.0.0.1 -port 1080
+# 在另一终端执行
+curl -i -X POST -H 'Tus-Resumable: 1.0.0' -H 'Upload-Length: 4' http://127.0.0.1:1080/files/
+@surveyjs/survey-library|Web|survey-core@3.4.0|Model · setValue · data|打印已填写的评分 5。|这里只测试问卷数据模型。显示问卷需选对应框架的渲染包。
+import {Model} from 'survey-core'
+const survey=new Model({elements:[{type:'rating',name:'score'}]})
+survey.setValue('score',5)
+console.log(survey.data.score)
+@LimeSurvey/LimeSurvey|Shell|按上游安装指南在 PHP 测试站点完成安装，配置本机 8080 端口，准备一份模拟问卷。|Web 入口 · 问卷预览|得到页面或跳转响应后，用测试账号预览问卷并检查跳题。|只探测网页，不代表答卷已成功提交。匿名与实名问卷应分开测试。
+curl -sS -o /dev/null -w '%{http_code}\n' http://127.0.0.1:8080/
+@bigbluebutton/bigbluebutton|Shell|在已获授权的测试服务器按官方安装文档部署，配置 HTTPS、域名和媒体端口。|GET /bigbluebutton/api|返回包含版本信息的 XML。|变量只填自己的测试站点根地址。接口可达后还需验证老师和学生的媒体权限。
+curl -fsS "${BBB_ORIGIN:?请先设置测试站点地址}/bigbluebutton/api"
+@jitsi/jitsi-meet|Shell|按官方自托管文档搭建带 HTTPS 的测试实例，配置独立会议室和主持人。|external_api.js · JitsiMeetExternalAPI|确认测试站点提供嵌入脚本。|使用自己的实例，不使用公共会议服务。此检查不会打开摄像头或加入会议。
+curl -fsSI "${MEET_ORIGIN:?请先设置测试站点地址}/external_api.js"
+@meilisearch/meilisearch|Shell|!docker run --rm -p 127.0.0.1:7700:7700 getmeili/meilisearch|GET /health|返回 status 为 available 的 JSON。|仅用于本机临时试跑。建立测试索引后再验证权限与同步延迟。
+curl -fsS http://127.0.0.1:7700/health
+@typesense/typesense|Shell|!docker run --rm -p 127.0.0.1:8108:8108 typesense/typesense:29.0 --data-dir=/tmp --api-key="${TYPESENSE_KEY:?请设置临时测试密钥}"|GET /health|返回 ok 为 true 的 JSON。|测试密钥仅在本地环境设置，不要复制生产密钥。此接口只检查就绪状态。
+curl -fsS http://127.0.0.1:8108/health
+@krisk/Fuse|Node|fuse.js@7.5.0|Fuse · search|第一条命中记录是 WO-7。|仅把用户有权查看的数据送入本地索引。
+import Fuse from 'fuse.js'
+const index=new Fuse([{id:'WO-7',title:'设备巡检'}],{keys:['title']})
+console.log(index.search('巡检')[0].item.id)
+@nextapps-de/flexsearch|Node|flexsearch@0.8.212|Index · add · search|命中编号 7。|先用英文做接口检查，中文检索还要独立验证分词效果。
+import {Index} from 'flexsearch'
+const index=new Index()
+index.add(7,'warehouse order')
+console.log(index.search('warehouse'))
+@apache/casbin|Go|github.com/casbin/casbin/v3|NewEnforcer · Enforce|若示例策略允许 alice 读取 data1，输出 true。|将上游 examples 的 basic_model.conf 与 basic_policy.csv 放入测试目录。实际拒绝用例应覆盖列表和导出。
+package main
+import (
+  "fmt"
+  "github.com/casbin/casbin/v3"
+)
+func main() {
+  e, err := casbin.NewEnforcer("basic_model.conf", "basic_policy.csv")
+  if err != nil { panic(err) }
+  fmt.Println(e.Enforce("alice", "data1", "read"))
+}
+@openfga/openfga|Shell|!docker run --rm -p 127.0.0.1:8080:8080 openfga/openfga run|GET /stores|返回包含 stores 的 JSON，初始列表可以为空。|仅用于本地临时模型验证。后续要建立模型和关系数据，再验证具体权限判断。
+curl -fsS http://127.0.0.1:8080/stores
+@keycloak/keycloak|Shell|!docker run --rm -p 127.0.0.1:8080:8080 quay.io/keycloak/keycloak start-dev|OpenID Connect discovery|返回 issuer、授权端点与令牌端点。|开发模式只在本机使用，业务接入另建测试域，勿使用管理域承载业务用户。
+curl -fsS http://127.0.0.1:8080/realms/master/.well-known/openid-configuration
+@authelia/authelia|Shell|按官方 Compose 文档配置隔离的本地测试站与反向代理，认证服务仅绑定回环 9091 端口。|GET /api/health|本机服务健康时请求成功。|健康检查不验证登录策略，另测注销、停用和会话过期。
+curl -fsS http://127.0.0.1:9091/api/health
+@novuhq/novu|Shell|按官方自托管指南启动社区版本地开发栈，确认 API 在 3000 端口。|GET /v1/health-check|服务就绪后返回成功状态。|测试阶段使用站内消息或模拟通道，不向真实联系人发送信息。
+curl -fsS http://127.0.0.1:3000/v1/health-check
+@caronc/apprise|Python|apprise==2.4.0|Apprise · add|输出 True 表示本地通道 URL 可解析，不发送通知。|先验证通道格式，真实发送需单独授权和去重。
+from apprise import Apprise
+client = Apprise()
+print(client.add("json://127.0.0.1:9000/notify"))
+@socketio/socket.io|Node|socket.io@4.8.4 socket.io-client@4.8.4|Server · connection · emit|终端显示 WO-7，随后关闭模拟连接。|示例仅在本机随机端口回环。生产频道需要用户鉴权和断线补偿。
+import {Server} from 'socket.io'
+import {io} from 'socket.io-client'
+import {createServer} from 'node:http'
+const http=createServer()
+const hub=new Server(http)
+hub.on('connection',s=>s.emit('order','WO-7'))
+http.listen(0,'127.0.0.1',()=>{
+  const client=io('http://127.0.0.1:'+http.address().port)
+  client.on('order',id=>{console.log(id);client.close();hub.close()})
+})
+@centrifugal/centrifugo|Shell|按 README 生成本地测试配置，并以仅绑定本机的方式在 8000 端口运行 Centrifugo，启用健康检查。|GET /health|健康检查返回成功状态。|这一步不订阅业务频道。上线前验证每个频道的授权与事件补发。
+curl -fsS http://127.0.0.1:8000/health
+@mqttjs/MQTT.js|Node|mqtt|connect · subscribe · message|收到本机测试主题的模拟字符串。|先启动 Mosquitto。本示例只订阅本地模拟主题，收到消息后退出。
+import mqtt from 'mqtt'
+const client=mqtt.connect('mqtt://127.0.0.1:1883')
+client.on('connect',()=>client.subscribe('demo/status'))
+client.on('message',(_,data)=>{console.log(data.toString());client.end()})
+@eclipse-mosquitto/mosquitto|Shell|安装 Mosquitto 及命令行客户端，按默认本机模式启动测试 broker。|mosquitto_sub · mosquitto_pub|订阅终端输出 ready。|先订阅再发布。只在本机测试主题演练，不连接现场设备。
+mosquitto_sub -h 127.0.0.1 -t demo/status -C 1
+# 在另一终端执行
+mosquitto_pub -h 127.0.0.1 -t demo/status -m ready
+@node-opcua/node-opcua|Node|node-opcua|Variant · DataType|输出 23.5，确认为浮点类型的模拟值。|只构建内存数据，不连接设备。生产数据应同时保留质量状态与时间戳。
+import opcua from 'node-opcua'
+const value=new opcua.Variant({dataType:opcua.DataType.Double,value:23.5})
+console.log(value.value)
+@open62541/open62541|C|按上游文档编译安装 open62541 开发库，确保 pkg-config 能定位库文件。|UA_Variant_init · UA_Variant_setScalarCopy|本地数据对象打印 23.5。|仅使用模拟标量，不读写真实控制器。
+#include <open62541/types.h>
+#include <stdio.h>
+int main(void) {
+  UA_Variant v;
+  UA_Variant_init(&v);
+  UA_Double n = 23.5;
+  if (UA_Variant_setScalarCopy(&v,&n,&UA_TYPES[UA_TYPES_DOUBLE]) != 0) return 1;
+  printf("%.1f\n",*(UA_Double*)v.data);
+  UA_Variant_clear(&v);
+  return 0;
+}
+@pymodbus-dev/pymodbus|Python|pymodbus==3.16.3|ModbusTcpClient.convert_from_registers|两个模拟寄存器按高字在前解码，输出 65538。|只转换本地数组。字节序、倍率和单位需与输入约定一致。
+from pymodbus.client import ModbusTcpClient
+value = ModbusTcpClient.convert_from_registers(
+    [1, 2], data_type=ModbusTcpClient.DATATYPE.UINT32)
+print(value)
+@stephane/libmodbus|C|安装 libmodbus 开发包与 pkg-config。|MODBUS_GET_INT32_FROM_INT16|输出 65538。|只使用模拟寄存器数组。
+#include <modbus.h>
+#include <stdio.h>
+int main(void) {
+  uint16_t regs[2] = {1,2};
+  printf("%d\n", (int)MODBUS_GET_INT32_FROM_INT16(regs,0));
+  return 0;
+}
+@hapifhir/hapi-fhir|Java|ca.uhn.hapi.fhir:hapi-fhir-structures-r4|FhirContext · newJsonParser|打印含 Patient 和 demo-7 的 JSON。|只处理虚构标识，明确版本为 FHIR R4，不要混用 R5 类型。
+var ctx = ca.uhn.fhir.context.FhirContext.forR4();
+var patient = new org.hl7.fhir.r4.model.Patient();
+patient.setId("demo-7");
+System.out.println(ctx.newJsonParser().encodeResourceToString(patient));
+@FirelyTeam/firely-net-sdk|.NET|Hl7.Fhir.R4|Patient · Id|打印虚构编号 demo-7。|项目统一采用 R4 资源模型，接口交互前另做结构和引用校验。
+using Hl7.Fhir.Model;
+var patient = new Patient { Id = "demo-7" };
+System.Console.WriteLine(patient.Id);
+@OHIF/Viewers|Shell|按上游本地开发指南启动查看器，将数据源配置为本机模拟 DICOM 服务，并确认前端端口为 3000。|Web 入口 · 数据源配置|得到前端页面响应，之后用模拟数据手动核对序列切换。|只验证界面可达，不使用真实人员信息，不评价影像内容。
+curl -sS -o /dev/null -w '%{http_code}\n' http://127.0.0.1:3000/
+@cornerstonejs/cornerstone3D|Web|@cornerstonejs/core|init · RenderingEngine|控制台显示 demo 视窗引擎标识。|仅初始化渲染器，不加载影像。真实浏览需要另配图像加载器及视口。
+import {init,RenderingEngine} from '@cornerstonejs/core'
+await init()
+const engine=new RenderingEngine('demo')
+console.log(engine.id)
+engine.destroy()
+@taskforcesh/bullmq|Node|bullmq|Queue · add · close|在测试 Redis 写入一条编号固定的导出任务。|先启用独立的本地 Redis。示例只入队，不启动处理器，也不执行实际导出。
+import {Queue} from 'bullmq'
+const queue=new Queue('radar-demo',{connection:{host:'127.0.0.1',port:6379}})
+try { console.log((await queue.add('export',{n:7},{jobId:'demo-7'})).id) }
+finally { await queue.close() }
+@celery/celery|Python|celery==5.7.0|task · apply · get|在本进程输出 6，无需消息中间件。|同步调用只检验任务本身，分布式执行另配 broker 和 worker。
+from celery import Celery
+app = Celery("demo", broker="memory://")
+
+@app.task
+def total(n):
+    return n * 2
+
+print(total.apply(args=(3,)).get())
+@quartz-scheduler/quartz|Java|org.quartz-scheduler:quartz|CronExpression · getNextValidTimeAfter|输出下一次上海时间上午九点对应的时刻。|只计算触发时间，不注册任务。显示时注意 JVM 的默认时区。
+var cron = new org.quartz.CronExpression("0 0 9 * * ?");
+cron.setTimeZone(java.util.TimeZone.getTimeZone("Asia/Shanghai"));
+System.out.println(cron.getNextValidTimeAfter(new java.util.Date()));
+@node-schedule/node-schedule|Node|node-schedule@2.1.2|scheduleJob|约一秒后输出 ready 并退出。|进程停止会丢失内存任务。需要可靠补跑时另设持久队列。
+import schedule from 'node-schedule'
+schedule.scheduleJob(new Date(Date.now()+1000),()=>console.log('ready'))
+@swagger-api/swagger-ui|Web|swagger-ui-dist|SwaggerUIBundle|页面显示名为 Orders 的空接口文档。|示例使用内联规范并关闭在线校验和提交功能，不发送业务请求。
+import SwaggerUIBundle from 'swagger-ui-dist/swagger-ui-bundle.js'
+import 'swagger-ui-dist/swagger-ui.css'
+SwaggerUIBundle({dom_id:'#app',validatorUrl:null,supportedSubmitMethods:[],
+  spec:{openapi:'3.0.3',info:{title:'Orders',version:'1'},paths:{}}})
+@Redocly/redoc|React|redoc styled-components|RedocStandalone|显示 Orders 文档。|内联规范仅作预览。真实接口示例要移除密钥和用户数据。
+import {RedocStandalone} from 'redoc'
+const spec={openapi:'3.0.3',info:{title:'Orders',version:'1'},paths:{}}
+export default function App(){return <RedocStandalone spec={spec}/>}
+@node-red/node-red|Shell|!npm install node-red|Node-RED 编辑器 · Inject · Debug|本机编辑器可打开，连接 Inject 与 Debug 后可查看测试消息。|使用独立目录和本机回环监听，不连接真实业务接口。
+printf "module.exports={uiHost:'127.0.0.1',uiPort:1880};\n" > demo-settings.cjs
+npx node-red --userDir "$PWD/demo-data" --settings "$PWD/demo-settings.cjs"
+@apache/camel|Java|org.apache.camel:camel-core|DefaultCamelContext · ProducerTemplate|本地 direct 路由返回 WO-7。|放在可抛异常的方法内，仅使用进程内路由，不连接外部服务。
+try (var ctx = new org.apache.camel.impl.DefaultCamelContext()) {
+    ctx.addRoutes(new org.apache.camel.builder.RouteBuilder() {
+        public void configure() {
+            from("direct:order").setBody(simple("WO-${body}"));
+        }
+    });
+    ctx.start();
+    System.out.println(ctx.createProducerTemplate().requestBody("direct:order", "7"));
+}
+@open-telemetry/opentelemetry-js|Node|@opentelemetry/api@1.10.0|trace.getTracer · startSpan · end|输出 demo completed，未配置 SDK 时不发送遥测。|只演示埋点生命周期，不表示采集器已收到数据。属性不要包含凭证或个人信息。
+import {trace} from '@opentelemetry/api'
+const span=trace.getTracer('demo').startSpan('order.preview')
+span.setAttribute('demo.count',1)
+span.end()
+console.log('demo completed')
+@open-telemetry/opentelemetry-python|Python|opentelemetry-sdk==1.46.2|TracerProvider · start_as_current_span|输出 True，当前调用生成有效的本地追踪上下文。|不配置导出器，不会上传到遥测平台。
+from opentelemetry.sdk.trace import TracerProvider
+tracer = TracerProvider().get_tracer("demo")
+with tracer.start_as_current_span("order.preview") as span:
+    print(span.get_span_context().is_valid)
+@ant-design/ant-design|React|antd|Table · columns · dataSource|显示带稳定行键的订单表格。|确认 React 与组件主版本兼容，业务列表的行键不能随分页改变。
+import {Table} from 'antd'
+export default function App(){
+  return <Table dataSource={[{key:'7',id:'0007'}]}
+    columns={[{title:'编号',dataIndex:'id'}]} pagination={false}/>
+}
+@element-plus/element-plus|Vue|element-plus|ElTable · ElTableColumn|显示编号 0007 的订单行。|按需导入组件，独立配置主题和语言包。
+<script setup>
+import {ElTable,ElTableColumn} from 'element-plus'
+import 'element-plus/dist/index.css'
+</script>
+<template><ElTable :data="[{id:'0007'}]"><ElTableColumn prop="id" label="编号"/></ElTable></template>
+@ant-design/ant-design-mobile|React|antd-mobile|Button · onClick|移动端按钮点击后打印已确认。|示例只处理本地事件，真实提交须禁用重复点击。
+import {Button} from 'antd-mobile'
+export default function App(){
+  return <Button color="primary" onClick={()=>console.log('已确认')}>确认收货</Button>
+}
+@youzan/vant|Vue|vant@4|Button · click|移动页面出现确认收货按钮。|适用于 Vue 3，若用 Vue 2 需选择对应历史版本。
+<script setup>
+import {Button as VanButton} from 'vant'
+import 'vant/lib/index.css'
+function submit(){console.log('已确认')}
+</script>
+<template><VanButton type="primary" @click="submit">确认收货</VanButton></template>

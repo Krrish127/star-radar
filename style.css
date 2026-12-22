@@ -647,3 +647,42 @@ main:has(#scenarioPanel:not([hidden])) .switches:has(#categories[hidden]){displa
  .partCard h3{font-size:18px}
  .partFilters select{font-size:13px;padding:0 5px}
 }
+
+/* Read-only integration examples */
+.partHeading .primary+.primary{margin-left:0}
+.partHeading .primary:has(+.primary){background:var(--tint);color:var(--accent)}
+.partMeta .guideBtn{margin-left:0;padding:4px 9px;background:var(--tint);border-radius:6px;font-weight:600}
+.partMeta .guideBtn:hover{background:var(--accent);color:var(--surface)}
+#guideDialog{width:min(94%,740px)}
+#guideBody{padding:22px 26px 28px;overflow:auto;overscroll-behavior:contain;overflow-wrap:anywhere}
+#guideBody h3{font-size:15px;margin:18px 0 6px}
+#guideBody p{margin:5px 0;line-height:1.7}
+.guideBadges,.guideBlockHead{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.guideBadges,.guideContext,.guideDisclaimer{font-size:12px;color:var(--muted)}
+.proof{color:var(--green);font-weight:600}
+.guideTitle{font-size:21px;font-weight:690;margin:12px 0 6px}
+.guideTitle:hover,.guideApi,.guideCopy,.guideUpstream,.guideAlt b{color:var(--accent)}
+.guideNote{background:var(--soft);color:var(--muted);padding:10px 12px;border-radius:8px;font-size:13px}
+.guideBlockHead{justify-content:space-between;margin-top:14px}
+#guideBody .guideBlockHead h3{margin:0}
+.guideCopy{font-size:13px;padding:5px 6px}
+.guideCopy .icon{width:15px;height:15px}
+.guideSource{border:1px solid var(--line);background:var(--soft);margin:4px 0 0;padding:13px;border-radius:10px;overflow:auto;line-height:1.65;font-size:13px;tab-size:2}
+.guideSource code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+.guideAlt{display:block;white-space:normal;text-align:left;width:100%;padding:12px;border:1px solid var(--line);margin:9px 0;border-radius:10px}
+.guideAlt:hover{background:var(--soft)}
+.guideAlt span{display:block;margin-top:4px;color:var(--muted)}
+.guideUpstream,.guideDisclaimer{margin-top:16px;display:block}
+#guideMessage:not(:empty){background:var(--tint);color:var(--accent);padding:6px 20px}
+#guideFallback{flex:none;height:90px;background:var(--surface);color:inherit;margin:0 12px}
+@media(max-width:590px){
+ .partHeading h2{width:100%}
+ .partHeading .primary{margin-left:0}
+ .partFoot span{width:100%}
+ #guideDialog{width:100%}
+ #guideBody{padding:16px}
+ #guideDialog .panelHead{gap:4px}
+ #guideDialog .panelHead button{font-size:12px;gap:4px}
+ .guideTitle{font-size:18px}
+ .guideSource{font-size:12px;white-space:pre-wrap;overflow-wrap:anywhere}
+}

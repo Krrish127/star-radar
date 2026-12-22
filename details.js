@@ -136,6 +136,8 @@ function openDetails(row,sequence){
     showSkills(section,row)
   }
   const actions=node(section,'div','projectActions');
+  const integration=componentInfo(row);
+  if(integration)node(actions,'button','','接入指南').onclick=()=>openGuide(integration.option.name);
   const github=link(actions,'primary','https://github.com/'+row.name,'GitHub');
   github.append(icon('external'));
   const save=button(actions,'saveDetail','bookmark','收藏');

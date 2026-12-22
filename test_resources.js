@@ -49,3 +49,14 @@ const sheet=componentReport(filtered,current,'2026-12-22');
 assert.match(sheet,/重复点击只出库一次/);
 assert.match(sheet,/选项甲/);
 assert.doesNotMatch(sheet,/PRIVATE|选项乙|暂缺/);
+
+const {guideReport}=require('./guide.js');
+const guides=componentCatalog({items,industries:groups,
+  guides:{'a/one':{env:'Node',language:'js',tested:'Node 24',api:'write',install:'npm install demo@1.0.0',code:'write(7)',expected:'输出 7',setup:'准备',note:'仅本机'}},
+  components:[{title:'单据',family:'导出',tip:'核对编号',check:'不得丢失',cases:['stock'],options:[
+    {name:'a/one',note:'甲',stack:['Node']},{name:'b/two',note:'乙',stack:['Web']}]}]});
+const ready=filterComponents(guides,{verified:true});
+assert.equal(ready[0].options.length,1);
+const manual=guideReport(ready,current,'2026-12-22',guides);
+assert.ok(manual.includes('write(7)')&&manual.includes('重复点击只出库一次')&&manual.includes('备选 [b/two]'));
+assert.ok(!manual.includes('undefined'));

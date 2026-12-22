@@ -4,7 +4,7 @@ function componentCatalog(data){
   const cases=new Map(data.industries.flatMap(g=>g.cases.map(c=>[c.slug,{...c,industry:g.title}])));
   return data.components.map(part=>({...part,
     systems:part.cases.map(s=>cases.get(s)).filter(Boolean),
-    options:part.options.map(o=>({...o,row:repos.get(o.name.toLowerCase())})).filter(o=>o.row)
+    options:part.options.map(o=>({...o,guide:data.guides?.[o.name],row:repos.get(o.name.toLowerCase())})).filter(o=>o.row)
   })).filter(part=>part.options.length)
 }
 const partAliases={
@@ -29,16 +29,17 @@ const partAliases={
   '建筑 BIM 与 IFC 查看':'三维建筑 建模 图纸',
   '金额精度与分摊':'财务 结算 货币 价格'
 };
-function filterComponents(parts,{system='',family='',stack='',license='',text='',saved=null}={}){
+function filterComponents(parts,{system='',family='',stack='',license='',text='',saved=null,verified=false}={}){
   const words=text.trim().toLowerCase().split(/\s+/);
   return parts.flatMap(p=>{
     if((family&&p.family!==family)||(system&&!p.cases.includes(system)))return [];
     const base=[p.title,partAliases[p.title],p.family,p.tip,p.check,...p.systems.flatMap(s=>[s.industry,s.name])].join(' ').toLowerCase();
     const options=p.options.filter(o=>{
+      if(verified&&!o.guide?.tested)return false;
       if(saved&&!saved.has(o.row.id))return false;
       if(stack&&!o.stack.includes(stack))return false;
       if(license&&license!==(o.row.license||'未识别'))return false;
-      const terms=[base,o.name,o.note,...o.stack,o.row.language,o.row.license].join(' ').toLowerCase();
+      const terms=[base,o.name,o.note,...o.stack,o.guide?.install,o.guide?.api,o.guide?.env,o.row.language,o.row.license].join(' ').toLowerCase();
       return words.every(w=>terms.includes(w))
     });
     return options.length?[{...p,options}]:[]
@@ -101,7 +102,14 @@ function componentCard(parent,part,current){
     stamp.title=r.asOf+' 采集';
     const detail=node(meta,'button','','详情');
     detail.setAttribute('aria-label','查看 '+r.name+' 详情');
-    detail.onclick=()=>openDetails(r,part.options.map(x=>x.row))
+    detail.onclick=()=>openDetails(r,part.options.map(x=>x.row));
+    if(o.guide){
+      const b=node(meta,'button','guideBtn','接入指南');
+      b.setAttribute('aria-label',r.name+' 接入指南');
+      b.setAttribute('aria-haspopup','dialog');
+      if(o.guide.tested)b.title='已试跑 · '+o.guide.tested;
+      b.onclick=()=>openGuide(o.name,current)
+    }
   }
   const trial=node(card,'div','trial');
   node(trial,'strong','','验收');trial.append(part.check);
@@ -131,6 +139,7 @@ function showComponents(panel,hash){
   node(intro,'h2','','行业组件库');
   const caseLink=node(intro,'a','systemLink');
   const download=button(intro,'primary','download','导出选型清单');
+  const manual=button(intro,'primary','download','导出接入指南');
   const filters=node(tools,'div','partFilters');
   const search=node(filters,'input');search.type='search';search.id='partSearch';
   search.placeholder='搜索功能、仓库或业务场景';search.setAttribute('aria-label',search.placeholder);
@@ -156,6 +165,8 @@ function showComponents(panel,hash){
   }
   const foot=node(tools,'div','partFoot');
   const count=node(foot,'span');count.setAttribute('role','status');
+  const testLabel=node(foot,'label');
+  const tested=node(testLabel,'input');tested.type='checkbox';tested.id='testedOnly';testLabel.append('仅看已试跑');
   const savedLabel=node(foot,'label');
   const saved=node(savedLabel,'input');saved.type='checkbox';savedLabel.append('仅看收藏');
   const resetBtn=button(foot,'','reset','重置');
@@ -165,11 +176,14 @@ function showComponents(panel,hash){
   function update(){
     const c=resolveScene(resources.industries,system.value);
     const found=filterComponents(parts,{system:system.value,family:family.value,stack:stack.value,
-      license:license.value,text:search.value,saved:saved.checked?bookmarks:null});
+      license:license.value,text:search.value,verified:tested.checked,saved:saved.checked?bookmarks:null});
     const total=found.reduce((n,p)=>n+p.options.length,0);
     caseLink.hidden=!c;
     if(c){caseLink.textContent='查看系统需求 →';caseLink.href='#coding/'+c.slug}
-    count.textContent=found.length+' 项功能 · '+total+' 个候选';
+    const n=found.reduce((v,p)=>v+p.options.filter(o=>o.guide?.tested).length,0);
+    count.textContent=found.length+' 项功能 · '+total+' 个候选 · '+n+' 个示例已试跑';
+    manual.disabled=!total;
+    manual.onclick=()=>saveMarkdown(guideReport(found,c,resources.checked.slice(0,10),parts),(c?.name||'行业组件')+'接入指南');
     download.disabled=!total;
     download.onclick=()=>saveMarkdown(componentReport(found,c,resources.checked.slice(0,10)),(c?.name||'行业组件')+'选型清单');
     grid.replaceChildren();
@@ -183,12 +197,17 @@ function showComponents(panel,hash){
   }
   system.onchange=()=>{syncLink();update()};
   family.onchange=stack.onchange=license.onchange=search.oninput=update;
-  saved.onchange=update;
+  tested.onchange=saved.onchange=update;
   panel.onBookmark=()=>{if(saved.checked)update()};
   resetBtn.onclick=()=>{
     system.value=family.value=stack.value=license.value=search.value='';
-    saved.checked=false;syncLink();update()
+    tested.checked=saved.checked=false;syncLink();update()
   };
-  update()
+  update();
+  if(slug==='guide'){
+    const option=all.find(o=>String(o.row.id)===ref);
+    if(option)openGuide(option.name);
+    else notice('该指南已不在当前组件库中')
+  }
 }
 if(typeof module!=='undefined')module.exports={componentCatalog,filterComponents,componentText,componentReport};
