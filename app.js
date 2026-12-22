@@ -197,6 +197,7 @@ function toggleMark(el,r){
   else bookmarks.set(r.id,latest.get(r.id)||r);
   if(store('saved',[...bookmarks.values()]))notice(removing?(study.has(r.id)?'已取消收藏，重新收藏后可查看学习记录':'已取消收藏'):'已收藏到当前浏览器');
   markState(el,r);$('count').textContent=bookmarks.size;
+  if(resourceMode==='components')$('scenarioPanel').onBookmark?.();
   if(tab==='picks'&&$('useSaved').checked)render();
   if(tab==='saved'){
     const selected=$('lang').value;
@@ -473,7 +474,7 @@ function newsItem(item,list){
   originalText(bottom,item,true)
 }
 function dataset(){
-  if(tab==='coding')return resourceMode==='industry'?[]:resourceDataset();
+  if(tab==='coding')return ['industry','components'].includes(resourceMode)?[]:resourceDataset();
   if(tab==='news')return recommended?rankNews(headlines,newsInterests):headlines;
   if(tab==='growth')return growthData().rows;
   if(tab==='saved')return [...bookmarks.values()];
@@ -485,7 +486,7 @@ function dataset(){
 }
 function render(){
   const coding=tab==='coding',growth=tab==='growth';
-  if(coding&&resourceMode==='industry'){
+  if(coding&&['industry','components'].includes(resourceMode)){
     $('stamp').textContent='资源检查 '+resources.checked.slice(0,16).replace('T',' ')+'  北京时间';
     $('count').textContent=bookmarks.size;
     $('rows').replaceChildren();selection=[];
@@ -518,6 +519,8 @@ function render(){
       const paths=skillLinks(r,q,category);
       if(category&&category!==r.stage&&!paths.length)return false;
       fields.push(r.kind,r.stage,r.topic,...paths);
+      const match=componentInfo(r);
+      if(match)fields.push(match.part.title,match.part.family,...match.option.stack);
       if(r.stage==='行业应用')for(const group of resources.industries){
         if(group.topic===r.topic)fields.push(group.title);
         for(const c of group.cases)if(c.refs.includes(r.name))fields.push(group.title,c.name,c.fields)
@@ -673,7 +676,12 @@ $('download').onclick=()=>{
 };
 window.addEventListener('keydown',event=>{
   if(document.querySelector('dialog[open]'))return;
-  if(tab==='coding'&&resourceMode==='industry')return;
+  if(tab==='coding'&&['industry','components'].includes(resourceMode)){
+    if(event.key==='/'&&!event.ctrlKey&&!event.metaKey&&!event.altKey&&!event.target.matches('input,textarea,select')){
+      event.preventDefault();$('scenarioPanel').querySelector('input[type=search]')?.focus()
+    }
+    return
+  }
   if(event.key==='/'&&!event.ctrlKey&&!event.metaKey&&!event.altKey&&document.activeElement!==$('query')){
     event.preventDefault();$('query').focus()
   }

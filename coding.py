@@ -7,6 +7,7 @@ import subprocess
 from urllib.parse import urlencode
 
 from systems import additions, scenarios
+from components import seed_components, scheduled_seeds
 from discovery import PROMOTION
 from tracker import ROOT, extract, read, save
 
@@ -63,6 +64,7 @@ def catalog():
         else:
             name, kind, summary = line.split('|')
             seeds[name] = (kind, stage, summary)
+    seed_components(tasks, seeds)
     return tasks, seeds
 
 
@@ -143,7 +145,12 @@ def collect(now, previous, get=api):
     stale = {r['name'].lower(): r for r in previous.get('items', []) if not r['topic']}
     missing = []
 
+    refresh = set(scheduled_seeds(seeds, stale, day))
+
     def tracked(name):
+        if name not in refresh:
+            return dict(stale[name.lower()], summary=seeds[name][2])
+
         try:
             return resource(get('repos/' + name), *seeds[name], '', day, get)
         except ERRORS:
@@ -152,6 +159,7 @@ def collect(now, previous, get=api):
 
     with ThreadPoolExecutor(4) as pool:
         rows = [r for r in pool.map(tracked, seeds) if r]
+    rows = list({r['id']: r for r in rows}.values())
     seen = {r['id'] for r in rows}
     offset = day.toordinal() % 4
     topics = dict(DAILY, **{t: ('项目', s) for t, s in ROTATION.items()})

@@ -85,7 +85,11 @@ function resourceCard(r,list){
   showSkills(card,r);
   const trial=node(card,'div','trial');
   const related=scene?[]:relatedCases(resources.industries,r);
-  if(related.length){
+  const widget=!scene&&componentInfo(r);
+  if(widget){
+    node(trial,'strong','','组件验收');trial.append(widget.part.check);
+    node(trial,'a','systemLink','查看同类组件 →').href='#coding/components/repo/'+r.id
+  }else if(related.length){
     node(trial,'strong','',r.topic?'行业线索':'关联系统');
     for(const c of related)node(trial,'a','systemLink',c.name+' →').href='#coding/'+c.slug
   }else{

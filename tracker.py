@@ -173,6 +173,8 @@ def render(paths, notes):
             article["mt"] = machine.get(key(article["title"]), "")
     coding = read(ROOT / "coding.json", dict(checked="", items=[], tasks={}, missing=[]))
     from systems import scenarios
+    from components import components
+    coding["components"] = components()
     coding["industries"] = scenarios()
     coding.pop("seen", None)
     for row in coding["items"] + coding.get("recent", []):
@@ -181,6 +183,7 @@ def render(paths, notes):
             row["mt"] = machine.get(key(row["description"]), "")
     parts = {
         "CODING": inline(coding),
+        "COMPONENTS": (ROOT / "components.js").read_text(encoding="utf-8"),
         "SYSTEMS": (ROOT / "systems.js").read_text(encoding="utf-8"),
         "RESOURCES": (ROOT / "resources.js").read_text(encoding="utf-8"),
         "GROWTH": (ROOT / "growth.js").read_text(encoding="utf-8"),

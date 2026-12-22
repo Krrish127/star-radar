@@ -131,7 +131,8 @@ function openDetails(row,sequence){
   chinese(section,row,'description');
   if(row.stage){
     const stage=tab==='coding'&&category||row.stage;
-    node(section,'p','trial',scene?evaluateFor(scene,row):stage+' · '+(resources.tasks[stage]||''));
+    const widget=!scene&&componentInfo(row);
+    node(section,'p','trial',scene?evaluateFor(scene,row):widget?widget.part.tip+' '+widget.part.check:stage+' · '+(resources.tasks[stage]||''));
     showSkills(section,row)
   }
   const actions=node(section,'div','projectActions');
@@ -181,7 +182,7 @@ function openDetails(row,sequence){
   renderChart(node(section,'div','chart'),row)
 }
 
-function openComparison(rows){
+function openComparison(rows,part=null){
   if(rows.length<2)return;
   const root=prepare(rows,'项目对比');
   const summary=node(root,'p','tableHint','横线表示没有记录。分享链接将打开各仓库最近的上榜记录。');
@@ -209,6 +210,11 @@ function openComparison(rows){
   ];
   if(rows.some(r=>r.stage))fields.splice(2,0,
     ['开发环节',r=>r.stage||'—'],['资源类型',r=>r.kind||'—'],['最近推送',r=>r.pushed||'—']);
+  if(part){
+    const choices=new Map(part.options.map(o=>[o.row.id,o]));
+    fields.unshift(['适用技术栈',r=>choices.get(r.id).stack.join(' / ')],['选型侧重',r=>choices.get(r.id).note]);
+    summary.textContent=part.title+' · '+part.check+'  分享链接仅包含仓库。'
+  }
   if(scene&&rows.every(r=>scenePosition(scene,r)>=0)){
     fields.unshift(['调研重点',r=>evaluateFor(scene,r)]);
     summary.textContent=scene.name+' · '+scene.check+'  分享链接仅包含仓库。'

@@ -141,6 +141,8 @@ function industryDetail(panel,c){
     const p=node(left,'p');
     node(p,'b','',label);p.append(text)
   }
+  const count=resources.components.filter(part=>part.cases.includes(c.slug)).length;
+  if(count)node(left,'a','caseParts','查看 '+count+' 项适用组件 →').href='#coding/components/'+c.slug;
   const right=node(box,'div','caseCheck');
   node(right,'strong','','验收用例');
   node(right,'p','',c.check);
@@ -160,8 +162,8 @@ function industryDetail(panel,c){
 function setupResources(hash){
   const active=tab==='coding',slug=active?hash.split('/')[1]:'';
   scene=resolveScene(resources.industries,slug);
-  resourceMode=scene?'case':['industry','weekly'].includes(slug)?slug:'';
-  const index=resourceMode==='industry',weekly=resourceMode==='weekly';
+  resourceMode=scene?'case':['industry','weekly','components'].includes(slug)?slug:'';
+  const index=['industry','components'].includes(resourceMode),weekly=resourceMode==='weekly';
   $('resourceViews').hidden=!active;
   $('codingPanel').hidden=!active||index;
   for(const el of [document.querySelector('.filters').parentElement,document.querySelector('.line'),$('board')])el.hidden=index;
@@ -170,6 +172,7 @@ function setupResources(hash){
   if(!active)return;
   $('report').lastChild.textContent=weekly?'导出新增周报':'导出调研清单';
   $('caseCount').textContent=resources.industries.reduce((n,g)=>n+g.cases.length,0);
+  $('partCount').textContent=resources.components.length;
   $('recentCount').textContent=resources.recent.length;
   const target=scene?'#coding/industry':'#coding'+(resourceMode?'/'+resourceMode:'');
   for(const a of document.querySelectorAll('.resourceTabs a')){
@@ -177,7 +180,9 @@ function setupResources(hash){
   }
   const panel=$('scenarioPanel');
   panel.replaceChildren();panel.hidden=!resourceMode;
-  if(index)industryIndex(panel);
+  panel.onBookmark=null;
+  if(resourceMode==='industry')industryIndex(panel);
+  if(resourceMode==='components')showComponents(panel,hash);
   if(scene)industryDetail(panel,scene);
   if(weekly){
     const box=node(panel,'div','weeklyBox');

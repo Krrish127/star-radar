@@ -30,3 +30,22 @@ assert.match(weeklySummary({since:'2026-12-16',checked:'2026-12-22'},[row]).join
 const book=require('./systems.js').caseBook(groups);
 assert.ok(book.indexOf('独立验收')<book.indexOf('重复点击只出库一次'));
 assert.match(book,/github.com\/a\/one/);
+
+const {componentCatalog,filterComponents,componentText,componentReport}=require('./components.js');
+const partData=componentCatalog({industries:groups,items:[
+  {id:1,name:'a/one',license:'MIT',pushed:'2026-11-10',stars:125,asOf:'2026-12-22',note:'PRIVATE'},
+  {id:2,name:'b/two',pushed:'2026-12-10',stars:82,asOf:'2026-12-21'}
+],components:[{title:'一维条码与标签',cases:['stock'],family:'标识',tip:'按原尺寸印刷',check:'前导零保留',
+  options:[{name:'A/One',stack:['Vue'],note:'选项甲'},{name:'b/two',stack:['React'],note:'选项乙'},
+           {name:'missing/tool',stack:['React'],note:'暂缺'}]}]});
+const filtered=filterComponents(partData,{system:'stock',text:'仓储 条码打印',license:'MIT',stack:'Vue'});
+assert.equal(filtered[0].options.length,1);
+assert.equal(filterComponents(partData,{stack:'React',license:'MIT'}).length,0);
+assert.equal(filterComponents(partData,{saved:new Set([2])})[0].options.length,1);
+assert.equal(filterComponents(partData,{license:'未识别'})[0].options.length,1);
+assert.equal(filterComponents(partData,{system:'other'}).length,0);
+assert.match(componentText(filtered[0],current),/前导零保留/);
+const sheet=componentReport(filtered,current,'2026-12-22');
+assert.match(sheet,/重复点击只出库一次/);
+assert.match(sheet,/选项甲/);
+assert.doesNotMatch(sheet,/PRIVATE|选项乙|暂缺/);

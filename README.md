@@ -4,7 +4,7 @@
 
 **今天哪些新项目涨得快？** 先看净增，再切换到增长率。点开一个项目，查看每次采集的 Star 数、仓库用途和许可证，或选两三个项目并排比较。
 
-[打开榜单](https://krrish127.github.io/star-radar/) · [开发资源](https://krrish127.github.io/star-radar/#coding) · [飙升榜](https://krrish127.github.io/star-radar/#growth) · [AI 周报](https://krrish127.github.io/star-radar/#news) · [English](README.en.md) · [版本记录](CHANGELOG.md)
+[打开榜单](https://krrish127.github.io/star-radar/) · [开发资源](https://krrish127.github.io/star-radar/#coding) · [行业组件库](https://krrish127.github.io/star-radar/#coding/components) · [飙升榜](https://krrish127.github.io/star-radar/#growth) · [AI 周报](https://krrish127.github.io/star-radar/#news) · [English](README.en.md) · [版本记录](CHANGELOG.md)
 
 [![Star Radar 飙升榜，展示同一时段前三名的净增、增幅和走势](docs/growth.png)](https://krrish127.github.io/star-radar/#growth)
 
@@ -32,6 +32,15 @@
 [systems.txt](systems.txt) 维护示例需求和每种方案的调研重点。各案例默认先列两个业务参考，再列配套工具，最后列按行业主题匹配的自动候选。重点说明是建议研究的方向，示例需求和验收用例没有在候选仓库中实际运行。请用模拟数据测试，接入时单独评估各项目的许可、依赖、服务费用和权限。
 
 [近 7 天新增](https://krrish127.github.io/star-radar/#coding/weekly) 按最近采集日及前 6 个北京时间自然日汇总。初始 80 个仓库作为基线，之后按仓库 ID 记录首次收录，项目改名、重复入选和重新推送都不重复计数。项目离开当日样本后，周报保留本周最后一次记录，直至首次收录日期移出窗口。可按来源筛选并导出周报。
+
+### 按功能查找行业组件
+
+[行业组件库](https://krrish127.github.io/star-radar/#coding/components) 将 63 项功能分成 11 组。每项提供 2 至 3 个候选、适用技术栈、接入建议和可重现的验收案例。覆盖排期、审批、表格、报表、单据、签署、标签、扫码、现场作业、地图、设备、信息交换、协作与后台集成等场景。组件包括前端库、SDK、服务端引擎和可自托管应用。
+
+- 从 [仓库收发](https://krrish127.github.io/star-radar/#coding/components/warehouse) 进入，搜索「条码打印」，对比编码选项，再试一次前导零回读。也可以从[生产工单](https://krrish127.github.io/star-radar/#coding/components/production)查看排期、报工与物料管理组件。
+- 按系统、功能组、技术栈、许可证和关键词组合筛选。技术栈按人工标注匹配，仓库主语言可能不同。可只看本机收藏。导出选型清单只含当前匹配项，不含私人笔记。复制开发需求只会生成文字，不会启动助手或安装仓库代码。
+- [components.txt](components.txt) 维护功能和系统的映射。复用原跟踪名单内的仓库，新增组件分四组轮换更新 GitHub 星标、许可标识和推送日期，缺失或过期记录优先补查。栏目复用原有采集任务，不新增定时器、外部模型或开发资源搜索请求。归档或不可用的组件可能暂时缺席，采集失败时沿用上次记录。
+- 推荐说明和验收用例由目录维护，不是实测结果。许可证筛选仅按 GitHub 返回的仓库标识匹配。请另行核对版本、插件、部署环境、地图数据、硬件和服务费用。
 
 ### 从技术任务开始
 

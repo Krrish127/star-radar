@@ -1,0 +1,214 @@
+# @分组
+# >功能|适用系统标识|接入建议|独立验收
+# 仓库|适用技术栈|选型侧重
+@排期与协作
+>甘特图与项目进度|construction production inspection handover drawings fieldwork onboarding|用任务 ID 连接起止日期、完成比例和前置任务，拖动后由服务端校验依赖。|延后前置工序时提示下游冲突，刷新后日期与保存结果一致。
+frappe/gantt|浏览器|用简洁的时间条展示工序、依赖和完成进度。
+DHTMLX/gantt|浏览器|需要树形任务表与时间轴联动时，对照基础版示例核实所需功能。
+>排班日历与预约|attendance appointments rooms restaurant leave inspection fieldwork delivery|用独立的时段 ID 绑定人员与场地，把时区和容量交给后端统一处理。|两人同时预约最后一个名额，只能成功一次，取消后恢复可约状态。
+fullcalendar/fullcalendar|浏览器,React,Vue|需要月、周、日视图切换时从标准插件开始，资源排程插件另查授权。
+bigcalendar/react-big-calendar|React|已有 React 页面和事件数据时嵌入预约日历。
+>自动排程与资源分配|production attendance appointments delivery rooms leave fieldwork inspection|将产能、工时和可用时段设为约束，保留人工调整入口。|两项任务同时占用同一台机器时，不生成冲突排程。无解时列出待调整项。
+google/or-tools|Python,Java,.NET,C++|适合用约束模型计算排班、资源组合和路线分配。
+TimefoldAI/timefold-solver|Java|适合在 JVM 服务中为排班规则定义约束和评分。
+>拖拽看板与任务排序|crm tickets repairs production onboarding construction learning|拖拽结果提交目标列、邻接项和记录版本，失败时回滚。|无权跨列的用户操作后卡片回到原处，刷新后次序正确。
+clauderic/dnd-kit|React|需要自定义拖拽手柄、键盘行为和碰撞规则时选用。
+SortableJS/Sortable|浏览器|在已有 DOM 列表间实现轻量排序与跨列拖放。
+>流程图与审批设计器|expense leave onboarding construction quotes drawings repairs supplies|保存节点、分支条件和流程版本，流程图与后台执行逻辑分开。|草稿出现孤立节点时禁止发布，已启动的审批沿用原流程版本。
+bpmn-io/bpmn-js|浏览器|需要导入和导出 BPMN 流程模型时优先评估。
+xyflow/xyflow|React,Svelte|需要自定义节点、连线和配置面板时构建可视化编辑器。
+didi/LogicFlow|浏览器|按业务术语定制节点、边和交互规则。
+>工作流执行与重试|expense leave onboarding orders subscriptions production repairs quotes supplies|按业务单号建立唯一任务，记录人工处理、超时与重试结果。|同一回调重复到达，审批或入库只生效一次，重启后任务能继续。
+flowable/flowable-engine|Java|已有 BPMN 流程，需要人工审批和待办列表时调研。
+temporalio/sdk-python|Python|用代码编写长任务、故障恢复和外部调用重试。
+>业务规则与条件判断|quotes expense leave subscriptions orders supplies learning|把折扣、分级或审批条件从页面拆成可版本化的规则。|分别验证阈值前、等于阈值和阈值后三种输入，并能查到命中的规则版本。
+gorules/zen|Rust,Node.js,Python|以决策表或决策图组织多条件业务判断。
+microsoft/RulesEngine|.NET|在 .NET 服务中以配置表达式维护业务规则。
+@表单与数据处理
+>动态表单与字段联动|inspection crm expense leave appointments onboarding repairs supplies quotes fieldwork|从字段定义生成表单，统一处理条件显示、错误提示和编辑回填。|切换选项后隐藏字段的旧值不再提交，重新打开单据能正确回填。
+rjsf-team/react-jsonschema-form|React|已有 JSON Schema 时快速生成表单和基础校验。
+alibaba/formily|React,Vue|需要复杂联动、嵌套明细和字段状态管理时对照使用。
+vueform/vueform|Vue|为 Vue 页面组合可配置字段和多步骤录入流程。
+>数据校验与类型约束|orders assets expense quotes onboarding attendance crm reconcile supplies|让前后端按同一字段规范处理空值、类型和多行错误。|空字符串不会悄悄变成零，批量错误能定位到行号与字段。
+colinhacks/zod|TypeScript,Node.js|将运行时校验和 TypeScript 类型推导放在一起。
+jquense/yup|浏览器,Node.js|需要条件校验和字段转换时以对象模式组织规则。
+>业务表格与批量编辑|stores warehouse production supplies quotes orders assets attendance reconcile harvest|按稳定行 ID 保存修改，将排序、分页与选中状态分离。|跨页勾选后切换排序，批量操作只影响已选 ID，编辑失败保留原值。
+TanStack/table|React,Vue,Svelte|希望自行控制单元格和表头样式时使用无界面表格逻辑。
+x-extends/vxe-table|Vue|需要 Vue 可编辑表格、行操作和复杂表头时评估。
+ag-grid/ag-grid|React,Vue,浏览器|先以社区版验证数据网格需求，单独确认企业版功能边界。
+>在线电子表格|reconcile quotes stores timesheet harvest learning warehouse|用工作表和单元格地址记录变更，明确哪些列可编辑、哪些由公式计算。|粘贴多行数据后合计正确，撤销恢复原值，只读列未被覆盖。
+dream-num/univer|浏览器,TypeScript|需工作簿、公式和多工作表交互时研究其表格模块。
+glideapps/glide-data-grid|React|偏重大量单元格滚动、选区和自定义编辑时评估画布网格。
+>Excel 导入与导出|stores warehouse expense reconcile assets timesheet attendance quotes harvest crm supplies|先预览列映射，再分批校验并输出失败行，编号字段使用文本类型。|导入含前导零的工号、重复行和空日期，导出后前导零不丢失且错误可定位。
+exceljs/exceljs|Node.js,浏览器|在 JavaScript 项目中读写 XLSX，并设置样式与列宽。
+qax-os/excelize|Go|在 Go 服务中流式处理工作表和批量导出。
+apache/poi|Java|Java 后端需要处理多种 Office 格式时评估。
+>高级筛选与查询构建|crm orders reconcile tickets assets delivery subscriptions|将条件树映射到允许的字段与运算符，由后端生成参数化查询。|嵌套“且、或”条件保存再打开，命中记录一致，未授权字段无法参与查询。
+react-querybuilder/react-querybuilder|React|需要组合字段、运算符和多层条件组时使用。
+ukrbublik/react-awesome-query-builder|React|复杂条件树需要不同界面组件或多种导出格式时评估。
+@单据、签署与打印
+>PDF 生成与报表排版|quotes expense reconcile construction handover learning subscriptions|把模板、业务数据和字体分开管理，指定分页与页眉规则。|导出跨三页的中文明细，标题重复、合计只显示一次，下载后可搜索文字。
+Kozea/WeasyPrint|Python|沿用 HTML 和打印样式，在服务端排版 PDF。
+parallax/jsPDF|浏览器,Node.js|需要前端直接绘制单据、表格或图形时生成 PDF。
+foliojs/pdfkit|Node.js|在服务端按绘图指令生成文档并以流输出。
+>PDF 预览与提取|drawings handover construction quotes expense onboarding|将受控文件流交给查看器，缩略图、页码和文本层使用同一版本。|切换文件版本后旧缩略图不残留，无权限账号不能通过文件链接打开原件。
+mozilla/pdf.js|浏览器|自定义页面渲染、文本层和多页查看器。
+wojtekmaj/react-pdf|React|在 React 表单或工单详情中嵌入 PDF 页面。
+>PDF 套打与表单填充|quotes delivery onboarding expense handover warehouse|将业务字段映射到模板坐标或表单域，记录模板版本。|用长姓名和空字段生成两份单据，文本不覆盖边框，两份数据互不串行。
+Hopding/pdf-lib|浏览器,Node.js|修改既有 PDF、填入表单域或合并附件。
+pdfme/pdfme|浏览器,Node.js|需要可视化模板设计器和批量填充时调研。
+>Word 合同与公文生成|quotes drawings handover crm onboarding construction|模板占位符对应版本化字段，循环明细和可选条款单独处理。|分别生成零条与十条明细，检查页码、金额、缺失字段和未替换占位符。
+guigrpa/docx-templates|Node.js,浏览器|沿用业务人员维护的 DOCX 模板填充变量和循环。
+dolanmiu/docx|TypeScript,Node.js|通过代码拼装段落、页眉和表格，控制文档结构。
+python-openxml/python-docx|Python|从 Python 服务读取或生成 Word 段落、表格和样式。
+>Office 在线预览与转档|learning drawings handover quotes tickets onboarding|原文件保留版本号，预览结果按文件版本缓存，转换在隔离环境执行。|上传含图片和跨页表格的 DOCX，验证预览分页与原件差异，更换文件后重新生成预览。
+VolodymyrBaydalka/docxjs|浏览器|在浏览器直接预览 DOCX，适合先看内容再下载原件。
+gotenberg/gotenberg|自托管|通过独立 HTTP 服务批量转换 Office 文档与网页为 PDF。
+>演示文稿与项目周报|construction handover learning crm reconcile|将汇总指标、趋势图和结论映射到固定版式，保留可编辑内容。|为空数据客户生成一版，为多项目客户生成一版，检查图表、换页和客户隔离。
+gitbrent/PptxGenJS|Node.js,浏览器|用 JavaScript 创建带表格和图表的 PPTX 文件。
+scanny/python-pptx|Python|在 Python 报表流水线中读取模板、更新文本和图表。
+>手写签名采集|delivery handover assets onboarding drawings|签名图像关联文档版本、确认人和确认时间，单独存储原始笔迹或图片。|在手机旋转、清空和重新签写后导出，空白画布不能标为已确认。
+szimek/signature_pad|浏览器|在普通网页画布采集鼠标或触控笔迹。
+neighborhood999/vue-signature-pad|Vue|在 Vue 单据中嵌入签名画布，处理清空和导出。
+>电子签署与回执流转|quotes handover onboarding drawings construction|为每位签署人配置顺序与状态，分开保存原件、签署结果和事件记录。|第二人拒签时不得将整份文件标为完成，重传旧版回执不能覆盖新版状态。
+documenso/documenso|自托管|参考多签署人文档分发、签名位置和进度管理。
+docusealco/docuseal|自托管|调研用模板和字段构造签署表单及回执流程。
+>小票与热敏打印|restaurant stores warehouse orders delivery rooms|把订单、纸宽和设备指令分开适配，记录打印任务号和补打原因。|模拟缺纸重试，验证中文换行、金额对齐与补打标记，原订单不重复扣款。
+receiptline/receiptline|Node.js,浏览器|以文本模板生成小票版式，先预览再适配打印设备。
+python-escpos/python-escpos|Python|用本地 Python 服务驱动支持 ESC/POS 的打印机。
+@条码与现场采集
+>一维条码与标签|warehouse stores production assets supplies harvest|保留原始编码和校验规则，用实际标签尺寸输出条码。|打印带前导零的编码，扫码回读内容与原始字符串完全一致。
+lindell/JsBarcode|浏览器,Node.js|商品或资产只需要常见一维码时生成 SVG 或画布条码。
+metafloor/bwip-js|浏览器,Node.js|需要多种物流条码和二维编码时统一渲染。
+>二维码生成|delivery assets attendance fieldwork harvest restaurant rooms|二维码只放受控标识或短期链接，敏感字段留在服务端。|导出后分别从屏幕和纸张回读，过期链接不再显示业务详情。
+soldair/node-qrcode|Node.js,浏览器|前端或服务端批量生成二维码图像。
+nayuki/QR-Code-generator|Java,Python,TypeScript,C++|需要多语言实现或控制二维码参数时评估。
+>相机扫码与识别|warehouse supplies production stores assets attendance harvest delivery|绑定扫码事件与当前单据，设置连续扫描去重窗口和手工录入入口。|同一标签连续扫三次只登记一次，拒绝相机权限后仍能手工输入。
+zxing-js/browser|浏览器|需要浏览器读取多种一维码和二维码时选择。
+nimiq/qr-scanner|浏览器|只识别二维码时使用轻量相机与图片扫描。
+zxing-cpp/zxing-cpp|C++|为本地设备或原生程序集成多码制识别。
+>OCR 文字与票据识别|expense reconcile supplies warehouse orders handover|按图片区域提取文本，低置信结果转人工复核，保存原图与修改记录。|用倾斜、模糊和重复样票测试，金额识别错误不能直接入账。
+PaddlePaddle/PaddleOCR|Python|调研中文文档检测、文字识别和版面分析流水线。
+naptha/tesseract.js|浏览器,Node.js|将图片文字识别放在用户端，评估模型大小和处理耗时。
+tesseract-ocr/tesseract|C++,命令行|在本地批处理中调用 OCR 引擎提取文本。
+>现场拍照与裁切|inspection repairs drawings fieldwork delivery onboarding|保留原图与裁切区域，按方向信息校正照片，上传后生成缩略图。|横拍、竖拍和旋转后的图片预览与最终保存的区域一致。
+fengyuanchen/cropperjs|浏览器|网页上框选、旋转和裁剪现场图片。
+ValentinH/react-easy-crop|React|在 React 移动界面处理触控缩放和裁切区域。
+>离线录入与同步|inspection fieldwork delivery warehouse harvest repairs|每条本地记录生成唯一编号，联网后按版本同步并展示冲突。|断网新增三条记录，恢复网络后重复同步不新增副本，修改冲突可以人工选择。
+dexie/Dexie.js|浏览器|用 IndexedDB 保存表单草稿、本地索引和待发送队列。
+apache/pouchdb|浏览器,Node.js|需要与兼容数据库同步文档时调研复制和冲突处理。
+@地图与空间信息
+>地图展示与地址标注|delivery stores fieldwork repairs construction assets|将坐标系、底图来源和业务标记分离，核对地图数据授权和请求费用。|标注同名但位置不同的两个站点，缩放和筛选后点开仍对应正确订单。
+Leaflet/Leaflet|浏览器|以轻量地图显示门店、设备点位和标记弹窗。
+maplibre/maplibre-gl-js|浏览器|需要矢量瓦片和动态样式时渲染分层地图。
+openlayers/openlayers|浏览器|需要多坐标系、多地图源或专业空间图层时评估。
+>电子围栏与区域计算|delivery fieldwork harvest repairs construction|先统一坐标系，保存多边形和生效版本，再计算区域包含与相交。|模拟区域内、边界和区域外三个点，确认边界归属且短时漂移不重复报警。
+Turfjs/turf|浏览器,Node.js|围绕 GeoJSON 计算距离、缓冲区、面积和点面关系。
+locationtech/jts|Java|在 JVM 后端集中执行几何关系与拓扑计算。
+>路径规划与配送里程|delivery fieldwork inspection repairs stores|部署路网服务或接入已有接口，将路线估算与实际派车分开。|模拟道路不可达和中间站取消，重新计算后站点顺序、距离和失败提示一致。
+Project-OSRM/osrm-backend|自托管,C++|以道路网络计算行车路径与多点距离矩阵。
+graphhopper/graphhopper|Java,自托管|需要在 Java 服务中定制路线权重和交通方式时评估。
+>三维地图与空间看板|construction delivery fieldwork production inspection|按缩放级别加载位置和模型，选中图形后用业务编号关联详情。|切换三维视角后点选同一设备，详情编号不变，隐藏图层不再响应点击。
+CesiumGS/cesium|浏览器|在三维地球上叠加地形、工程模型和轨迹。
+visgl/deck.gl|浏览器,React|大量点、弧线和聚合热区需要 GPU 图层时评估。
+>建筑 BIM 与 IFC 查看|construction drawings inspection repairs|将构件 ID 与图纸版本、工单和现场问题对应，分批加载大型模型。|模型换版后同一构件仍能查到历史记录，已删除构件有明确提示。
+ThatOpen/engine_components|浏览器,TypeScript|按组件组织 BIM 查看、选取和模型交互。
+xeokit/xeokit-sdk|浏览器|调研大型建筑模型的分层加载、剖切和拾取。
+@数据分析与财务
+>统计图表与趋势|production inspection crm subscriptions reconcile attendance learning stores harvest|指标带时间范围、单位和口径，点击图表可回查明细。|按月切换后图表与导出合计一致，零值和缺失值有不同表达。
+apache/echarts|浏览器|业务大屏需要联动、缩放与丰富图形时选用。
+chartjs/Chart.js|浏览器|在单个页面嵌入折线、柱状和环形等基础图表。
+antvis/G2|浏览器|需要对数据映射和图形组合做细粒度配置时评估。
+>拖拽仪表盘布局|inspection production crm delivery stores subscriptions rooms|用组件 ID 保存布局和尺寸，分开记录团队模板与个人偏好。|交换两个图表位置后刷新，移动端不重叠，个人布局不改变同事页面。
+gridstack/gridstack.js|浏览器|框架无关的网格面板，支持拖放和调整大小。
+react-grid-layout/react-grid-layout|React|在 React 中按屏幕断点维护可拖动的面板布局。
+>自助报表与数据看板|reconcile subscriptions crm stores timesheet learning expense|只暴露已授权的数据视图，服务端限制租户和导出范围。|模拟两家客户使用同一看板，明细、缓存和下载内容均严格隔离。
+apache/superset|自托管,Python|需要集中定义数据集、图表和仪表盘时调研。
+metabase/metabase|自托管|面向业务人员搭建查询与问答式报表，核对嵌入方式和版本限制。
+>本地分析与透视汇总|reconcile stores harvest timesheet subscriptions warehouse|对本地文件分批读取，按维度分组，保留汇总口径。|输入空值、重复行与跨月日期，对照原表逐组核对数量和合计。
+duckdb/duckdb-wasm|浏览器|在浏览器中以 SQL 查询本地表格文件。
+perspective-dev/perspective|浏览器,Python|对交互式透视表和流式数据执行分组、过滤与更新。
+>金额精度与分摊|expense orders quotes reconcile restaurant subscriptions rooms|统一最小货币单位、舍入时点和尾差归属，避免混用不同币种。|100 元分成三份后合计仍为 100 元，撤销后原始总额不变。
+MikeMcl/decimal.js|浏览器,Node.js|对单价、比例与金额进行可控精度的十进制计算。
+dinerojs/dinero.js|TypeScript,Node.js|用带币种和最小单位的金额对象执行运算与分配。
+>日期区间与时区|attendance appointments rooms leave subscriptions delivery timesheet|区分自然日和时间点，日程保存时区，统一结束日期的包含规则。|跨月住宿两晚按两晚汇总，换时区后同一预约仍指向同一时刻。
+date-fns/date-fns|浏览器,Node.js|按需组合日期差、区间判断与本地化格式化函数。
+iamkun/dayjs|浏览器,Node.js|使用简洁的链式操作与时区插件处理日期。
+@文档协作与附件
+>富文本与知识库编辑|tickets learning repairs crm handover drawings|保存结构化内容与版本，限制嵌入类型并在展示前净化内容。|粘贴带图片的多段文档，保存后重新编辑，标题层级和列表次序保持不变。
+ueberdosis/tiptap|React,Vue,浏览器|用扩展定义编辑器节点、工具栏和业务提及。
+ianstormtaylor/slate|React|需要自定义编辑行为和文档模型时作为底层框架。
+codex-team/editor.js|浏览器|按内容块保存知识库文章和图文说明。
+>多人协同与离线合并|drawings handover construction learning quotes fieldwork|以文档版本和用户身份管理增量更新，分开处理同步、存储与授权。|两人离线修改不同段落，重新联网后两处修改都存在，重复同步不重复插入。
+yjs/yjs|浏览器,Node.js|将共享文档接到现有编辑器和同步通道。
+automerge/automerge|浏览器,Rust|用可合并的数据结构处理本地优先的多端编辑。
+>附件上传与预览|repairs inspection expense drawings learning delivery onboarding tickets|按单据绑定文件，显示大小限制、上传进度与失败原因。|同时上传三个附件，取消其中一个，提交后只有两个可访问的附件。
+transloadit/uppy|浏览器|需要文件队列、进度和可扩展上传源时评估。
+pqina/filepond|浏览器|在现有表单中加入拖放、预览和文件校验。
+>大文件断点续传|drawings handover learning construction inspection|上传会话关联用户和文件标识，记录偏移量、过期时间与完成状态。|中断后刷新并续传，已完成部分不重传，最终只生成一个附件记录。
+tus/tus-js-client|浏览器,Node.js|在客户端实现断点续传，与支持 tus 的服务端配套。
+tus/tusd|Go,自托管|作为 tus 上传服务端处理分片、续传与存储接口。
+>调查问卷与测验|learning attendance crm repairs tickets onboarding|分开保存问卷版本、跳题规则与回答记录，区分匿名与实名场景。|切换答案后跳过的问题不计入必答项，已发布版本仍可回看历史回答。
+surveyjs/survey-library|React,Vue,浏览器|将 JSON 问卷渲染到现有系统，另核对设计器授权。
+LimeSurvey/LimeSurvey|自托管,PHP|需要独立问卷管理、发布和答卷收集平台时评估。
+>在线课堂与视频会议|learning attendance handover tickets crm|业务系统生成受控房间入口，分别管理主持人与参会人权限。|未获邀请的人无法加入，主持人结束会议后旧入口不能继续进入原场次。
+bigbluebutton/bigbluebutton|自托管|需要在线授课、白板与课堂互动时评估整套服务。
+jitsi/jitsi-meet|自托管,浏览器|需要把视频会议嵌入现有页面时评估。
+@搜索、权限与消息
+>全文检索与分面过滤|crm orders tickets warehouse learning assets drawings|按租户构建索引，保留原记录 ID 和更新时间，搜索结果回源核权。|删除或撤回共享后旧索引不再泄露摘要，组合筛选数量与明细一致。
+meilisearch/meilisearch|自托管|为业务记录提供快速全文检索、纠错和分类过滤。
+typesense/typesense|自托管|需明确字段类型、排序权重与分面统计时调研。
+>前端模糊搜索|assets supplies warehouse restaurant crm rooms learning|只对已授权的本地列表建索引，为编号保留精确匹配。|输入名称片段可定位记录，同名项目按编号区分，清空后恢复完整列表。
+krisk/Fuse|浏览器,Node.js|对小规模对象列表设置模糊匹配阈值和字段权重。
+nextapps-de/flexsearch|浏览器,Node.js|数据量增大时评估本地索引、分词与查询耗时。
+>角色与数据权限|expense leave onboarding supplies tickets crm drawings handover appointments assets|服务端按身份、资源和操作执行校验，列表、详情和导出遵循同一权限。|调岗后原用户不能再打开旧部门文件，主管仍可按授权范围访问。
+apache/casbin|Go|按角色和策略表达业务对象的读写与审批权限。
+openfga/openfga|自托管|按用户、组织、文件夹和对象之间的关系判断访问权限。
+>统一登录与身份接入|onboarding attendance learning appointments handover subscriptions|把身份认证与业务授权分开，处理会话过期、人员停用与退出。|停用模拟账号后新请求不能取得业务数据，其他账号会话不受影响。
+keycloak/keycloak|自托管,Java|集中管理应用登录、身份提供方与组织用户。
+authelia/authelia|自托管|为自托管内部应用评估统一认证入口。
+>通知中心与多渠道提醒|appointments repairs tickets leave expense delivery onboarding orders|以业务事件号去重，维护接收人偏好、重试状态和消息模板。|同一事件重复投递只产生一条提醒，转派后仅新负责人收到后续消息。
+novuhq/novu|自托管,Node.js|需要通知工作流、收件箱和多渠道模板时评估社区功能。
+caronc/apprise|Python,命令行|从 Python 后端向多个通知通道发送简单提醒。
+>实时消息与状态刷新|tickets inspection delivery production restaurant repairs rooms|为事件增加序号和单据版本，重连后补齐缺失状态。|网络中断再恢复时状态追上服务器，新事件不会被迟到的旧事件覆盖。
+socketio/socket.io|Node.js,浏览器|已有 Node.js 应用，需双向事件与房间广播时接入。
+centrifugal/centrifugo|自托管,Go|将实时连接和频道分发独立为推送服务。
+@设备与行业数据
+>MQTT 设备消息|inspection production fieldwork delivery warehouse|为设备分配独立主题，记录采集时间与序号，先用模拟消息回放。|重复收到同一条读数只写入一次，设备离线有明确标记。
+mqttjs/MQTT.js|Node.js,浏览器|在 JavaScript 客户端订阅设备状态和告警主题。
+eclipse-mosquitto/mosquitto|自托管,C|需要本地 MQTT 消息代理时与客户端配套部署。
+>OPC UA 工业采集|production inspection|从模拟服务只读订阅点位，映射设备编号、单位、质量状态和时间戳。|模拟点位断连后停止更新，界面标明读数已过期，重连后恢复。
+node-opcua/node-opcua|Node.js,TypeScript|用 Node.js 服务对接 OPC UA 数据与订阅事件。
+open62541/open62541|C,C++|在本地设备或边缘程序中集成 OPC UA 协议栈。
+>Modbus 仪表读取|inspection production fieldwork|使用模拟仪表只读样例，配置寄存器映射、字节序和倍率。|对同一份模拟输入核对单位与小数位，超时不能写成零值。
+pymodbus-dev/pymodbus|Python|用 Python 实现仪表数据读取和模拟环境联调。
+stephane/libmodbus|C|在本地采集程序中对接 Modbus 通信接口。
+>医疗信息交换 FHIR|appointments supplies|用虚构样本验证对象引用、字段映射和接口版本，只评估信息交换。|同一条模拟记录重复导入不新增副本，引用缺失时给出具体字段错误。
+hapifhir/hapi-fhir|Java|为 Java 服务解析、构造或校验 FHIR 资源。
+FirelyTeam/firely-net-sdk|.NET|在 .NET 中使用类型化模型处理 FHIR 数据。
+>医疗影像浏览 DICOM|appointments|使用公开模拟影像，按检查和序列组织只读预览，单独处理访问权限。|切换两组虚构记录时，上一组的图像和标注不会残留。
+OHIF/Viewers|浏览器,React|需要完整影像浏览工作区时研究现有查看器架构。
+cornerstonejs/cornerstone3D|浏览器,TypeScript|需要在已有页面嵌入自定义影像视窗和交互工具时评估。
+@后台集成与运行
+>后台任务与失败重试|orders subscriptions reconcile learning drawings expense harvest|大批量任务返回任务号，记录进度、重试次数和失败原因。|导出中断后可恢复，重复提交同一批次不生成两份结果。
+taskforcesh/bullmq|Node.js|用 Redis 队列管理 Node.js 后台作业与重试。
+celery/celery|Python|在 Python 服务中分发异步任务，按队列拆分工作进程。
+>定时调度与周期任务|subscriptions inspection attendance reconcile rooms leave fieldwork|明确执行时区、漏跑补偿、并发互斥与上次成功时间。|模拟任务执行期间重启，恢复后相同周期不会重复结算。
+quartz-scheduler/quartz|Java|需要持久化调度与复杂触发规则时调研。
+node-schedule/node-schedule|Node.js|进程内轻量定时任务，另行处理重启后的任务恢复。
+>接口文档与联调|orders tickets subscriptions warehouse appointments crm|将接口规范与示例数据同版本发布，独立配置测试环境。|参数变更后文档和示例同步更新，演示页面不会向生产环境提交数据。
+swagger-api/swagger-ui|浏览器|从 OpenAPI 规范生成可交互的接口调试页面。
+Redocly/redoc|浏览器|以分栏阅读方式呈现参数定义和响应示例。
+>系统连接与数据编排|warehouse orders supplies reconcile delivery inspection|标明每个来源系统、转换规则、失败队列和重放方式。|模拟上游字段更名，异常记录单独保留，正常记录仍可处理。
+node-red/node-red|Node.js,自托管|用可视化节点串接设备消息、接口和数据转换。
+apache/camel|Java|在 JVM 服务中组织多协议路由与系统集成。
+>运行监控与追踪|orders subscriptions delivery inspection production tickets|将请求编号沿服务调用传递，采集耗时和错误位置，排除敏感字段。|模拟一次下游超时，能定位失败环节，日志不包含业务原文或用户凭证。
+open-telemetry/opentelemetry-js|Node.js,浏览器|为 JavaScript 应用采集链路和指标。
+open-telemetry/opentelemetry-python|Python|为 Python 接口和后台作业接入可观测性数据。
+@界面与移动端
+>后台管理界面|crm assets quotes stores orders subscriptions onboarding repairs|统一页面导航、列表、详情抽屉与编辑表单，按角色控制操作入口。|键盘可完成创建和编辑，窄屏下操作列不遮挡内容，保存失败保留输入。
+ant-design/ant-design|React|以 React 生态的业务组件搭建后台管理界面。
+element-plus/element-plus|Vue|为 Vue 3 后台提供表单、表格、弹窗和导航组件。
+>移动端业务页面|delivery inspection fieldwork restaurant repairs attendance leave assets|把高频动作靠近拇指操作区，弱网时显示提交状态并允许恢复草稿。|窄屏下可完成填报，连续点击只提交一次，切换页面再回来仍保留草稿。
+ant-design/ant-design-mobile|React|在 React 移动网页中组合选择器、列表和弹出层。
+youzan/vant|Vue|以 Vue 移动端组件搭建门店、仓库和现场作业页。
