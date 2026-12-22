@@ -172,12 +172,16 @@ def render(paths, notes):
         if not article["zh"]:
             article["mt"] = machine.get(key(article["title"]), "")
     coding = read(ROOT / "coding.json", dict(checked="", items=[], tasks={}, missing=[]))
-    for row in coding["items"]:
+    from systems import scenarios
+    coding["industries"] = scenarios()
+    coding.pop("seen", None)
+    for row in coding["items"] + coding.get("recent", []):
         row["summary"] = row["summary"] or notes.get(row["name"], "")
         if not row["summary"]:
             row["mt"] = machine.get(key(row["description"]), "")
     parts = {
         "CODING": inline(coding),
+        "SYSTEMS": (ROOT / "systems.js").read_text(encoding="utf-8"),
         "RESOURCES": (ROOT / "resources.js").read_text(encoding="utf-8"),
         "GROWTH": (ROOT / "growth.js").read_text(encoding="utf-8"),
         "STYLE": (ROOT / "style.css").read_text(encoding="utf-8"),

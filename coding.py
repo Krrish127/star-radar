@@ -6,6 +6,7 @@ import re
 import subprocess
 from urllib.parse import urlencode
 
+from systems import additions, scenarios
 from discovery import PROMOTION
 from tracker import ROOT, extract, read, save
 
@@ -46,6 +47,8 @@ SIGNALS = {
 }
 NOISE = re.compile(r'awesome[- ]|curated list|collection of links|viral|video generation|game agent|'
                    r'marketing|health data|scientific figure|revenue|earn money|free credits|短剧|游戏|赚钱|免费额度', re.I)
+INDUSTRIES = {g['topic']: g for g in scenarios()}
+SIGNALS.update({t: g['signal'] for t, g in INDUSTRIES.items()})
 ERRORS = (OSError, subprocess.SubprocessError, KeyError, ValueError, TypeError)
 
 
@@ -153,6 +156,9 @@ def collect(now, previous, get=api):
     offset = day.toordinal() % 4
     topics = dict(DAILY, **{t: ('项目', s) for t, s in ROTATION.items()})
     scheduled = set(DAILY) | set(list(ROTATION)[offset::4])
+    # At most 10 searches per collection, including two industry topics.
+    topics.update({t: ('项目', '行业应用') for t in INDUSTRIES})
+    scheduled.update(list(INDUSTRIES)[day.toordinal() % 7::7])
     for topic, (kind, stage) in topics.items():
         batch = None
         if topic in scheduled:
@@ -169,7 +175,8 @@ def collect(now, previous, get=api):
                 rows.append(row)
     if not any(r['asOf'] == str(day) for r in rows) or not any(not r['topic'] for r in rows):
         raise ValueError('采集失败，沿用上次开发资源')
-    return dict(checked=now.isoformat(timespec='minutes'), tasks=tasks, items=rows, missing=sorted(missing))
+    return dict(checked=now.isoformat(timespec='minutes'), tasks=tasks, items=rows,
+                missing=sorted(missing), **additions(previous, rows, day))
 
 
 if __name__ == '__main__':

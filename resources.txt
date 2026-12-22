@@ -72,3 +72,38 @@ astral-sh/ruff|项目|快速检查并格式化生成的 Python 代码。
 docker/compose|项目|用配置文件组装应用、数据库和依赖服务。
 open-telemetry/opentelemetry-js|SDK|给 JavaScript 服务接入链路追踪与指标采集。
 cloudflare/skills|Skill|查看云端应用开发、配置和部署相关技能。
+[行业应用] 用模拟数据跑通一个行业流程，核对角色权限、异常分支和状态记录。
+frappe/erpnext|项目|从 ERP 入手，研究物料、生产工单和出入库单之间的数据关系。
+odoo/odoo|项目|以模块化业务应用为样本，比较销售、采购、库存及生产单据如何衔接。
+inventree/InvenTree|项目|从零部件、物料清单和库存流水研究批次与装配追踪。
+frePPLe/frepple|项目|研究供应链排程中如何表达产能、交期和物料约束。
+thingsboard/thingsboard|项目|参考物联网设备台账、遥测数据和告警面板的组织方式。
+medusajs/medusa|项目|参考模块化电商后端如何拆分商品、购物车、订单和履约。
+saleor/saleor|项目|从 GraphQL 接口研究多渠道商品、订单和库存管理。
+opensourcepos/opensourcepos|项目|参考门店收银、商品库存和销售报表的联动。
+openboxes/openboxes|项目|研究仓库收发货、库位调拨和库存记录。
+fleetbase/fleetbase|项目|参考物流订单、司机派单和运单状态的组织方式。
+traccar/traccar|项目|研究车辆定位、轨迹回放和位置事件如何接入调度系统。
+frappe/education|项目|参考学校管理系统的学生档案、课程、排课和考勤。
+moodle/moodle|项目|研究课程、学习活动、作业和成绩的组织方式。
+GibbonEdu/core|项目|从学校管理平台研究学生、班级、课表和教师权限。
+openmrs/openmrs-core|项目|参考医疗信息系统的人员档案、服务地点和访问记录设计。
+openemr/openemr|项目|研究诊所的日程安排、预约登记和工作人员权限。
+earthians/marley|项目|参考医疗机构的服务单据、预约与后台管理流程。
+opf/openproject|项目|研究项目分解、里程碑、依赖关系和任务协作。
+frappe/helpdesk|项目|参考服务工单的受理、分派、回复和关闭流程。
+glpi-project/glpi|项目|从 IT 服务管理研究设备、工单与维护历史的关联。
+grokability/snipe-it|项目|研究资产标签、领用、归还和责任人变更。
+frappe/crm|项目|参考销售团队的线索、客户、商机和跟进记录。
+twentyhq/twenty|项目|研究如何用可配置的对象、字段和视图搭建客户管理系统。
+chatwoot/chatwoot|项目|研究来自多个渠道的客户会话如何统一分配和协作处理。
+getlago/lago|项目|研究用量事件、计费规则和账单的关联。
+killbill/killbill|项目|参考订阅生命周期、出账和支付事件的分层设计。
+Qloapps/QloApps|项目|参考酒店房型、可订日期和预订记录的管理方式。
+tastyigniter/TastyIgniter|项目|研究在线点餐、餐桌预订和门店订单管理。
+farmOS/farmOS|项目|研究农场如何按地块、资产和作业记录组织生产数据。
+frappe/hrms|项目|从人事系统研究员工档案、假勤、费用和审批单据。
+orangehrm/orangehrm|项目|参考组织架构、人员信息与休假管理。
+kimai/kimai|项目|研究按客户、项目和活动记录工时并形成汇总。
+zammad/zammad|项目|研究工单队列、处理时限、转派和历史对话。
+projectsend/projectsend|项目|参考面向客户的文件分发、分组和下载权限设计。

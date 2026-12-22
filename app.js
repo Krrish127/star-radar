@@ -154,7 +154,8 @@ for(const date of dates){
     if(!latest.has(r.id))latest.set(r.id,r)
   }
 }
-for(const r of resources.items){
+resources.recent??=[];
+for(const r of [...resources.items,...resources.recent]){
   r.category=classify(r);
   if(!latest.has(r.id)||latest.get(r.id).asOf<r.asOf)latest.set(r.id,r)
 }
@@ -472,7 +473,7 @@ function newsItem(item,list){
   originalText(bottom,item,true)
 }
 function dataset(){
-  if(tab==='coding')return resources.items;
+  if(tab==='coding')return resourceMode==='industry'?[]:resourceDataset();
   if(tab==='news')return recommended?rankNews(headlines,newsInterests):headlines;
   if(tab==='growth')return growthData().rows;
   if(tab==='saved')return [...bookmarks.values()];
@@ -484,6 +485,13 @@ function dataset(){
 }
 function render(){
   const coding=tab==='coding',growth=tab==='growth';
+  if(coding&&resourceMode==='industry'){
+    $('stamp').textContent='资源检查 '+resources.checked.slice(0,16).replace('T',' ')+'  北京时间';
+    $('count').textContent=bookmarks.size;
+    $('rows').replaceChildren();selection=[];
+    $('hint').textContent='行业方案使用模拟数据。项目供调研参考，接入前请验证业务规则、许可与运行条件。';
+    return
+  }
   if(coding)for(const btn of $('kinds').children)btn.setAttribute('aria-pressed',String(btn.dataset.kind===resourceKind));
   const articles=tab==='news',items=dataset();
   const q=$('query').value.trim().toLowerCase(),lang=$('lang').value,sort=$('order').value;
@@ -509,7 +517,11 @@ function render(){
       if(!matchesResource(r))return false;
       const paths=skillLinks(r,q,category);
       if(category&&category!==r.stage&&!paths.length)return false;
-      fields.push(r.kind,r.stage,r.topic,...paths)
+      fields.push(r.kind,r.stage,r.topic,...paths);
+      if(r.stage==='行业应用')for(const group of resources.industries){
+        if(group.topic===r.topic)fields.push(group.title);
+        for(const c of group.cases)if(c.refs.includes(r.name))fields.push(group.title,c.name,c.fields)
+      }
     }
     if(tab==='saved'){
       const entry=studyEntry(r);
@@ -522,7 +534,7 @@ function render(){
   };
   const visible=items.filter(matches);
   if(coding&&sort==='workflow'){
-    visible.sort((a,b)=>categories.indexOf(a.stage)-categories.indexOf(b.stage))
+    if(!resourceMode)visible.sort((a,b)=>categories.indexOf(a.stage)-categories.indexOf(b.stage))
   }else if(coding&&sort==='pushed')visible.sort((a,b)=>b.pushed.localeCompare(a.pushed));
   else if(tab==='saved'&&sort==='edited')visible.sort((a,b)=>studyEntry(b).edited-studyEntry(a).edited||b.stars-a.stars);
   else if(!articles&&sort!=='match')visible.sort((a,b)=>sort==='created'?b.created.localeCompare(a.created):
@@ -561,7 +573,7 @@ function render(){
     '净增按相邻两天的快照计算，缺少记录时显示「—」。分类由关键词匹配，项目功能请以原仓库为准。';
   const list=$('rows');list.replaceChildren();
   if(!visible.length)node(list,'div','empty',articles&&recommended&&(q||category)?'推荐中暂无匹配结果，试试全部资讯。':items.length?'没有匹配的结果，试试重置筛选。':
-    coding?'开发资源暂未更新。':growth?'该区间暂无可比较的增长项目，试试其他日期或区间。':tab==='picks'?'当日没有新秀样本，请选择其他日期。':tab==='saved'?'还没有收藏。在发现项目中点击书签即可保存。':articles?(recommended?'暂无推荐，可切换到「全部 · 按时间」查看。':'暂无资讯，请稍后查看。'):'当日暂无解读，试试其他日期。');
+    coding?(resourceMode==='weekly'?'近 7 天暂无首次收录的项目。':'开发资源暂未更新。'):growth?'该区间暂无可比较的增长项目，试试其他日期或区间。':tab==='picks'?'当日没有新秀样本，请选择其他日期。':tab==='saved'?'还没有收藏。在发现项目中点击书签即可保存。':articles?(recommended?'暂无推荐，可切换到「全部 · 按时间」查看。':'暂无资讯，请稍后查看。'):'当日暂无解读，试试其他日期。');
   if(!items.length&&tab==='saved')node(list.firstChild,'a','findProjects','去发现项目 →').href='#explore';
   visible.forEach((r,i)=>coding?resourceCard(r,list):articles?newsItem(r,list):project(r,i,list))
 }
@@ -599,7 +611,7 @@ function navigate(){
   saveFilters();
   const pages={
     explore:['GitHub 新项目榜','近 7 天创建的公开仓库，按星标总数取前 30 名。日期按世界时计算。'],
-    coding:['开发资源','从需求设计到测试交付，按开发环节查找 SDK、Skill、MCP 和开源工具。'],
+    coding:['开发资源','按行业系统或开发环节查找项目、SDK、Skill 和 MCP，比较方案并导出调研清单。'],
     growth:['星标飙升榜','比较热门项目和新秀的星标变化，按净增或增长率发现潜力项目。'],
     picks:['新秀推荐','发现热门榜之外的早期项目，近 7 天创建，拥有 10–499 个星标。'],
     insights:['AI 项目解读','从项目说明了解使用场景、上手门槛和项目局限。'],
@@ -610,11 +622,15 @@ function navigate(){
   if($('journal').open)closeNote();
   if($('inspector').open)$('inspector').close();
   const shared=parseShared(hash);
-  tab=Object.hasOwn(pages,hash)?hash:'explore';
+  tab=hash.startsWith('coding/')?'coding':Object.hasOwn(pages,hash)?hash:'explore';
+  if(tab==='coding'&&navigate.codingHash!==hash){
+    tabFilters.delete('coding');navigate.codingHash=hash
+  }
   $('offlineCopy').hidden=location.protocol!=='file:';
   $('onlineSite').hash=tab==='saved'?'explore':tab;
   const news=tab==='news',coding=tab==='coding';
-  $('codingPanel').hidden=!coding;
+  setupResources(hash);
+  if(coding&&resourceMode)$('onlineSite').hash=hash;
   $('growthPanel').hidden=tab!=='growth';
   for(const opt of $('order').options){
     if(['gain','rate'].includes(opt.value))opt.hidden=tab!=='growth';
@@ -657,6 +673,7 @@ $('download').onclick=()=>{
 };
 window.addEventListener('keydown',event=>{
   if(document.querySelector('dialog[open]'))return;
+  if(tab==='coding'&&resourceMode==='industry')return;
   if(event.key==='/'&&!event.ctrlKey&&!event.metaKey&&!event.altKey&&document.activeElement!==$('query')){
     event.preventDefault();$('query').focus()
   }

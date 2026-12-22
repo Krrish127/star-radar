@@ -131,7 +131,7 @@ function openDetails(row,sequence){
   chinese(section,row,'description');
   if(row.stage){
     const stage=tab==='coding'&&category||row.stage;
-    node(section,'p','trial',stage+' · '+(resources.tasks[stage]||''));
+    node(section,'p','trial',scene?evaluateFor(scene,row):stage+' · '+(resources.tasks[stage]||''));
     showSkills(section,row)
   }
   const actions=node(section,'div','projectActions');
@@ -209,6 +209,10 @@ function openComparison(rows){
   ];
   if(rows.some(r=>r.stage))fields.splice(2,0,
     ['开发环节',r=>r.stage||'—'],['资源类型',r=>r.kind||'—'],['最近推送',r=>r.pushed||'—']);
+  if(scene&&rows.every(r=>scenePosition(scene,r)>=0)){
+    fields.unshift(['调研重点',r=>evaluateFor(scene,r)]);
+    summary.textContent=scene.name+' · '+scene.check+'  分享链接仅包含仓库。'
+  }
   for(const [label,read] of fields){
     if(label==='昨日净增'&&rows.every(r=>r.stage))continue;
     if(['对比起点','区间净增','增长率'].includes(label)&&!rows.some(r=>r.from))continue;

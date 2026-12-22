@@ -11,3 +11,22 @@ const report=researchReport([row],{'测试与评估':'用例验证'},'2026-12-22
 assert.match(report,/webapp-testing\/SKILL.md/);
 assert.match(report,/用例验证/);
 assert.doesNotMatch(report,/PRIVATE|docx|\n# injected|\[link\]\(/);
+
+const {resolveScene,caseRows,briefFor,weeklySummary,systemReport}=require('./systems.js');
+const groups=[{topic:'warehouse',title:'仓储',cases:[{
+  slug:'stock',name:'库存',refs:['a/one','b/two','c/three','d/four'],roles:'库管',flow:'入库 → 出库',
+  focus:['库位管理','批次追溯'],fields:'批号',check:'重复点击只出库一次'
+}]}];
+const current=resolveScene(groups,'stock');
+assert.equal(resolveScene(groups,'invalid'),null);
+const items=[{name:'e/five',topic:'warehouse'},{name:'b/two'},{name:'a/one'},{name:'x/new',topic:'education'}];
+const selected=caseRows({items},current);
+assert.deepEqual(selected.map(r=>r.name),['a/one','b/two','e/five']);
+assert.match(briefFor(current),/库管.*|批号/);
+assert.match(systemReport(current,selected),/批次追溯/);
+assert.match(systemReport(current,selected),/重复点击只出库一次/);
+assert.match(weeklySummary({since:'2026-12-16',checked:'2026-12-22'},[row]).join(' '),/首次收录 1 个仓库/);
+
+const book=require('./systems.js').caseBook(groups);
+assert.ok(book.indexOf('独立验收')<book.indexOf('重复点击只出库一次'));
+assert.match(book,/github.com\/a\/one/);

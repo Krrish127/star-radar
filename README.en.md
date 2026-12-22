@@ -14,6 +14,8 @@ The growth view ranks positive gains against the previous day, three days ago, o
 
 ## Developer resources
 
+Browse [industry systems](https://krrish127.github.io/star-radar/#coding/industry) to compare reference projects and copy example requirements with acceptance tests. The [weekly view](https://krrish127.github.io/star-radar/#coding/weekly) tracks first appearances by repository ID over seven Beijing calendar days. Industry topics rotate in pairs over a week. The site does not send requirements to any model.
+
 Explore SDKs, Skill repositories, MCP servers and development tools by engineering task. The catalog combines a [watchlist](resources.txt) with daily GitHub topic searches and a four-day rotation for additional topics. Only repositories with matching skill files appear under Skill. File paths and GitHub metadata do not establish safety, compatibility or permission to use a component. Export the filtered results as a Markdown evaluation checklist without private notes.
 
 ## How it runs

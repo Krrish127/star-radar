@@ -111,5 +111,11 @@
   "complydoc/complydoc": "对比文档加载器，追踪并评估实际传给模型的内容。",
   "hubastard/speedrun": "对移动应用和网页执行跨平台端到端自动化测试。",
   "e2e-inc/e2e": "通过元素定位和自然语言步骤组合测试网页、移动和桌面应用。",
-  "mobile-next/mobilewright": "用统一接口测试 iOS 和 Android 应用，支持模拟器和真机。"
+  "mobile-next/mobilewright": "用统一接口测试 iOS 和 Android 应用，支持模拟器和真机。",
+  "crateosai/warehouse-twin": "通过模拟仓库的布局和作业事件，研究仓内流程。",
+  "NVIDIA-AI-Blueprints/Multi-Agent-Intelligent-Warehouse": "参考智能仓储中多个智能体如何协作处理任务。",
+  "samirsaci/picking-route": "研究如何通过订单合批改进仓库拣货路径。",
+  "PerpetualSoftware/pad": "研究面向智能体协作的项目管理方式。",
+  "lagowski/ClaudeAutoPM": "用编程助手组织项目规划与任务跟踪。",
+  "makeplane/plane": "参考项目看板、工作项和研发周期如何衔接。"
 }

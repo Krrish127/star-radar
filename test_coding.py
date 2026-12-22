@@ -16,7 +16,7 @@ class CodingTest(unittest.TestCase):
     def test_catalog_coverage(self):
         tasks, seeds = coding.catalog()
         self.assertEqual(set(tasks), {item[1] for item in seeds.values()})
-        self.assertEqual(set(coding.SIGNALS), set(coding.DAILY) | set(coding.ROTATION))
+        self.assertEqual(set(coding.SIGNALS), set(coding.DAILY) | set(coding.ROTATION) | set(coding.INDUSTRIES))
         self.assertTrue(set(coding.ROTATION.values()) <= set(tasks))
 
     def test_only_regular_skill_files(self):
