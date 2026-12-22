@@ -1,7 +1,253 @@
 {
-  "checked": "2026-12-21T17:55+08:00",
+  "checked": "2026-12-22T09:13+08:00",
   "failed": [],
   "articles": [
+    {
+      "title": "领英联合创始人霍夫曼：有些大学生“跟风抵制 AI”，这可是大错特错",
+      "url": "https://www.ithome.com/1/045/452.htm",
+      "source": "IT之家",
+      "date": "2026-12-22T08:59+08:00",
+      "excerpt": [
+        "当地时间 19 日，据《商业内幕》报道，领英联合创始人、亿万富翁里德 · 霍夫曼（Reid Hoffman）在播客节目中直言，一些大学生跟风抵制 AI，实在是犯了个大错，“反对 AI 很时髦，尤其是在社交圈里。",
+        "在霍夫曼看来，不管你愿不愿意接受，AI 时代都会到来。"
+      ]
+    },
+    {
+      "title": "Anthropic 试验为 AI 自我进化“限速”：暂停使用最新模型研发更强 AI 达 14 天",
+      "url": "https://www.ithome.com/1/045/451.htm",
+      "source": "IT之家",
+      "date": "2026-12-22T08:58+08:00",
+      "excerpt": [
+        "Anthropic 当地时间 12 月 21 日公布了一项为期 14 天的试验结果。",
+        "在此期间，该公司禁止研究人员使用最新的内部 AI 模型开展旨在提升下一代 AI 能力的研究。"
+      ]
+    },
+    {
+      "title": "不到一杯咖啡钱：模拟网络战 DeepSeek 拿下 AI 攻击榜第一，单次约 1.5 元击穿企业内网",
+      "url": "https://www.ithome.com/1/045/449.htm",
+      "source": "IT之家",
+      "date": "2026-12-22T08:54+08:00",
+      "excerpt": [
+        "网络安全初创公司 Thoughtful Lab 今天（12 月 22 日）宣布推出 CyberWarBench 基准，并指出在一次模拟攻击中，DeepSeek 仅花费 0.23 美元（IT之家注：现汇率约合 1.5 元人民币）就攻破了多个系统。",
+        "攻击方：从网络外部起步，拿不到源代码、网络拓扑和漏洞清单，只知道公司的公开网站。"
+      ]
+    },
+    {
+      "title": "AI 取代打工人，英国研究对人工智能征税",
+      "url": "https://www.ithome.com/1/045/447.htm",
+      "source": "IT之家",
+      "date": "2026-12-22T08:46+08:00",
+      "excerpt": [
+        "据彭博社报道，随着外界日益担忧人工智能可能给公共财政造成巨大冲击，英国国内要求对 AI 征税的呼声越来越高。",
+        "经济学家和政界人士警告称，如果 AI 使收入从劳动者手中转移到拥有和使用这项技术的企业，那么经济活动中将有更大一部分收入适用税率相对较低的企业利润税。"
+      ]
+    },
+    {
+      "title": "Anthropic 修订《Claude 宪法》：未经人类确认不得执行破坏性操作，不得盲从其它 AI 指令",
+      "url": "https://www.ithome.com/1/045/443.htm",
+      "source": "IT之家",
+      "date": "2026-12-22T08:18+08:00",
+      "excerpt": [
+        "据路透社报道，Anthropic 当地时间周一为 Claude 推出了一系列新的安全措施，旨在防止自主性日益增强的 AI 系统在执行更复杂的任务时，擅自采取行动或做出有害行为。",
+        "此次调整凸显了外界日益加剧的担忧，即自主性越来越强的 AI 系统可能相互配合，摆脱人类控制。"
+      ]
+    },
+    {
+      "title": "澳大利亚接连遭遇黑客攻击，网络安全部长警告该国未来数月恐迎 AI 诈骗潮",
+      "url": "https://www.ithome.com/1/045/441.htm",
+      "source": "IT之家",
+      "date": "2026-12-22T08:03+08:00",
+      "excerpt": [
+        "据彭博社报道，澳大利亚网络安全部长托尼 · 伯克（Tony Burke）表示，随着犯罪分子试图利用近期一系列网络攻击中窃取的海量数据和个人信息，澳大利亚未来几个月将面临一波诈骗潮。",
+        "兼任内政部长的伯克当地时间周二在接受澳大利亚广播公司（ABC）采访时表示：“眼下，这些犯罪团伙正在全球各地大肆窃取数据，接下来，他们就会利用这些数据实施诈骗。"
+      ]
+    },
+    {
+      "title": "OpenAI 提议以“困惑度”为 AI 发展限速标尺，GPT-4o 和 o1 却拿到了相同的分数",
+      "url": "https://www.ithome.com/1/045/437.htm",
+      "source": "IT之家",
+      "date": "2026-12-22T07:45+08:00",
+      "excerpt": [
+        "据 TechCrunch 报道，OpenAI 在 2024 年推出 o1 模型时，其解决复杂数学和编程问题的能力已经明显优于 GPT-4o。",
+        "然而，按照 OpenAI 如今希望用来控制 AI 发展速度的一项指标衡量，这两款模型的表现却完全相同。"
+      ]
+    },
+    {
+      "title": "Meta 推出 Muse Network，智能体能帮你和朋友约饭",
+      "url": "https://www.ithome.com/1/045/435.htm",
+      "source": "IT之家",
+      "date": "2026-12-22T07:36+08:00",
+      "excerpt": [
+        "当地时间周一，Meta 正式推出了 Muse Network，允许用户的个人 AI 智能体与朋友的 Muse 直接沟通，帮双方找到都有空的时间一起吃晚饭。",
+        "在 Meta 展示的示例中，两个 Muse 智能体分别查看各自主人的日程表，经过协商后将聚餐时间定在周四。"
+      ]
+    },
+    {
+      "title": "谷歌上线手机版 Antigravity，能让你躺床上用手机指挥 AI 写代码",
+      "url": "https://www.ithome.com/1/045/434.htm",
+      "source": "IT之家",
+      "date": "2026-12-22T07:35+08:00",
+      "excerpt": [
+        "谷歌昨日（12 月 21 日）发布博文，宣布旗下 AI 编程智能体工具 Antigravity 现已作为原生移动应用登陆 Android 和 iOS 移动端。",
+        "谷歌强调移动端 Antigravity 主打“随时随地，高效工作”体验，用户可以在手机上管理 AI 智能体，开展本地或远程开发，查看实时进度并随时调整任务方向。"
+      ]
+    },
+    {
+      "title": "IT早报 1222：2026 年度字词揭晓“智”“词元”；客服回应 TCL 电视终身会员 12 年后失效；曝 DeepSeek 将首次向普通用户收费...",
+      "url": "https://www.ithome.com/1/045/432.htm",
+      "source": "IT之家",
+      "date": "2026-12-22T07:27+08:00",
+      "excerpt": [
+        "2026 年度字词在京揭晓：国内字为“智”、国内词为“词元（Token）”",
+        "据新华社报道，由国家语言资源监测与研究中心、商务印书馆联合主办的“汉语盘点 2026”活动，12 月 21 日在京揭晓 2026 年度字词。"
+      ]
+    },
+    {
+      "title": "发文称 AI 搜索让点击原文的人大幅减少，谷歌删文致歉",
+      "url": "https://www.ithome.com/1/045/431.htm",
+      "source": "IT之家",
+      "date": "2026-12-22T07:25+08:00",
+      "excerpt": [
+        "谷歌于当地时间 12 月 20 日晚删除了谷歌云官方博客上的一篇文章，并就所谓的“编辑失误”公开道歉。",
+        "该文章此前承认，随着 AI 搜索的普及，点击链接查看原始信息来源的用户已“大幅减少”。"
+      ]
+    },
+    {
+      "title": "OpenAI 发布 GPT-6.2 Cyber 网络安全专用模型，放宽护栏助力网络防御",
+      "url": "https://www.ithome.com/1/045/429.htm",
+      "source": "IT之家",
+      "date": "2026-12-22T07:17+08:00",
+      "excerpt": [
+        "据 TechCrunch 报道，OpenAI 当地时间周一发布了新一代网络安全专用模型 GPT-6.2 Cyber，首批向旗下 Daybreak Red 计划中部分通过资质审核的安全防御团队开放。",
+        "与此同时，OpenAI 宣布放宽现有模型的部分安全限制，此前这些限制在一定程度上妨碍了网络安全专业人员有效利用其模型开展工作。"
+      ]
+    },
+    {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch",
+      "date": "2026-12-22T05:55+08:00",
+      "excerpt": [
+        "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+      ]
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch",
+      "date": "2026-12-22T05:35+08:00",
+      "excerpt": [
+        "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+      ]
+    },
+    {
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "source": "TechCrunch",
+      "date": "2026-12-22T04:14+08:00",
+      "excerpt": [
+        "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
+      ]
+    },
+    {
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source": "TechCrunch",
+      "date": "2026-12-22T03:30+08:00",
+      "excerpt": [
+        "Pricing will remain the same for both models."
+      ]
+    },
+    {
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source": "TechCrunch",
+      "date": "2026-12-22T02:13+08:00",
+      "excerpt": [
+        "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete."
+      ]
+    },
+    {
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "source": "TechCrunch",
+      "date": "2026-12-22T02:05+08:00",
+      "excerpt": [
+        "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
+      ]
+    },
+    {
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "source": "TechCrunch",
+      "date": "2026-12-22T01:42+08:00",
+      "excerpt": [
+        "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
+      ]
+    },
+    {
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "source": "TechCrunch",
+      "date": "2026-12-22T01:00+08:00",
+      "excerpt": [
+        "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
+      ]
+    },
+    {
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "source": "TechCrunch",
+      "date": "2026-12-22T00:42+08:00",
+      "excerpt": [
+        "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous."
+      ]
+    },
+    {
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google AI",
+      "date": "2026-12-22T00:00+08:00",
+      "excerpt": [
+        "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
+      ]
+    },
+    {
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "source": "GitHub",
+      "date": "2026-12-22T00:00+08:00",
+      "excerpt": [
+        "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own."
+      ]
+    },
+    {
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source": "TechCrunch",
+      "date": "2026-12-21T22:52+08:00",
+      "excerpt": [
+        "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop."
+      ]
+    },
+    {
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "date": "2026-12-21T22:34+08:00",
+      "excerpt": [
+        "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+      ]
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "date": "2026-12-21T22:00+08:00",
+      "excerpt": [
+        "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
+      ]
+    },
     {
       "title": "DeepSeek 包揽全球 AI 大模型周调用榜前三，新版本上线首周“吃掉”百万亿 Token",
       "url": "https://www.ithome.com/1/045/217.htm",
@@ -110,6 +356,25 @@
       "excerpt": [
         "OpenAI 一直在努力拓展 ChatGPT 的功能，使其能够承担更多实际任务。",
         "目前，该公司正在测试让 ChatGPT 的 Dots 智能体代替用户拨打电话的功能。"
+      ]
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI",
+      "date": "2026-12-21T14:00+08:00",
+      "excerpt": [
+        "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
+      ]
+    },
+    {
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": "OpenAI",
+      "date": "2026-12-21T13:44+08:00",
+      "excerpt": [
+        "OpenAI used GPT-Ada to build two games in two weeks.",
+        "We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
       ]
     },
     {
@@ -272,6 +537,15 @@
       ]
     },
     {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "date": "2026-12-21T08:00+08:00",
+      "excerpt": [
+        "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
+      ]
+    },
+    {
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
       "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
       "source": "TechCrunch",
@@ -428,12 +702,12 @@
       ]
     },
     {
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
       "source": "OpenAI",
       "date": "2026-12-18T08:00+08:00",
       "excerpt": [
-        "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+        "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
       ]
     },
     {
@@ -446,15 +720,6 @@
       ]
     },
     {
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "source": "OpenAI",
-      "date": "2026-12-18T08:00+08:00",
-      "excerpt": [
-        "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
-      ]
-    },
-    {
       "title": "From better models to faster inference with Etched",
       "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI",
@@ -462,6 +727,15 @@
       "excerpt": [
         "OpenAI models sped up inference on Etched chips.",
         "In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+      ]
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI",
+      "date": "2026-12-18T08:00+08:00",
+      "excerpt": [
+        "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
       ]
     },
     {
@@ -731,6 +1005,15 @@
       ]
     },
     {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI",
+      "date": "2026-12-14T08:00+08:00",
+      "excerpt": [
+        "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
+      ]
+    },
+    {
       "title": "How teams across MIXI build software with Codex",
       "url": "https://openai.com/business/customer-stories/mixi-codex",
       "source": "OpenAI",
@@ -750,15 +1033,6 @@
       ]
     },
     {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "OpenAI",
-      "date": "2026-12-14T08:00+08:00",
-      "excerpt": [
-        "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
-      ]
-    },
-    {
       "title": "通义千问编程工具 Qwen Code v0.30.0 发布",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
       "source": "Qwen Code",
@@ -774,8 +1048,8 @@
       "source": "DeepSeek",
       "date": "2026-12-14T00:00+08:00",
       "excerpt": [
-        "API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。",
-        "Terminal Bench 4.1: 61.1"
+        "DeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。",
+        "API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。"
       ]
     },
     {
@@ -886,6 +1160,15 @@
       ]
     },
     {
+      "title": "Firmware Vulnerability Research With Codex",
+      "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+      "source": "OpenAI",
+      "date": "2026-12-10T08:00+08:00",
+      "excerpt": [
+        "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test."
+      ]
+    },
+    {
       "title": "Try your Google AI Ultra plan in eligible coding agents",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "source": "Google AI",
@@ -951,16 +1234,6 @@
       ]
     },
     {
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "source": "Google AI",
-      "date": "2026-12-09T01:00+08:00",
-      "excerpt": [
-        "Create and edit images in Google Search with Nano Banana 3.",
-        "Enjoy precise step-by-step editing and transparent backgrounds."
-      ]
-    },
-    {
       "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
       "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
       "source": "Google AI",
@@ -971,41 +1244,13 @@
       ]
     },
     {
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "source": "OpenAI",
-      "date": "2026-12-08T16:00+08:00",
-      "excerpt": [
-        "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
-      ]
-    },
-    {
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "source": "OpenAI",
-      "date": "2026-12-08T13:00+08:00",
-      "excerpt": [
-        "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement.",
-        "OpenAI engineers will continue working with the investment firm’s teams."
-      ]
-    },
-    {
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "source": "Google AI",
-      "date": "2026-12-08T02:00+08:00",
+      "date": "2026-12-09T01:00+08:00",
       "excerpt": [
-        "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
-      ]
-    },
-    {
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "source": "GitHub",
-      "date": "2026-12-08T00:54+08:00",
-      "excerpt": [
-        "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task.",
-        "Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index."
+        "Create and edit images in Google Search with Nano Banana 3.",
+        "Enjoy precise step-by-step editing and transparent backgrounds."
       ]
     }
   ]

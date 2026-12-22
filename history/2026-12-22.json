@@ -1,0 +1,881 @@
+{
+  "time": "2026-12-22T09:13+08:00",
+  "rows": [
+    {
+      "id": 1500835946,
+      "name": "anthropics/rattle",
+      "stars": 29769,
+      "language": "Rust",
+      "created": "2026-12-17",
+      "description": "",
+      "forks": 2409,
+      "topics": [],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": 1503277210,
+      "name": "the-shop/mitnc",
+      "stars": 19587,
+      "language": "其他",
+      "created": "2026-12-19",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "forks": 508,
+      "topics": [],
+      "license": null
+    },
+    {
+      "id": 1500399727,
+      "name": "jonathanmuller/NoModem",
+      "stars": 9560,
+      "language": "C",
+      "created": "2026-12-17",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "forks": 1199,
+      "topics": [],
+      "license": "AGPL-3.0"
+    },
+    {
+      "id": 1502548912,
+      "name": "Bndrwe/bob",
+      "stars": 2821,
+      "language": "Python",
+      "created": "2026-12-18",
+      "description": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+      "forks": 243,
+      "topics": [
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools",
+        "mcp",
+        "path-tracing",
+        "rattle",
+        "render",
+        "rendering"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1499332805,
+      "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "stars": 2653,
+      "language": "C++",
+      "created": "2026-12-16",
+      "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+      "forks": 423,
+      "topics": [],
+      "license": null
+    },
+    {
+      "id": 1499319429,
+      "name": "SirilLM/siri-llm",
+      "stars": 2509,
+      "language": "JavaScript",
+      "created": "2026-12-16",
+      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "forks": 297,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1499823223,
+      "name": "emberian/swarmholler",
+      "stars": 2295,
+      "language": "Python",
+      "created": "2026-12-16",
+      "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "forks": 253,
+      "topics": [],
+      "license": null
+    },
+    {
+      "id": 1501091344,
+      "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
+      "stars": 2228,
+      "language": "Python",
+      "created": "2026-12-17",
+      "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+      "forks": 3,
+      "topics": [
+        "ai-futa-generator",
+        "ai-futanari-generator",
+        "ai-girl",
+        "ai-waifu",
+        "aigirl",
+        "anime-downloader",
+        "anime-streaming",
+        "anime-tv",
+        "chatbots",
+        "desnude-ia"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1503106147,
+      "name": "khanhduytran0/3uFPSync",
+      "stars": 1967,
+      "language": "Python",
+      "created": "2026-12-19",
+      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "forks": 336,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1499238862,
+      "name": "TiElixir/blender-anything",
+      "stars": 1860,
+      "language": "Python",
+      "created": "2026-12-16",
+      "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "forks": 141,
+      "topics": [
+        "3d-reconstruction",
+        "agent-skills",
+        "blender",
+        "camera-tracking",
+        "claude-code",
+        "python"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1503702522,
+      "name": "Sudhendra/pretrain-index",
+      "stars": 1642,
+      "language": "TypeScript",
+      "created": "2026-12-19",
+      "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "forks": 446,
+      "topics": [
+        "ai-agents",
+        "cloudflare-pages",
+        "foundation-models",
+        "knowledge-base",
+        "llm",
+        "machine-learning",
+        "mcp",
+        "mcp-server",
+        "multimodal",
+        "pretraining"
+      ],
+      "license": null
+    },
+    {
+      "id": 1501017030,
+      "name": "51bodila/101-percent-of-astra-6.3",
+      "stars": 1505,
+      "language": "PowerShell",
+      "created": "2026-12-17",
+      "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+      "forks": 87,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1502267087,
+      "name": "stefaniaeth2/uncensored-ai-photo-video-generator",
+      "stars": 1449,
+      "language": "其他",
+      "created": "2026-12-18",
+      "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+      "forks": 2,
+      "topics": [
+        "adult-api",
+        "ai-image-generator-free",
+        "chatbot",
+        "chatbot-development",
+        "chatbots",
+        "nudity",
+        "uncensored-ai-image-video-generator"
+      ],
+      "license": null
+    },
+    {
+      "id": 1501058831,
+      "name": "erlansandi76/AI-Futa-Manhwa-Generator",
+      "stars": 1304,
+      "language": "Python",
+      "created": "2026-12-17",
+      "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+      "forks": 0,
+      "topics": [
+        "9anime",
+        "ai-futa-generator",
+        "ai-futanari-generator",
+        "ai-generated-futa",
+        "ai-generator-tools",
+        "ai-girlfriend",
+        "animepahe-anime",
+        "chub",
+        "crunchyroll-api",
+        "doujinshi"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1501052455,
+      "name": "arkanapatrick/AI-Waifu-Generator",
+      "stars": 1299,
+      "language": "Python",
+      "created": "2026-12-17",
+      "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+      "forks": 1,
+      "topics": [
+        "adult-api",
+        "ai-animation-generator",
+        "ai-companion",
+        "ai-image-generator-free",
+        "anime-api",
+        "anime-downloader",
+        "anime-streaming",
+        "anime-website",
+        "chatbot",
+        "desnude-ia"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1500150563,
+      "name": "web-casa/divemakeup",
+      "stars": 1279,
+      "language": "Go",
+      "created": "2026-12-17",
+      "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "forks": 88,
+      "topics": [
+        "ai-agent",
+        "byok",
+        "computer-use",
+        "computer-use-agent",
+        "desktop-agent",
+        "desktop-automation",
+        "gemini-live",
+        "linux",
+        "macos",
+        "mcp"
+      ],
+      "license": null
+    },
+    {
+      "id": 1498891528,
+      "name": "yushu-ing/MacOverseas",
+      "stars": 1276,
+      "language": "Swift",
+      "created": "2026-12-16",
+      "description": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
+      "forks": 97,
+      "topics": [
+        "cat-app",
+        "liquid-glass",
+        "macos",
+        "swiftui"
+      ],
+      "license": "GPL-3.0"
+    },
+    {
+      "id": 1503565304,
+      "name": "RitOnchain/opentick",
+      "stars": 1265,
+      "language": "HTML",
+      "created": "2026-12-19",
+      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "forks": 179,
+      "topics": [
+        "anthropic",
+        "rattle",
+        "self-hosted",
+        "tradingview-alternative"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1499845223,
+      "name": "xzx34/PaperDraw",
+      "stars": 1050,
+      "language": "Python",
+      "created": "2026-12-16",
+      "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+      "forks": 61,
+      "topics": [],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": 1499377149,
+      "name": "xuliang2024/lowb",
+      "stars": 877,
+      "language": "TypeScript",
+      "created": "2026-12-16",
+      "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+      "forks": 103,
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-pricing",
+        "ai-subscription",
+        "api-relay",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "cli",
+        "codex"
+      ],
+      "license": null
+    },
+    {
+      "id": 1503632356,
+      "name": "soci-art/3uFPSync-iOS",
+      "stars": 877,
+      "language": "Swift",
+      "created": "2026-12-19",
+      "description": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。",
+      "forks": 104,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1498578373,
+      "name": "naklecha/caramel-2",
+      "stars": 831,
+      "language": "Python",
+      "created": "2026-12-16",
+      "description": "Caramel-2, a voice model that runs on your MacBook",
+      "forks": 72,
+      "topics": [],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": 1504282385,
+      "name": "LEXUGE/robotic",
+      "stars": 830,
+      "language": "其他",
+      "created": "2026-12-20",
+      "description": "Block known Anthropic source networks",
+      "forks": 248,
+      "topics": [],
+      "license": null
+    },
+    {
+      "id": 1498974460,
+      "name": "huizhi-ai/AI-IAM",
+      "stars": 828,
+      "language": "Java",
+      "created": "2026-12-16",
+      "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+      "forks": 40,
+      "topics": [
+        "ai-agent",
+        "apisix",
+        "iam",
+        "litellm",
+        "mcp",
+        "oauth2",
+        "oidc",
+        "rbac",
+        "spring-boot",
+        "vue3"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1498552509,
+      "name": "fundotinc/joyride",
+      "stars": 796,
+      "language": "Kotlin",
+      "created": "2026-12-16",
+      "description": "Skydive foreground prototype for stock Android",
+      "forks": 184,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1501796371,
+      "name": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+      "stars": 750,
+      "language": "其他",
+      "created": "2026-12-18",
+      "description": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · ",
+      "forks": 26,
+      "topics": [],
+      "license": null
+    },
+    {
+      "id": 1500215143,
+      "name": "jd-opensource/AnyDive",
+      "stars": 692,
+      "language": "Python",
+      "created": "2026-12-17",
+      "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+      "forks": 63,
+      "topics": [],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": 1499814479,
+      "name": "facebookincubator/origami-oss",
+      "stars": 656,
+      "language": "Objective-C++",
+      "created": "2026-12-16",
+      "description": "Origami Open Source Software repository. Origami Studio is Meta's macOS design and prototyping tool for turning interface ideas into interactive experiences. Its purpose is to help designers explore, demonstrate and test how a product should behave on device.",
+      "forks": 54,
+      "topics": [],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": 1499065266,
+      "name": "DanielOu1208/stardive",
+      "stars": 621,
+      "language": "Swift",
+      "created": "2026-12-16",
+      "description": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
+      "forks": 106,
+      "topics": [
+        "ai-agent",
+        "ios",
+        "iphone",
+        "swift",
+        "voice-agent"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": 1498843022,
+      "name": "voyager-so/physika",
+      "stars": 610,
+      "language": "C++",
+      "created": "2026-12-16",
+      "description": "Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake",
+      "forks": 44,
+      "topics": [
+        "blender",
+        "blender-addon",
+        "game-development",
+        "gamedev",
+        "jolt-physics",
+        "physics",
+        "physics-engine",
+        "physics-simulation",
+        "procedural",
+        "simulation"
+      ],
+      "license": null
+    }
+  ],
+  "picks": [
+    {
+      "id": 1501997974,
+      "name": "lilipublic/BigFatFishEngine",
+      "stars": 11,
+      "language": "JavaScript",
+      "created": "2026-12-18",
+      "description": "推理引擎",
+      "forks": 0,
+      "topics": [],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": 1499965740,
+      "name": "maxliebscher/GeoloJS",
+      "stars": 44,
+      "language": "JavaScript",
+      "created": "2026-12-17",
+      "description": "Procedural rock formations for Three.js and headless geometry pipelines. Follow the same sandstone from bedrock to fractured slabs, river cobbles and gravel.",
+      "forks": 9,
+      "topics": [
+        "game-development",
+        "geology",
+        "procedural-generation",
+        "terrain",
+        "threejs",
+        "webgl2",
+        "webgpu"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1503205780,
+      "name": "SharbhDev/sharbh",
+      "stars": 12,
+      "language": "Rust",
+      "created": "2026-12-19",
+      "description": "Sharbh (srx) — Local-first, pure-Rust Agentic Development Environment (ADE) with Cedar policy, OS sandboxing, and six native surfaces.",
+      "forks": 0,
+      "topics": [
+        "ade",
+        "agentic-development",
+        "cedar-policy",
+        "ide",
+        "local-first",
+        "mcp",
+        "rust",
+        "sandbox",
+        "sharbh",
+        "terminal"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1500428439,
+      "name": "anefzaoui/mistercleaner",
+      "stars": 11,
+      "language": "Rust",
+      "created": "2026-12-17",
+      "description": "Open-source PC cleaner and system toolkit for Windows 7 to 11, in Rust: cleaning, registry, startup and uninstall tools and system information in one window.",
+      "forks": 0,
+      "topics": [],
+      "license": "GPL-3.0"
+    },
+    {
+      "id": 1501080551,
+      "name": "lilyzono-world/lilyzono",
+      "stars": 29,
+      "language": "Rust",
+      "created": "2026-12-17",
+      "description": "Manga and comic translation studio: text detection, cleanup and typesetting in the browser, plus a Windows app.",
+      "forks": 1,
+      "topics": [
+        "comics",
+        "manga",
+        "rust",
+        "scanlation",
+        "translation",
+        "typescript",
+        "typesetting",
+        "webgpu"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": 1498672914,
+      "name": "arthur1573/dhizuku-toolbox",
+      "stars": 21,
+      "language": "Java",
+      "created": "2026-12-16",
+      "description": "vivo 免 Root 激活 Dhizuku 的工具箱：内置 Shizuku / Dhizuku / X Labs 幻实验室 / 遥测组件清理，一键安装与设备所有者下发",
+      "forks": 1,
+      "topics": [
+        "android",
+        "device-admin",
+        "device-owner",
+        "dhizuku",
+        "originos",
+        "shizuku",
+        "telemetry",
+        "vivo"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1501870930,
+      "name": "bingryan/rex-explorer",
+      "stars": 16,
+      "language": "Rust",
+      "created": "2026-12-18",
+      "description": "Workspace explorer and project manager for Rex Terminal: live sessions, agents, projects, and files in a sidebar panel(local only, Zero telemetry)",
+      "forks": 1,
+      "topics": [
+        "rex",
+        "rex-explorer",
+        "rex-plugin",
+        "rex-terminal"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1499674082,
+      "name": "UnnamedPeople-Chin/zeph",
+      "stars": 11,
+      "language": "Rust",
+      "created": "2026-12-16",
+      "description": "Lightweight, native WhatsApp Web desktop client built with Rust & Tauri v2 — multi-account, Quick-Peek preview, app lock & channel links.",
+      "forks": 1,
+      "topics": [
+        "cross-platform",
+        "desktop-client",
+        "multi-account",
+        "privacy",
+        "rust",
+        "tauri",
+        "webview2",
+        "whatsapp-web"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1499089931,
+      "name": "moor-cash/moorcash-interface",
+      "stars": 21,
+      "language": "TypeScript",
+      "created": "2026-12-16",
+      "description": "The Moor web interface: swap, send and withdraw privately.",
+      "forks": 0,
+      "topics": [],
+      "license": "GPL-3.0"
+    },
+    {
+      "id": 1505889052,
+      "name": "OpenSourceAds/developer-spotlight",
+      "stars": 36,
+      "language": "Python",
+      "created": "2026-12-21",
+      "description": "AI judges your GitHub profile on things nobody thought were worth judging. New categories every day. Add yourself with one tiny pull request.",
+      "forks": 1,
+      "topics": [
+        "ai",
+        "awesome-profile-readme",
+        "developers",
+        "gemini",
+        "github-actions",
+        "github-profile",
+        "profile-readme",
+        "readme"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1500752565,
+      "name": "werpon2k16/swiss-knife",
+      "stars": 21,
+      "language": "Swift",
+      "created": "2026-12-17",
+      "description": "Swiss Knife — multi-exploit iOS customization toolbox (iOS 15.0–27.3). Resolution editor, passcode themes, fonts, wallpapers and more.",
+      "forks": 13,
+      "topics": [
+        "exploit",
+        "hotd0g",
+        "ios",
+        "ios-15",
+        "ios-16",
+        "ios-customization",
+        "ios-ipa",
+        "ios-tweaks",
+        "ipa",
+        "jailbreak"
+      ],
+      "license": "AGPL-3.0"
+    },
+    {
+      "id": 1502468346,
+      "name": "vini1264/TheDarkness-XEXRecomp",
+      "stars": 22,
+      "language": "C++",
+      "created": "2026-12-18",
+      "description": "An unofficial PC port of The Darkness via static recompilation.",
+      "forks": 1,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1504813047,
+      "name": "HeyAnurAI/voice",
+      "stars": 13,
+      "language": "TypeScript",
+      "created": "2026-12-20",
+      "description": "Add voice conversations to your TypeScript app, as Pipecat does for Python: turn-taking, interruptions and spoken replies handled for you, with every speech model running locally.",
+      "forks": 0,
+      "topics": [
+        "barge-in",
+        "claude-code",
+        "local-first",
+        "nodejs",
+        "onnx",
+        "pipecat",
+        "speech-recognition",
+        "speech-to-text",
+        "text-to-speech",
+        "turn-taking"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": 1501833493,
+      "name": "ra2web/RERA21",
+      "stars": 12,
+      "language": "Rust",
+      "created": "2026-12-18",
+      "description": "Open-source Rust RTS engine for Command & Conquer: Red Alert 2 (RA2) and Yuri’s Revenge (YR). Play skirmishes on macOS with your own game files. MIT licensed. · 用 Rust 开发的《红色警戒2》（红警2）与《尤里的复仇》开源即时战略游戏引擎。",
+      "forks": 2,
+      "topics": [
+        "command-and-conquer",
+        "game-engine",
+        "openra",
+        "ra2",
+        "ra2yuri",
+        "real-time-strategy",
+        "red-alert2",
+        "red-alert2-remake",
+        "rts",
+        "rust"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1501288778,
+      "name": "manishshres/dishpatch",
+      "stars": 10,
+      "language": "Java",
+      "created": "2026-12-17",
+      "description": "Multi-tenant restaurant online ordering backend: menus, orders, payments, loyalty, receipt printing and delivery integrations. Java 21 and Spring Boot 3.",
+      "forks": 0,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1503022895,
+      "name": "benelog/keratine",
+      "stars": 10,
+      "language": "Rust",
+      "created": "2026-12-19",
+      "description": "A web framework written in Rattle",
+      "forks": 1,
+      "topics": [
+        "rattle",
+        "rattle-lang",
+        "rattle-language"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1498753982,
+      "name": "kdrcoding/bmw-headunit-carplay",
+      "stars": 346,
+      "language": "Rust",
+      "created": "2026-12-16",
+      "description": "NBT CarPlay: free Windows app that installs Apple CarPlay and Android Auto on BMW iDrive head units: CIC, NBT, NBT EVO (iDrive 5/6), EntryNav2, plus SSH unlock and extra apps for iDrive 7/8. Made by esysmax.com",
+      "forks": 23,
+      "topics": [
+        "android-auto",
+        "apple-carplay",
+        "bmw",
+        "bmw-carplay",
+        "bmw-coding",
+        "bmw-nbt",
+        "carplay",
+        "cic",
+        "entrynav2",
+        "esysmax"
+      ],
+      "license": "GPL-3.0"
+    },
+    {
+      "id": 1499679737,
+      "name": "jdx/jdix",
+      "stars": 89,
+      "language": "Rust",
+      "created": "2026-12-16",
+      "description": "A ground-up, clean-room MIT reimplementation of Nix in Rust — evaluator, store, and builder. No daemon, no /nix, no Nix required.",
+      "forks": 1,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1504294197,
+      "name": "DenisSergeevitch/whales2human",
+      "stars": 88,
+      "language": "Python",
+      "created": "2026-12-20",
+      "description": "Open AI research on sperm whale communication. Test a prediction, challenge a finding, or bring new evidence in a pull request.",
+      "forks": 116,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1498726184,
+      "name": "Piwqust/BoltTorrent",
+      "stars": 414,
+      "language": "Rust",
+      "created": "2026-12-16",
+      "description": "A fast BitTorrent client for Windows and macOS, with what qBittorrent users are used to, its Web API included. Two looks, Rust engine, native GPU window. As an extra: seeding your own torrents only through your VPN, with a kill switch.",
+      "forks": 23,
+      "topics": [
+        "bittorrent",
+        "bittorrent-v2",
+        "desktop-app",
+        "gpui",
+        "i2p",
+        "kill-switch",
+        "qbittorrent",
+        "rust",
+        "seeding",
+        "torrent"
+      ],
+      "license": "GPL-3.0"
+    },
+    {
+      "id": 1502119711,
+      "name": "vuisme/VieNeu-TTS-Rust",
+      "stars": 166,
+      "language": "Rust",
+      "created": "2026-12-18",
+      "description": "Pure-Rust VieNeu-TTS v3 Turbo (48 kHz Vietnamese TTS, Zero-Shot Voice Cloning, OpenAI-compatible HTTP API & HuggingFace Downloader)",
+      "forks": 77,
+      "topics": [],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": 1504852454,
+      "name": "deegolol/echo",
+      "stars": 126,
+      "language": "Python",
+      "created": "2026-12-20",
+      "description": "Talk to your Windows PC and it does the work. Voice agent with its own local vision model, Echo Vision 1.",
+      "forks": 14,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1499712222,
+      "name": "wesbos/freshbos",
+      "stars": 419,
+      "language": "TypeScript",
+      "created": "2026-12-16",
+      "description": "Self-hosted invoicing and accounting software for Freshbooks refugees",
+      "forks": 65,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1498564837,
+      "name": "AlphaPilotHQ/apilot",
+      "stars": 181,
+      "language": "Python",
+      "created": "2026-12-16",
+      "description": "Open-source quant trading engine with free financial data for crypto, US and China stocks, from research to live trading. 免费金融数据，开源量化引擎，从研究到实盘。",
+      "forks": 27,
+      "topics": [
+        "a-shares",
+        "algorithmic-trading",
+        "backtesting",
+        "crypto",
+        "factor-investing",
+        "financial-data",
+        "hyperliquid",
+        "market-data",
+        "python",
+        "quant"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": 1500997839,
+      "name": "georgevibing/raysynapse",
+      "stars": 87,
+      "language": "C++",
+      "created": "2026-12-17",
+      "description": "A modular C++23 renderer for Direct3D 12 and WebGPU with a standalone model viewer and shared Slang shaders.",
+      "forks": 13,
+      "topics": [
+        "cpp23",
+        "direct3d12",
+        "gltf",
+        "renderer",
+        "slang",
+        "wasm",
+        "webgpu"
+      ],
+      "license": "MIT"
+    }
+  ],
+  "missing": []
+}
