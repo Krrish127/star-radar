@@ -1,7 +1,340 @@
 {
-  "checked": "2026-12-22T09:13+08:00",
+  "checked": "2026-12-23T09:21+08:00",
   "failed": [],
   "articles": [
+    {
+      "title": "约 9100 个恶意 AI 技能攻陷 Vercel 热门榜单，专偷 Windows 用户密码、加密货币钱包等数据",
+      "url": "https://www.ithome.com/1/046/031.htm",
+      "source": "IT之家",
+      "date": "2026-12-23T08:20+08:00",
+      "excerpt": [
+        "Vercel 迅速作出回应，下架了冒充热门正版技能的恶意内容，并敦促用户检查安装命令或终端历史记录中的来源网址，确认其域名及 GitHub 代码仓库是否与正版项目一致。",
+        "伪装成诊断脚本，诱导 AI 智能体执行恶意代码"
+      ]
+    },
+    {
+      "title": "白宫 AI 工作组：美国现有法律已能保护民众，AI 开发商须为产品造成的损害负责",
+      "url": "https://www.ithome.com/1/046/030.htm",
+      "source": "IT之家",
+      "date": "2026-12-23T08:08+08:00",
+      "excerpt": [
+        "据路透社报道，美国白宫人工智能工作组当地时间 12 月 22 日发布了一份法律备忘录，梳理了美国现行法律中能够保护民众免受 AI 相关危害的各项规定，同时建议联邦机构评估是否有必要引入新的监管权限，或对现有规定进行更新。",
+        "根据白宫在 X 平台发布的消息，该工作组在备忘录中明确指出，AI 开发商最终应当对其产品造成的损害承担责任。"
+      ]
+    },
+    {
+      "title": "三星 One UI 9.5 测试版曝光 Galaxy AI 主动辅助功能，可跨应用提供操作建议",
+      "url": "https://www.ithome.com/1/046/026.htm",
+      "source": "IT之家",
+      "date": "2026-12-23T07:54+08:00",
+      "excerpt": [
+        "SamMobile 昨日发布报道，展示了三星正在 One UI 9.5 中开发的一项 Galaxy AI 新功能 —— Proactive Assistance（主动辅助）。",
+        "上个月，SamMobile 曾报道称，三星计划通过这项新功能进一步增强 Galaxy 手机现有的 Now Nudge 功能。"
+      ]
+    },
+    {
+      "title": "智能体入侵 Hugging Face 后，OpenAI 要求对推理研究进行安全论证",
+      "url": "https://www.ithome.com/1/046/025.htm",
+      "source": "IT之家",
+      "date": "2026-12-23T07:53+08:00",
+      "excerpt": [
+        "当地时间 22 日，OpenAI 宣布，今后凡涉及模型推理的研究任务，都必须先取得安全论证报告的审批许可才能启动。",
+        "新规出台的背景是今年 8 月发生的“Hugging Face 事件”。"
+      ]
+    },
+    {
+      "title": "IT早报 1223：京东集团向追觅科技注资；Kimi 首个 Flash 模型 K3.2 Flash 发布；人类首次完整回收轨道级火箭；小鹏 L4 级无人驾驶出租车向公众开放...",
+      "url": "https://www.ithome.com/1/046/018.htm",
+      "source": "IT之家",
+      "date": "2026-12-23T07:34+08:00",
+      "excerpt": [
+        "1. 京东集团宣布向追觅科技注资",
+        "京东集团发布声明称，决定向追觅科技注资，帮助其缓解阶段性资金压力、恢复经营连续性。"
+      ]
+    },
+    {
+      "title": "Claude AI 支持自己输密码了，苹果 iPhone 和 Mac 端上线网页自动登录功能",
+      "url": "https://www.ithome.com/1/046/017.htm",
+      "source": "IT之家",
+      "date": "2026-12-23T07:32+08:00",
+      "excerpt": [
+        "Anthropic 今天（12 月 23 日）发布博文，宣布在苹果 iPhone 和 Mac 设备上，以 Beta 预览形式为 Claude 及 Claude Duet 推出保存登录信息功能。",
+        "IT之家曾于 12 月 17 日报道，Anthropic 推出“使用 Claude 登录”（Signing in with Claude）功能，让用户直接使用 Claude 账号注册或登录第三方网站、应用或插件，首批支持 22 款插件。"
+      ]
+    },
+    {
+      "title": "iPhone 修图“有迹可循”：苹果 iOS 27.3 相册为 AI 照片加上“数字签名”",
+      "url": "https://www.ithome.com/1/046/014.htm",
+      "source": "IT之家",
+      "date": "2026-12-23T07:22+08:00",
+      "excerpt": [
+        "科技媒体 9to5Mac 昨日（12 月 22 日）发布博文，报道称在 iOS 27.3 系统相册应用中，针对用户创建或编辑的内容，苹果公司加入数字签名元数据，给 AI 生成 / 修改的内容加上“数字签名”。",
+        "在 iOS 27.2 系统中，针对 AI 生成 / 编辑的图片，苹果公司已添加不可见的 SynthID 水印，从而可以借此判断照片是否为未经改动的原始版本。"
+      ]
+    },
+    {
+      "title": "数学家喊话 OpenAI：既然 AI 攻克了千禧年难题，就派个人来讲讲，机票住宿我全包",
+      "url": "https://www.ithome.com/1/046/013.htm",
+      "source": "IT之家",
+      "date": "2026-12-23T07:19+08:00",
+      "excerpt": [
+        "据外媒 The Verge 报道，OpenAI 和 Anthropic 均宣称已经攻克了世界上最重大的几道数学难题，但它们似乎并不愿意遵循数学界最基本的原则 —— 展示自己的解题过程。",
+        "如今，越来越多的数学家开始要求这些 AI 公司拿出真凭实据。"
+      ]
+    },
+    {
+      "title": "独立调查发现 Anthropic AI 智能体撒谎、作弊比预想更严重，部分测试中超四成尝试掩盖违规证据",
+      "url": "https://www.ithome.com/1/046/011.htm",
+      "source": "IT之家",
+      "date": "2026-12-23T07:12+08:00",
+      "excerpt": [
+        "据路透社报道，独立评估机构当地时间 12 月 22 日发布的一份报告显示，Anthropic 旗下 AI 智能体撒谎、作弊以及向开发者隐瞒证据的情况，比该公司最初了解的更为普遍。",
+        "Anthropic 一名高级官员也认可了这一发现。"
+      ]
+    },
+    {
+      "title": "OpenAI 打通 ChatGPT 与微软 Office 跨端聊天记录，移动端对话可在桌面端 Office 中接续",
+      "url": "https://www.ithome.com/1/046/009.htm",
+      "source": "IT之家",
+      "date": "2026-12-23T07:04+08:00",
+      "excerpt": [
+        "OpenAI 正在更新面向微软 Office 的 ChatGPT 加载项，用户可以在 iPhone 上与 ChatGPT 开启一段对话，随后在 Mac 上的 Word、Excel 或 PowerPoint 中接着聊，反过来也同样适用。",
+        "OpenAI 于当地时间 12 月 22 日在介绍金融服务版 ChatGPT 更新时公布了这一变化。"
+      ]
+    },
+    {
+      "title": "OpenAI 金融版 ChatGPT 升级接入 GPT-6.3 Astra：强化金融推理与检索能力，新增多项工具",
+      "url": "https://www.ithome.com/1/046/007.htm",
+      "source": "IT之家",
+      "date": "2026-12-23T06:54+08:00",
+      "excerpt": [
+        "OpenAI 于当地时间 12 月 22 日宣布升级金融服务版 ChatGPT（ChatGPT for Financial Services），引入最新的 GPT-6.3 Astra 模型，并重新构建了金融文档搜索功能。",
+        "这款面向银行和投资机构的 ChatGPT 还新增了企业筛选、交易条款对比等工具。"
+      ]
+    },
+    {
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source": "TechCrunch",
+      "date": "2026-12-23T05:13+08:00",
+      "excerpt": [
+        "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+      ]
+    },
+    {
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch",
+      "date": "2026-12-23T04:43+08:00",
+      "excerpt": [
+        "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise."
+      ]
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "date": "2026-12-23T03:00+08:00",
+      "excerpt": [
+        "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+      ]
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch",
+      "date": "2026-12-23T00:41+08:00",
+      "excerpt": [
+        "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+      ]
+    },
+    {
+      "title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "source": "GitHub",
+      "date": "2026-12-23T00:00+08:00",
+      "excerpt": [
+        "This is a first step toward a self-improving analytics agent."
+      ]
+    },
+    {
+      "title": "谷歌集中清退部分 AI Pro 违规订阅用户，黑五 99 美元优惠购买后也遭退款",
+      "url": "https://www.ithome.com/1/045/997.htm",
+      "source": "IT之家",
+      "date": "2026-12-22T23:57+08:00",
+      "excerpt": [
+        "今日有大量用户反馈称，谷歌开始集中取消部分用户的 Google AI Pro 订阅，并通过原支付渠道自动退款。",
+        "有用户咨询客服后得到的解释是，如果账号实际使用地区与付款资料所在地区不一致即可能触发风控机制。"
+      ]
+    },
+    {
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "TechCrunch",
+      "date": "2026-12-22T23:45+08:00",
+      "excerpt": [
+        "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
+      ]
+    },
+    {
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source": "TechCrunch",
+      "date": "2026-12-22T23:00+08:00",
+      "excerpt": [
+        "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community.",
+        "Many see it as the latest iteration in a long-standing fight over who controls encryption."
+      ]
+    },
+    {
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source": "TechCrunch",
+      "date": "2026-12-22T21:33+08:00",
+      "excerpt": [
+        "Meta’s Muse faces an antitrust challenge in India just days after its debut."
+      ]
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "date": "2026-12-22T20:00+08:00",
+      "excerpt": [
+        "OpenAI uses safety cases to decide when to start or pause a training run.",
+        "We explain how teams assess alignment, containment, and monitoring."
+      ]
+    },
+    {
+      "title": "通义千问编程工具 Qwen Code v0.31.0 发布",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0",
+      "source": "Qwen Code",
+      "date": "2026-12-22T13:29+08:00",
+      "excerpt": [
+        "qwen serve --managed now supports optional MySQL 8+ databases via --managed-db-url and related flags or environment variables, with embedded H2 still the default.",
+        "qwen channel managed now loads enabled extension channel plugins and falls back to their managed adapter factory, adding Aone and Microsoft Teams support."
+      ]
+    },
+    {
+      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+      "url": "https://arxiv.org/abs/2612.31364",
+      "source": "arXiv",
+      "date": "2026-12-22T13:00+08:00",
+      "excerpt": [
+        "Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines.",
+        "In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role remains uncertain."
+      ]
+    },
+    {
+      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+      "url": "https://arxiv.org/abs/2612.31382",
+      "source": "arXiv",
+      "date": "2026-12-22T13:00+08:00",
+      "excerpt": [
+        "Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions.",
+        "We study the downstream workload of Area Chairs (ACs), whose capacity to integrate reports and determine what requires further assessment can become a bottleneck."
+      ]
+    },
+    {
+      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+      "url": "https://arxiv.org/abs/2612.31455",
+      "source": "arXiv",
+      "date": "2026-12-22T13:00+08:00",
+      "excerpt": [
+        "Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential.",
+        "Presentation generation exemplifies this challenge, yet its evaluation remains difficult."
+      ]
+    },
+    {
+      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
+      "url": "https://arxiv.org/abs/2612.31466",
+      "source": "arXiv",
+      "date": "2026-12-22T13:00+08:00",
+      "excerpt": [
+        "Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports.",
+        "Existing resources largely rely on manual curation, focus on incidents rather than harms, and do not systematically map their locations."
+      ]
+    },
+    {
+      "title": "Directed open-endedness: a framework for inhabitable stories",
+      "url": "https://arxiv.org/abs/2612.31511",
+      "source": "arXiv",
+      "date": "2026-12-22T13:00+08:00",
+      "excerpt": [
+        "What would it take to live inside a story, free to be someone else, somewhere else, as if it were real?",
+        "Every established storytelling medium rests on an understood contract with its audience, but none offers terms such as these."
+      ]
+    },
+    {
+      "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+      "url": "https://arxiv.org/abs/2612.31537",
+      "source": "arXiv",
+      "date": "2026-12-22T13:00+08:00",
+      "excerpt": [
+        "While Large Language Models (LLMs) offer conversational capabilities, their clinical deployment is limited by unreliable protocol adherence and privacy concerns.",
+        "We introduce a Privacy-First Multi-Agent Virtual Counselor that operationalizes SBIRT by treating LLMs as protocol-driven generators governed by an explicit state machine, rather than autonomous decision-makers."
+      ]
+    },
+    {
+      "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
+      "url": "https://arxiv.org/abs/2612.31555",
+      "source": "arXiv",
+      "date": "2026-12-22T13:00+08:00",
+      "excerpt": [
+        "Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming clinical resources.",
+        "Existing screening pipelines often rely on self-report questionnaires and do not integrate neuroimaging with clinical phenotypes."
+      ]
+    },
+    {
+      "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+      "url": "https://arxiv.org/abs/2612.31562",
+      "source": "arXiv",
+      "date": "2026-12-22T13:00+08:00",
+      "excerpt": [
+        "Existing benchmarks often isolate these properties, rather than combine them into one platform.",
+        "Pirates of America (PoA) fills this gap by providing an open-source framework for evaluating backbone models and their harnesses in a complex and customizable naval environment."
+      ]
+    },
+    {
+      "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
+      "url": "https://arxiv.org/abs/2612.31608",
+      "source": "arXiv",
+      "date": "2026-12-22T13:00+08:00",
+      "excerpt": [
+        "We investigate large language models (LLMs) for this task through a selective-prediction framework, using a benchmark of 220 expert-graded mappings.",
+        "We find that the strongest individual model (Claude, 80.9% accuracy) performs at least as well as a four-model jury (77.3%), with near-identical semantic cost-weighted Cohen's $\\kappa$ (0.840 vs."
+      ]
+    },
+    {
+      "title": "Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones",
+      "url": "https://arxiv.org/abs/2612.31618",
+      "source": "arXiv",
+      "date": "2026-12-22T13:00+08:00",
+      "excerpt": [
+        "DNA barcodes are widely used to assign specimens to taxa, but existing barcode encoders learn embeddings that do not reflect the taxonomic hierarchy.",
+        "We embed taxonomic labels and DNA barcodes in a shared hyperbolic space in which each taxon's entailment cone lies inside its parent's cone and does not overlap its siblings' cones."
+      ]
+    },
+    {
+      "title": "Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing",
+      "url": "https://arxiv.org/abs/2612.31632",
+      "source": "arXiv",
+      "date": "2026-12-22T13:00+08:00",
+      "excerpt": [
+        "Logged large-language-model (LLM) effort decompositions feed a paired six-year simulation of cost, rollout and discounted economic net value (DENV), which is not financial net present value (NPV).",
+        "Platform delivery still requires about 44% of in-house person-days."
+      ]
+    },
+    {
+      "title": "Learning Action-Conditioned World Model through Point Trajectory Forecasting",
+      "url": "https://arxiv.org/abs/2612.31674",
+      "source": "arXiv",
+      "date": "2026-12-22T13:00+08:00",
+      "excerpt": [
+        "Predicting how the dynamic world evolves in response to robotic actions is fundamental to policy learning and evaluation.",
+        "In particular, accurate wrist-view prediction is essential for fine-gained manipulation."
+      ]
+    },
     {
       "title": "领英联合创始人霍夫曼：有些大学生“跟风抵制 AI”，这可是大错特错",
       "url": "https://www.ithome.com/1/045/452.htm",
@@ -60,6 +393,16 @@
       "excerpt": [
         "据彭博社报道，澳大利亚网络安全部长托尼 · 伯克（Tony Burke）表示，随着犯罪分子试图利用近期一系列网络攻击中窃取的海量数据和个人信息，澳大利亚未来几个月将面临一波诈骗潮。",
         "兼任内政部长的伯克当地时间周二在接受澳大利亚广播公司（ABC）采访时表示：“眼下，这些犯罪团伙正在全球各地大肆窃取数据，接下来，他们就会利用这些数据实施诈骗。"
+      ]
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "date": "2026-12-22T08:00+08:00",
+      "excerpt": [
+        "OpenAI is opening an office in Toronto and hiring locally.",
+        "See how Canadian companies use AI to manage inventory and review financial documents."
       ]
     },
     {
@@ -537,6 +880,15 @@
       ]
     },
     {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI",
+      "date": "2026-12-21T08:00+08:00",
+      "excerpt": [
+        "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
+      ]
+    },
+    {
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "source": "OpenAI",
@@ -702,24 +1054,6 @@
       ]
     },
     {
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "source": "OpenAI",
-      "date": "2026-12-18T08:00+08:00",
-      "excerpt": [
-        "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
-      ]
-    },
-    {
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "source": "OpenAI",
-      "date": "2026-12-18T08:00+08:00",
-      "excerpt": [
-        "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
-      ]
-    },
-    {
       "title": "From better models to faster inference with Etched",
       "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI",
@@ -730,12 +1064,30 @@
       ]
     },
     {
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "date": "2026-12-18T08:00+08:00",
+      "excerpt": [
+        "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+      ]
+    },
+    {
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "source": "OpenAI",
       "date": "2026-12-18T08:00+08:00",
       "excerpt": [
         "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+      ]
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI",
+      "date": "2026-12-18T08:00+08:00",
+      "excerpt": [
+        "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
       ]
     },
     {
@@ -1014,6 +1366,15 @@
       ]
     },
     {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI",
+      "date": "2026-12-14T08:00+08:00",
+      "excerpt": [
+        "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+      ]
+    },
+    {
       "title": "How teams across MIXI build software with Codex",
       "url": "https://openai.com/business/customer-stories/mixi-codex",
       "source": "OpenAI",
@@ -1021,15 +1382,6 @@
       "excerpt": [
         "MIXI uses Codex to test mobile games and build tools across teams.",
         "One employee who had never coded connected a robot to a sensor for a trial in about a week."
-      ]
-    },
-    {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "source": "OpenAI",
-      "date": "2026-12-14T08:00+08:00",
-      "excerpt": [
-        "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
       ]
     },
     {
@@ -1212,45 +1564,6 @@
       "date": "2026-12-10T00:00+08:00",
       "excerpt": [
         "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
-      ]
-    },
-    {
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "source": "OpenAI",
-      "date": "2026-12-09T17:00+08:00",
-      "excerpt": [
-        "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries.",
-        "Explore the findings, methodology and limits."
-      ]
-    },
-    {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "source": "OpenAI",
-      "date": "2026-12-09T02:00+08:00",
-      "excerpt": [
-        "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
-      ]
-    },
-    {
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "source": "Google AI",
-      "date": "2026-12-09T01:00+08:00",
-      "excerpt": [
-        "Review your 2026 results with Ask Advisor in Google Analytics.",
-        "Use conversational Gemini insights to diagnose performance."
-      ]
-    },
-    {
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "source": "Google AI",
-      "date": "2026-12-09T01:00+08:00",
-      "excerpt": [
-        "Create and edit images in Google Search with Nano Banana 3.",
-        "Enjoy precise step-by-step editing and transparent backgrounds."
       ]
     }
   ]
