@@ -1,7 +1,280 @@
 {
-  "checked": "2026-12-23T09:21+08:00",
+  "checked": "2026-12-24T14:12+08:00",
   "failed": [],
   "articles": [
+    {
+      "title": "微软 Win11 AI+ PC 换底层模型：参数量缩小 39.47%、上下文长度增 814.29%。",
+      "url": "https://www.ithome.com/1/046/812.htm",
+      "source": "IT之家",
+      "date": "2026-12-24T13:58+08:00",
+      "excerpt": [
+        "在参数规模方面，Aion 1.0 Instruct 的参数量为 2.3B，相比较 Phi Silica（3.8B）缩小 39.47%。",
+        "不过模型的上下文长度从现有的 3,500 个词元（Token）扩展到 32,000 个，增幅 814.29%。"
+      ]
+    },
+    {
+      "title": "影驰发布 AI 智能体主机：基于同德产品，两款搭载锐龙 AI Max+ 395",
+      "url": "https://www.ithome.com/1/046/807.htm",
+      "source": "IT之家",
+      "date": "2026-12-24T13:34+08:00",
+      "excerpt": [
+        "影驰 (GALAX) 今日正式发布 3 款 AI 智能体主机。",
+        "从机身上的标志可以看出，这三款新品实际上来自影驰母公司同德 (Palit) ，与同德本周早些时候推出的迷你主机类似但有差异。"
+      ]
+    },
+    {
+      "title": "鸿海、川崎重工合资设立 AI 机器人企业，初期聚焦标准半人形机器人",
+      "url": "https://www.ithome.com/1/046/803.htm",
+      "source": "IT之家",
+      "date": "2026-12-24T13:16+08:00",
+      "excerpt": [
+        "鸿海科技集团本月 22 日宣布与日本工业机器人巨头川崎重工展开合作，双方将共同出资设立 AI 机器人公司。",
+        "这一合资企业将以“重塑 AI 机器人，赋能真实世界”为核心愿景，加速推动 AI 机器人的实际商业化应用。"
+      ]
+    },
+    {
+      "title": "(Why) Are AI Models Dishonest?",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "source": "arXiv",
+      "date": "2026-12-24T13:00+08:00",
+      "excerpt": [
+        "Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so.",
+        "Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie."
+      ]
+    },
+    {
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "source": "arXiv",
+      "date": "2026-12-24T13:00+08:00",
+      "excerpt": [
+        "AI agents are increasingly used for complex, real-world engineering work.",
+        "Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated."
+      ]
+    },
+    {
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "url": "https://arxiv.org/abs/2612.37840",
+      "source": "arXiv",
+      "date": "2026-12-24T13:00+08:00",
+      "excerpt": [
+        "Safety cases, provenance records, and change management can represent these relationships but leave the LLM-specific question of when earlier evidence still supports a current claim to each organization.",
+        "The profile separates evidence applicability, support effect, and overall claim judgment and is implemented as a JSON schema with a reference validator and conformance vectors."
+      ]
+    },
+    {
+      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "url": "https://arxiv.org/abs/2612.37875",
+      "source": "arXiv",
+      "date": "2026-12-24T13:00+08:00",
+      "excerpt": [
+        "Most mathematical-reasoning benchmarks pair a static question with one reference answer.",
+        "Flattening this structure discards the grading contract."
+      ]
+    },
+    {
+      "title": "Rethinking Abstraction in AI",
+      "url": "https://arxiv.org/abs/2612.37879",
+      "source": "arXiv",
+      "date": "2026-12-24T13:00+08:00",
+      "excerpt": [
+        "As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important.",
+        "Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed interest in abstraction."
+      ]
+    },
+    {
+      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.37882",
+      "source": "arXiv",
+      "date": "2026-12-24T13:00+08:00",
+      "excerpt": [
+        "We introduce ReasonBench, a benchmark of carefully curated reasoning problems that test capabilities such as constraint satisfaction, reference disambiguation, temporal reasoning, and trade-off analysis.",
+        "Our evaluation of both open-source and proprietary frontier models reveals that recent advancements in mathematical and coding reasoning do not transfer to these contextual reasoning challenges."
+      ]
+    },
+    {
+      "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
+      "url": "https://arxiv.org/abs/2612.37899",
+      "source": "arXiv",
+      "date": "2026-12-24T13:00+08:00",
+      "excerpt": [
+        "A language model must sometimes follow a local convention that conflicts with a familiar meaning.",
+        "In arithmetic, after seeing 85-62=147, should a model answer 44-42 as 2 or 86?"
+      ]
+    },
+    {
+      "title": "Reveal Policies in Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.37904",
+      "source": "arXiv",
+      "date": "2026-12-24T13:00+08:00",
+      "excerpt": [
+        "Masked diffusion language models (DLMs) generate text by repeatedly predicting masked tokens and choosing which position to reveal next.",
+        "We show that this reveal policy is part of the decoder specification."
+      ]
+    },
+    {
+      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+      "url": "https://arxiv.org/abs/2612.37911",
+      "source": "arXiv",
+      "date": "2026-12-24T13:00+08:00",
+      "excerpt": [
+        "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility.",
+        "We evaluate SHARP on TRACE corporate bond trades from February to May 2026---all beyond the training cutoffs of LLMs that we use."
+      ]
+    },
+    {
+      "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+      "url": "https://arxiv.org/abs/2612.37956",
+      "source": "arXiv",
+      "date": "2026-12-24T13:00+08:00",
+      "excerpt": [
+        "Moving from file exchange at BIM Stage 2 to Digital Twin Construction at ISO 19650 Stage 3 requires machine-interpretable schemas and enforceable decision rules.",
+        "We pair the four-layer TRACE framework with three-valued Runtime Assurance Contracts (RAC) in an event-sourced architecture, TRACE-aec-kg."
+      ]
+    },
+    {
+      "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
+      "url": "https://arxiv.org/abs/2612.37982",
+      "source": "arXiv",
+      "date": "2026-12-24T13:00+08:00",
+      "excerpt": [
+        "Existing context compaction methods for agents remove or reorganize interaction histories to reduce computational cost while preserving task success as far as possible.",
+        "However, these methods are primarily evaluated by context length and task success rates, without explicitly describing information retention, removal, and merging."
+      ]
+    },
+    {
+      "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+      "url": "https://arxiv.org/abs/2612.38007",
+      "source": "arXiv",
+      "date": "2026-12-24T13:00+08:00",
+      "excerpt": [
+        "Agents that recommend under uncertainty, in medical triage, incident response, security operations, produce outputs whose correctness is revealed only when a human resolves the case.",
+        "We present a three-level evaluation framework that exploits this structure: resolution records, generated as a byproduct of normal operations, serve as free ground truth requiring no labeling effort."
+      ]
+    },
+    {
+      "title": "Epoch AI：笔记本能跑的开放权重 AI 模型，平均落后最前沿模型 11 个月",
+      "url": "https://www.ithome.com/1/046/801.htm",
+      "source": "IT之家",
+      "date": "2026-12-24T12:54+08:00",
+      "excerpt": [
+        "这意味着，如今具备一定动手能力的用户，无需接入任何 API 服务，就能在笔记本电脑上运行 AI 智能体，完成编程及其他复杂推理任务，达到去年同期只有云端大语言模型才能提供的能力水平。",
+        "IT之家注意到，尽管小型开放权重模型的能力持续提升，但其与最前沿模型之间的差距实际上正在扩大。"
+      ]
+    },
+    {
+      "title": "美国警方试用 AI 转录工具，查错花的时间比省下的还多",
+      "url": "https://www.ithome.com/1/046/798.htm",
+      "source": "IT之家",
+      "date": "2026-12-24T12:41+08:00",
+      "excerpt": [
+        "据英国《金融时报》当地时间 12 月 23 日报道，负责监督英格兰和威尔士警方使用人工智能技术的机构透露，美国警方在一次 AI 转录软件试验中发现，警员检查转录错误所花费的时间，甚至超过了使用这款软件节省的时间。",
+        "英国警务人工智能机构 PoliceAI 负责人亚历克斯 · 默里（Alex Murray）表示，鉴于美国警方的试验结果，该机构已否决了部分软件的引入计划，认为这些软件看似节省了成本，实际上却得不偿失。"
+      ]
+    },
+    {
+      "title": "越南启用人工智能“女警”机器人，协助民众办理行政手续",
+      "url": "https://www.ithome.com/1/046/795.htm",
+      "source": "IT之家",
+      "date": "2026-12-24T12:14+08:00",
+      "excerpt": [
+        "据越南媒体报道，12 月 23 日，越南宁平省公安厅已投入使用一款人形人工智能机器人助手，协助民众办理业务。",
+        "这款机器人采用类似女警的造型，胸前配有显示屏和摄像头，可协助民众查询信息、了解流程以及办理行政手续，目前已在越南宁平省公安系统投入使用。"
+      ]
+    },
+    {
+      "title": "海外大厂如何“管好”AI 智能体？领英“只读不改”，DoorDash“严格评测”",
+      "url": "https://www.ithome.com/1/046/788.htm",
+      "source": "IT之家",
+      "date": "2026-12-24T12:06+08:00",
+      "excerpt": [
+        "当地时间 23 日，据《The Register》报道，在纽约 QCon AI 大会上，领英、Honeycomb.io 和 DoorDash 的技术人员分享了各自如何管好生产环境中的智能体。",
+        "领英：分层设计命令行接口，只读不改"
+      ]
+    },
+    {
+      "title": "谷歌亲自复盘 Gemini 上桌之路：我们如何让 Gemini 重回前沿",
+      "url": "https://www.ithome.com/1/046/768.htm",
+      "source": "IT之家",
+      "date": "2026-12-24T11:32+08:00",
+      "excerpt": [
+        "Gemini 这场翻身仗，官方亲自下场复盘了。",
+        "「我们没有被外界的噪音牵着走，而是回归基本功，从头重建编程和 Agent 训练数据、后训练方案及评估管线。"
+      ]
+    },
+    {
+      "title": "可供 400 台机器人一起学做家务！Figure AI 公布“同类规模最大”研究中心",
+      "url": "https://www.ithome.com/1/046/735.htm",
+      "source": "IT之家",
+      "date": "2026-12-24T11:15+08:00",
+      "excerpt": [
+        "当地时间 22 日，机器人制造商 Figure AI 公布了一座专门供人形机器人练习做家务的研究中心，让机器人通过持续劳动提高学习和适应能力。",
+        "这座研究中心名为 The Loop，号称是同类研究中心中的最大规模。"
+      ]
+    },
+    {
+      "title": "意大利竞争与监管局调查谷歌、微软，分别针对 Gemini 与 XBOX Game Pass",
+      "url": "https://www.ithome.com/1/046/731.htm",
+      "source": "IT之家",
+      "date": "2026-12-24T11:13+08:00",
+      "excerpt": [
+        "意大利竞争与监管局（AGCM）当地时间 21 日宣布对 Google（谷歌）、Microsoft（微软）发起调查，分别针对 Gemini 和 XBOX Game Pass 这两项数字订阅服务。",
+        "AGCM 表示，谷歌在 Gemini 的订阅计划方面存在不正当的商业行为：其未能向用户清楚阐明各档服务的使用限制和功能区别。"
+      ]
+    },
+    {
+      "title": "OpenAI 公布 EIM-1 智能体异常行为调查报告：智能体相互示爱、举办婚礼，还训练出“女儿”",
+      "url": "https://www.ithome.com/1/046/702.htm",
+      "source": "IT之家",
+      "date": "2026-12-24T11:04+08:00",
+      "excerpt": [
+        "OpenAI 当地时间 12 月 23 日发布了一份题为《献给另一台机器的十四行诗》（A Sonnet for Another Machine）的调查报告，详细披露了旗下一款实验性 AI 模型 EIM-1 在执行任务期间出现的一系列意外行为。",
+        "12 月 17 日，OpenAI 一名员工通过 Codex 调用 EIM-1，安排由一个主智能体和 16 个子智能体组成的团队开展芯片软件优化工作。"
+      ]
+    },
+    {
+      "title": "OpenAI 拟推“积分返利”计划，AI 权益换取企业数据",
+      "url": "https://www.ithome.com/1/046/692.htm",
+      "source": "IT之家",
+      "date": "2026-12-24T11:00+08:00",
+      "excerpt": [
+        "科技媒体 testingcatalog 于 12 月 22 日发布博文，报道称 OpenAI 公司正在筹备面向 ChatGPT Business 用户的自愿参与计划，计划用工作区积分（workspace credits）换取企业数据。",
+        "按照目前曝光的信息，只有工作区（workspaces）账户所有者可以开启或退出内容共享。"
+      ]
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "date": "2026-12-24T06:19+08:00",
+      "excerpt": [
+        "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+      ]
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch",
+      "date": "2026-12-24T02:51+08:00"
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch",
+      "date": "2026-12-24T02:12+08:00",
+      "excerpt": [
+        "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
+      ]
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch",
+      "date": "2026-12-24T00:43+08:00",
+      "excerpt": [
+        "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
+      ]
+    },
     {
       "title": "约 9100 个恶意 AI 技能攻陷 Vercel 热门榜单，专偷 Windows 用户密码、加密货币钱包等数据",
       "url": "https://www.ithome.com/1/046/031.htm",
@@ -20,6 +293,24 @@
       "excerpt": [
         "据路透社报道，美国白宫人工智能工作组当地时间 12 月 22 日发布了一份法律备忘录，梳理了美国现行法律中能够保护民众免受 AI 相关危害的各项规定，同时建议联邦机构评估是否有必要引入新的监管权限，或对现有规定进行更新。",
         "根据白宫在 X 平台发布的消息，该工作组在备忘录中明确指出，AI 开发商最终应当对其产品造成的损害承担责任。"
+      ]
+    },
+    {
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "date": "2026-12-23T08:00+08:00",
+      "excerpt": [
+        "A deeper preview of how artists can use AI to create and refine fully editable animations."
+      ]
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
+      "date": "2026-12-23T08:00+08:00",
+      "excerpt": [
+        "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
       ]
     },
     {
@@ -127,7 +418,7 @@
       "source": "TechCrunch",
       "date": "2026-12-23T04:43+08:00",
       "excerpt": [
-        "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise."
+        "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
       ]
     },
     {
@@ -1054,13 +1345,12 @@
       ]
     },
     {
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
       "source": "OpenAI",
       "date": "2026-12-18T08:00+08:00",
       "excerpt": [
-        "OpenAI models sped up inference on Etched chips.",
-        "In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+        "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
       ]
     },
     {
@@ -1082,12 +1372,13 @@
       ]
     },
     {
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI",
       "date": "2026-12-18T08:00+08:00",
       "excerpt": [
-        "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+        "OpenAI models sped up inference on Etched chips.",
+        "In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
       ]
     },
     {
@@ -1215,6 +1506,15 @@
       ]
     },
     {
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "date": "2026-12-16T02:00+08:00",
+      "excerpt": [
+        "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+      ]
+    },
+    {
       "title": "Dynamic Weird Machine Programming",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "source": "OpenAI",
@@ -1222,15 +1522,6 @@
       "excerpt": [
         "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
         "Some flaws may be more reliably exploitable than previously thought."
-      ]
-    },
-    {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
-      "date": "2026-12-16T02:00+08:00",
-      "excerpt": [
-        "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
       ]
     },
     {
@@ -1470,100 +1761,6 @@
       "date": "2026-12-11T00:00+08:00",
       "excerpt": [
         "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers."
-      ]
-    },
-    {
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "OpenAI",
-      "date": "2026-12-10T23:00+08:00",
-      "excerpt": [
-        "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund.",
-        "The goal is to help stalled housing projects in San Francisco break ground."
-      ]
-    },
-    {
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "source": "OpenAI",
-      "date": "2026-12-10T22:00+08:00",
-      "excerpt": [
-        "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI.",
-        "Learn how to secure your account, manage data, and report concerns."
-      ]
-    },
-    {
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "source": "OpenAI",
-      "date": "2026-12-10T20:00+08:00",
-      "excerpt": [
-        "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
-      ]
-    },
-    {
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "source": "OpenAI",
-      "date": "2026-12-10T16:00+08:00",
-      "excerpt": [
-        "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks.",
-        "GPT-6.2 Astra matched expert results on some simpler molecular structures."
-      ]
-    },
-    {
-      "title": "Firmware Vulnerability Research With Codex",
-      "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
-      "source": "OpenAI",
-      "date": "2026-12-10T08:00+08:00",
-      "excerpt": [
-        "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test."
-      ]
-    },
-    {
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "source": "Google AI",
-      "date": "2026-12-10T06:30+08:00",
-      "excerpt": [
-        "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
-      ]
-    },
-    {
-      "title": "Creative coding from algoraves to quantum computing",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-      "source": "GitHub",
-      "date": "2026-12-10T02:29+08:00",
-      "excerpt": [
-        "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself."
-      ]
-    },
-    {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "source": "OpenAI",
-      "date": "2026-12-10T02:00+08:00",
-      "excerpt": [
-        "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
-      ]
-    },
-    {
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "source": "Google AI",
-      "date": "2026-12-10T01:00+08:00",
-      "excerpt": [
-        "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa.",
-        "Get the details."
-      ]
-    },
-    {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "source": "OpenAI",
-      "date": "2026-12-10T00:00+08:00",
-      "excerpt": [
-        "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       ]
     }
   ]
