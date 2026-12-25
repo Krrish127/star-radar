@@ -1,7 +1,284 @@
 {
-  "checked": "2026-12-24T14:12+08:00",
+  "checked": "2026-12-25T14:09+08:00",
   "failed": [],
   "articles": [
+    {
+      "title": "CounterPoint：苹果正将 HomeView 作为 Siri AI 进入家庭场景的关键载体，产品兼容性仍为生态铺开主要障碍",
+      "url": "https://www.ithome.com/1/047/416.htm",
+      "source": "IT之家",
+      "date": "2026-12-25T13:26+08:00",
+      "excerpt": [
+        "市场研究机构 CounterPoint Research 发布报告，对苹果新款智能家居设备 HomeView 的战略定位进行分析。",
+        "CounterPoint 认为，随着谷歌将 Gemini 深度整合至手机、笔记本电脑和智能家居设备，以及亚马逊推动 Alexa 向 Alexa+ 等高级 AI 能力演进，Siri 正面临越来越大的竞争压力。"
+      ]
+    },
+    {
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "url": "https://arxiv.org/abs/2612.39780",
+      "source": "arXiv",
+      "date": "2026-12-25T13:00+08:00",
+      "excerpt": [
+        "Recent work reports that language-model agents can infer properties of neural networks directly from their weights.",
+        "For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises."
+      ]
+    },
+    {
+      "title": "Safe Automated Research",
+      "url": "https://arxiv.org/abs/2612.39815",
+      "source": "arXiv",
+      "date": "2026-12-25T13:00+08:00",
+      "excerpt": [
+        "As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research.",
+        "This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems."
+      ]
+    },
+    {
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "url": "https://arxiv.org/abs/2612.39824",
+      "source": "arXiv",
+      "date": "2026-12-25T13:00+08:00",
+      "excerpt": [
+        "This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA).",
+        "The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based generalization."
+      ]
+    },
+    {
+      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+      "url": "https://arxiv.org/abs/2612.39826",
+      "source": "arXiv",
+      "date": "2026-12-25T13:00+08:00",
+      "excerpt": [
+        "Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change.",
+        "This letter develops dependency-aware incremental maintenance (DAIM) for geometric visibility windows and request-constrained execution envelopes."
+      ]
+    },
+    {
+      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+      "url": "https://arxiv.org/abs/2612.39836",
+      "source": "arXiv",
+      "date": "2026-12-25T13:00+08:00",
+      "excerpt": [
+        "Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics.",
+        "These traditions remain largely disconnected, particularly where an optimum is followed by declining performance."
+      ]
+    },
+    {
+      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+      "url": "https://arxiv.org/abs/2612.39837",
+      "source": "arXiv",
+      "date": "2026-12-25T13:00+08:00",
+      "excerpt": [
+        "The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models.",
+        "We hypothesize that the community can derive most of its agentic value from physics rather than from model scale, and we test this by presenting MateriAl, a virtual characterization engineer for short fiber-reinforced composites."
+      ]
+    },
+    {
+      "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+      "url": "https://arxiv.org/abs/2612.39856",
+      "source": "arXiv",
+      "date": "2026-12-25T13:00+08:00",
+      "excerpt": [
+        "Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual.",
+        "BV-SALA is an open-core SDK and gateway integrating established optimization mechanisms with usage accounting."
+      ]
+    },
+    {
+      "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+      "url": "https://arxiv.org/abs/2612.39857",
+      "source": "arXiv",
+      "date": "2026-12-25T13:00+08:00",
+      "excerpt": [
+        "We present Graph-Aware Relation-Conditioned Multimodal Retrieval (GRAM), a training-free, parameter-free framework that injects these signals purely through score composition over frozen CLIP encoders.",
+        "A validation-selection protocol identifies the operative subset of these mechanisms for each graph."
+      ]
+    },
+    {
+      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+      "url": "https://arxiv.org/abs/2612.39907",
+      "source": "arXiv",
+      "date": "2026-12-25T13:00+08:00",
+      "excerpt": [
+        "Geospatial agents can execute valid tool calls yet answer the wrong question.",
+        "Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution."
+      ]
+    },
+    {
+      "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+      "url": "https://arxiv.org/abs/2612.39937",
+      "source": "arXiv",
+      "date": "2026-12-25T13:00+08:00",
+      "excerpt": [
+        "Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare.",
+        "We introduce the Policy-driven Automated Red-teaming Framework (PARF), which defines automated red-teaming in four stages: objective generation, prompt generation, attack construction, and response assessment."
+      ]
+    },
+    {
+      "title": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
+      "url": "https://arxiv.org/abs/2612.39938",
+      "source": "arXiv",
+      "date": "2026-12-25T13:00+08:00",
+      "excerpt": [
+        "We reframe controllable text revision as Objective-Oriented Content Optimization, a constrained stochastic optimization problem over a discrete sequence space.",
+        "Given a source text and context, we maximize expected reader behavioral utility subject to semantic fidelity and perplexity constraints."
+      ]
+    },
+    {
+      "title": "Inference-Time Attention Manipulation",
+      "url": "https://arxiv.org/abs/2612.39943",
+      "source": "arXiv",
+      "date": "2026-12-25T13:00+08:00",
+      "excerpt": [
+        "Open-weight language models expose their internal computation at inference time, creating a safety surface that is not captured by robustness to adversarial prompts alone.",
+        "We introduce a novel white-box threat model based on region-level attention manipulation, which tests refusal behavior by steering or cutting attention between semantic regions of a conversation."
+      ]
+    },
+    {
+      "title": "Rabbit R1 获推 OS3 系统，定位转向 AI 智能体集群“专用遥控器”",
+      "url": "https://www.ithome.com/1/047/403.htm",
+      "source": "IT之家",
+      "date": "2026-12-25T12:43+08:00",
+      "excerpt": [
+        "Rabbit 现已为旗下 R1 AI 设备推送全新 OS3 系统，并将此次更新称为这款此前市场反响不佳的硬件产品的“重生”。",
+        "R1 于 2024 年发布时并未达到市场预期。"
+      ]
+    },
+    {
+      "title": "明知故犯？曝多名员工私下承认 Meta 训练 AI 方式会损害内容提供方利益",
+      "url": "https://www.ithome.com/1/047/376.htm",
+      "source": "IT之家",
+      "date": "2026-12-25T11:40+08:00",
+      "excerpt": [
+        "当地时间 24 日，据外媒 The Verge 报道，《Entrepreneur》杂志起诉 Meta 侵犯版权一案，又披露了不利于 Meta 的内部材料。",
+        "一份未删节的法庭文件曝光了多名 Meta 员工对 AI 模型训练方式的担忧，其中一人承认，公司从其他网站的内容中获益，却没有与内容提供方分享收益。"
+      ]
+    },
+    {
+      "title": "铭凡预热 AI 6000 半高单槽算力卡：240 TOPS 算力，96GB 内存",
+      "url": "https://www.ithome.com/1/047/337.htm",
+      "source": "IT之家",
+      "date": "2026-12-25T11:21+08:00",
+      "excerpt": [
+        "MINISFORUM（铭凡）在其 CES 2027 预热中展示了一款 PCIe AIC 形态的算力卡。",
+        "该产品型号为 \"AI 6000\"，采用半高 (HH) 单槽设计，具备 240 TOPS 整数 AI 算力，配备 96GB 内存，采用单涡轮风扇散热。"
+      ]
+    },
+    {
+      "title": "围棋世界冠军柯洁谈 AI 焦虑：技术能一日千里，生活还得一天天过",
+      "url": "https://www.ithome.com/1/047/336.htm",
+      "source": "IT之家",
+      "date": "2026-12-25T11:13+08:00",
+      "excerpt": [
+        "@棋士柯洁 昨日（12 月 24 日）发布微博，分享了 AI 时代的一些思考，并称“时代可以一日千里，生活还得一天天过”。",
+        "在长微博中，柯洁表示，近期不少人因 AI 发展速度而焦虑，自己作为较早经历 AI 冲击的人，对此十分理解。"
+      ]
+    },
+    {
+      "title": "IDC：2026 年上半年中国 AI 云市场规模达 609.7 亿元，同比增长 123%",
+      "url": "https://www.ithome.com/1/047/335.htm",
+      "source": "IT之家",
+      "date": "2026-12-25T11:13+08:00",
+      "excerpt": [
+        "国际数据公司（IDC）最新发布的《中国 AI 云市场半年度追踪，2026H1》显示，2026 年上半年中国 AI 云市场规模达到 609.7 亿元人民币，同比增长 123%。",
+        "IDC 预计，到 2030 年，中国 AI 云市场规模将达到 9498.6 亿元，2026 年至 2030 年复合年增长率（CAGR）为 57.0%，有望迈向万亿元规模。"
+      ]
+    },
+    {
+      "title": "2026 年国际十大科技新闻揭晓：人类飞行最远新纪录、AI 接连攻克多项数学难题等",
+      "url": "https://www.ithome.com/1/047/302.htm",
+      "source": "IT之家",
+      "date": "2026-12-25T10:07+08:00",
+      "excerpt": [
+        "据科技日报报道，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国际十大科技新闻于 12 月 24 日揭晓。",
+        "规模最大生物学 AI 模型进化到“设计”生命"
+      ]
+    },
+    {
+      "title": "两名主播用语音指令让 OpenAI 旗下 Skydive 代打《堡垒之夜》，Epic 紧急发布公告封杀此类行为",
+      "url": "https://www.ithome.com/1/047/299.htm",
+      "source": "IT之家",
+      "date": "2026-12-25T09:58+08:00",
+      "excerpt": [
+        "《堡垒之夜》开发商 Epic Games 在 X 平台发布声明，警告“玩家不得使用 AI 在公开岛屿中与其他玩家对战，否则相关账号可能面临封禁”，不过相应公告引起了一定争议。",
+        "回顾前情，OpenAI 于 12 月 14 推出了 Skydive 功能，该功能可以监控用户屏幕，并根据语音指令自动操作键盘和鼠标。"
+      ]
+    },
+    {
+      "title": "让 AI 干活可以躺平？25 岁女 CEO 揭秘：每周多加班 10 小时",
+      "url": "https://www.ithome.com/1/047/298.htm",
+      "source": "IT之家",
+      "date": "2026-12-25T09:51+08:00",
+      "excerpt": [
+        "科技媒体 Business Insider 昨日（12 月 24 日）发布博文，以 25 岁女 CEO 阿姆丽塔 · 巴辛（Amrita Bhasin）为视角，指出 AI 智能体虽能提升团队效率，但反而拉长工作时间，让其更难真正从工作中抽身。",
+        "巴辛是库存管理软件公司 Sotira 的联合创始人兼首席执行官，现年 25 岁，公司主要为制造商、零售商和品牌商提供过剩库存管理软件，目前只有 4 名开发人员。"
+      ]
+    },
+    {
+      "title": "总市值 8 个月上涨 33%！AI 药物研发带火超百家生命科技企业",
+      "url": "https://www.ithome.com/1/047/289.htm",
+      "source": "IT之家",
+      "date": "2026-12-25T09:35+08:00",
+      "excerpt": [
+        "AI 药物研发热潮正在为生命科学设备行业带来新的增长预期。",
+        "当地时间 23 日，英国《金融时报》公布的分析称，2026 年，全球 115 家生命科学技术企业的总市值大幅增加，投资者押注基因测序设备和实验室耗材制造商将成为 AI 药物研发产业链中的基础设施供应商。"
+      ]
+    },
+    {
+      "title": "超 200 万散户已入局：券商狂推 AI 炒股，专家泼冷水称高频不等于高收益",
+      "url": "https://www.ithome.com/1/047/285.htm",
+      "source": "IT之家",
+      "date": "2026-12-25T09:33+08:00",
+      "excerpt": [
+        "彭博社昨日（12 月 24 日）发布博文，报道称券商纷纷推出 AI 交易机器人，散户交易热度随之升温。",
+        "这些工具拉高了散户的交易频率，券商因此获益，但专家泼冷水称高频不等于高收益。"
+      ]
+    },
+    {
+      "title": "Hugging Face CEO 德朗格等美国开源 AI 阵营试图结盟，目标制衡前沿巨头",
+      "url": "https://www.ithome.com/1/047/275.htm",
+      "source": "IT之家",
+      "date": "2026-12-25T09:20+08:00",
+      "excerpt": [
+        "当地时间 23 日，据美媒 Semafor 报道，一批支持开源 AI 的研究人员、企业和非营利组织尝试在华盛顿组建联盟，为即将到来的 AI 政策博弈做准备。",
+        "他们预计，围绕 AI 监管的政治较量可能持续相当长时间。"
+      ]
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "date": "2026-12-25T06:32+08:00",
+      "excerpt": [
+        "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+      ]
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch",
+      "date": "2026-12-25T00:01+08:00",
+      "excerpt": [
+        "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+      ]
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch",
+      "date": "2026-12-24T23:00+08:00",
+      "excerpt": [
+        "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+      ]
+    },
+    {
+      "title": "通义千问编程工具 Qwen Code v0.31.1 发布",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1",
+      "source": "Qwen Code",
+      "date": "2026-12-24T16:30+08:00",
+      "excerpt": [
+        "_See the complete change list below._",
+        "No known breaking changes."
+      ]
+    },
     {
       "title": "微软 Win11 AI+ PC 换底层模型：参数量缩小 39.47%、上下文长度增 814.29%。",
       "url": "https://www.ithome.com/1/046/812.htm",
@@ -1712,55 +1989,6 @@
       "date": "2026-12-12T03:00+08:00",
       "excerpt": [
         "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
-      ]
-    },
-    {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI",
-      "date": "2026-12-11T08:00+08:00",
-      "excerpt": [
-        "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber.",
-        "Its browser engineers assess the findings and review fixes before they reach users."
-      ]
-    },
-    {
-      "title": "New updates to SynthID Detector",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "source": "Google AI",
-      "date": "2026-12-11T01:00+08:00",
-      "excerpt": [
-        "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API.",
-        "See what's new."
-      ]
-    },
-    {
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "source": "Google AI",
-      "date": "2026-12-11T01:00+08:00",
-      "excerpt": [
-        "Google Playground expands to 30+ new countries and 40+ languages.",
-        "Build and share browser games without writing code."
-      ]
-    },
-    {
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "source": "Google AI",
-      "date": "2026-12-11T01:00+08:00",
-      "excerpt": [
-        "Google Search Live now delivers visual responses to support voice conversations.",
-        "Get the details."
-      ]
-    },
-    {
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "source": "Google AI",
-      "date": "2026-12-11T00:00+08:00",
-      "excerpt": [
-        "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers."
       ]
     }
   ]
