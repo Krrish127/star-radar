@@ -1,7 +1,138 @@
 {
-  "checked": "2026-12-25T14:09+08:00",
-  "failed": [],
+  "checked": "2026-12-26T13:58+08:00",
+  "failed": [
+    "arXiv"
+  ],
   "articles": [
+    {
+      "title": "AI 生成的租房广告横行，纽约市长马姆达尼誓言严厉打击“租房骗局”",
+      "url": "https://www.ithome.com/1/047/824.htm",
+      "source": "IT之家",
+      "date": "2026-12-26T12:05+08:00",
+      "excerpt": [
+        "纽约市长佐赫兰 · 马姆达尼将禁止房东和房产经纪人在房源信息及租房广告中使用 AI 生成的内容。",
+        "租客们拍手称快，房东们则没那么高兴。"
+      ]
+    },
+    {
+      "title": "未发布游戏被 Claude AI 约 20 分钟复刻，开发者称“非常沮丧和焦虑”",
+      "url": "https://www.ithome.com/1/047/811.htm",
+      "source": "IT之家",
+      "date": "2026-12-26T10:42+08:00",
+      "excerpt": [
+        "Kick 平台主播 Félix“xQc”Lengyel 在 12 月 21 日的直播中，使用 Claude 模型，在大约 20 分钟时间里，就复刻了一款尚未发布的独立游戏《Basement to the Sky》。",
+        "在直播活动中，xQc 围绕 Anthropic 的 Claude 做了多项尝试，包括让它制作滑板游戏、基于物理的 3D 鼠标平台游戏，甚至一集动画。"
+      ]
+    },
+    {
+      "title": "坦言是噱头：AI 语音模型被塞入二维码，支持中文、扫一扫就能朗读",
+      "url": "https://www.ithome.com/1/047/808.htm",
+      "source": "IT之家",
+      "date": "2026-12-26T10:25+08:00",
+      "excerpt": [
+        "科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称尼泊尔 AI 团队 Ampixa Labs 展示了一项极限压缩实验，在单个二维码中塞入完整文本转语音（TTS）模型。",
+        "开发团队明确表示该实验“纯粹是个噱头”，不过最终目标是让小型设备也能使用 TTS 模型。"
+      ]
+    },
+    {
+      "title": "UNITCOM 饭山 PC 集成折叠支架游戏本配置上新，换装 AMD 锐龙 AI 7 450 处理器",
+      "url": "https://www.ithome.com/1/047/806.htm",
+      "source": "IT之家",
+      "date": "2026-12-26T10:18+08:00",
+      "excerpt": [
+        "继今年 9 月发布的英特尔酷睿 Ultra 9 处理器 185H 款后，日本企业 UNITCOM 在年末的 12 月 24 日再次通过旗下 iiyama PC（饭山 PC）品牌推出集成可折叠支架的 LEVEL∞ 游戏笔记本电脑。",
+        "这一型号搭载 AMD 锐龙 AI 7 450 处理器，独立显卡为 NVIDIA（英伟达）GeForce RTX 5060 笔记本电脑 GPU。"
+      ]
+    },
+    {
+      "title": "科技业高管、专家谈求职：AI 时代下，员工要具备批判思维、创造力、判断力",
+      "url": "https://www.ithome.com/1/047/805.htm",
+      "source": "IT之家",
+      "date": "2026-12-26T10:13+08:00",
+      "excerpt": [
+        "当地时间 24 日，据美国 CNBC 报道，展望 2027 年，多位企业负责人认为，光会给 ChatGPT 或 Claude 写提示词，很难在求职时脱颖而出。",
+        "雇主希望员工具备批判性思维、创造力和判断力，懂得如何用好这些工具。"
+      ]
+    },
+    {
+      "title": "为玩《流放之路 2》游戏时更亮，开发者借 AI 解开技嘉显示器亮度锁",
+      "url": "https://www.ithome.com/1/047/801.htm",
+      "source": "IT之家",
+      "date": "2026-12-26T09:59+08:00",
+      "excerpt": [
+        "科技媒体 Wccftech 昨日（12 月 25 日）发布博文，报道称开发者为了玩《流放之路 2》游戏时能获得更好、更亮的视觉体验，调用 Claude Opus 5.5 模型为技嘉 MO27Q28G 显示器自制固件，解锁了原本被锁定的“静态控制”开关。",
+        "IT之家援引博文介绍，在原厂 F06 固件中，“静态控制”（Static Control）选项被锁定在 OLED Care 菜单内，显示为灰色，用户无法操作。"
+      ]
+    },
+    {
+      "title": "微软预告 PowerPoint 下月解锁 AI 新功能，PPT 秒变带解说的视频",
+      "url": "https://www.ithome.com/1/047/798.htm",
+      "source": "IT之家",
+      "date": "2026-12-26T09:45+08:00",
+      "excerpt": [
+        "科技媒体 NeoWin 今天（12 月 26 日）发布博文，报道称微软正酝酿升级 PowerPoint 的 AI 体验，通过 Copilot 和 Clipchamp 辅助，把现有幻灯片转换为带旁白的视频。",
+        "根据微软 Microsoft 365 管理中心的 MC1605705 号公告，该功能将直接内置于 Windows 和 macOS 版 PowerPoint 应用内，计划 2027 年 1 月底前推广部署。"
+      ]
+    },
+    {
+      "title": "Anthropic 研究员承认 Claude Opus 5.6 过度谨慎，会拖慢内部工作进度",
+      "url": "https://www.ithome.com/1/047/797.htm",
+      "source": "IT之家",
+      "date": "2026-12-26T09:43+08:00",
+      "excerpt": [
+        "Anthropic 研究员肖尔托 · 道格拉斯公开承认，Claude Opus 5.6 过于谨慎，甚至拖慢了公司内部的工作进度。",
+        "今天（26 日）凌晨，负责 Anthropic 强化学习规模化研究的道格拉斯在 X 平台发文称：“5.6 的表现很不均衡，它是市面上最聪明的模型，却又对规则、法律和安全限制过于偏执。"
+      ]
+    },
+    {
+      "title": "年初还痛骂 AI 编程：《我的世界》之父 Notch 火速“真香”，推出旗下首款应用 Vibe Coding 的游戏《santasfactory》",
+      "url": "https://www.ithome.com/1/047/796.htm",
+      "source": "IT之家",
+      "date": "2026-12-26T09:37+08:00",
+      "excerpt": [
+        "IT之家获悉，《santasfactory》自称是对工厂建造游戏《异星工厂》的恶搞作品，采用六边形网格地图设计。",
+        "玩家将扮演圣诞老人，以第一人称和第三人称视角自由切换的方式开采资源，部署采矿机、加工设备等设施，利用石头、铜、铁等资源建立生产流水线，最终打造雪橇，开启送礼之旅。"
+      ]
+    },
+    {
+      "title": "被指偷删科学数据！研究员怒斥 Claude AI：拒绝干活可以，暗改数据不行",
+      "url": "https://www.ithome.com/1/047/794.htm",
+      "source": "IT之家",
+      "date": "2026-12-26T09:26+08:00",
+      "excerpt": [
+        "斯坦福大学研究员 @WUFang40615703 昨日（12 月 25 日）在 X 平台发布推文，提醒用户在科研领域谨慎使用 Claude Opus 模型。",
+        "IT之家发稿前，该推文浏览量达到 311.8 万次，有 1151 条评论，其中不少评论也反馈“深受其害”，指出 Claude Opus 模型存在不当行为。"
+      ]
+    },
+    {
+      "title": "Hololive 母公司 COVER 所用云服务 Notion AI 遭黑客入侵，784 条个人信息记录外泄",
+      "url": "https://www.ithome.com/1/047/791.htm",
+      "source": "IT之家",
+      "date": "2026-12-26T09:15+08:00",
+      "excerpt": [
+        "VTuber 女团 Hololive 母公司 COVER 于 12 月 23 日发布公告，披露公司业务使用的云服务 Notion 所提供的 AI 功能“Notion AI”发生数据安全事件。",
+        "由于其外包服务商遭到第三方未经授权访问，部分通过 Notion AI 处理的业务数据可能已经泄露。"
+      ]
+    },
+    {
+      "title": "英国国王查尔斯圣诞致辞谈 AI：技术之火绝不能盖过人性之光",
+      "url": "https://www.ithome.com/1/047/780.htm",
+      "source": "IT之家",
+      "date": "2026-12-26T08:12+08:00",
+      "excerpt": [
+        "据《商业内幕》今天（26 日）凌晨报道，英国国王查尔斯三世今年首次在格洛斯特郡的私人住所预录年度圣诞致辞。",
+        "他在致辞中指出，新技术有望给世界带来一场深远程度远超以往的变革。"
+      ]
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "date": "2026-12-26T07:25+08:00",
+      "excerpt": [
+        "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+      ]
+    },
     {
       "title": "CounterPoint：苹果正将 HomeView 作为 Siri AI 进入家庭场景的关键载体，产品兼容性仍为生态铺开主要障碍",
       "url": "https://www.ithome.com/1/047/416.htm",
@@ -258,6 +389,16 @@
       "date": "2026-12-25T00:01+08:00",
       "excerpt": [
         "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+      ]
+    },
+    {
+      "title": "Search API 支持图片搜索",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/#search-api-支持图片搜索",
+      "source": "DeepSeek",
+      "date": "2026-12-25T00:00+08:00",
+      "excerpt": [
+        "Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供支持：支持以文搜图与以图搜图，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索。",
+        "结果包含图片与文字，计费标准与文本搜索一致。"
       ]
     },
     {
@@ -1970,25 +2111,6 @@
       "excerpt": [
         "DeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。",
         "API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。"
-      ]
-    },
-    {
-      "title": "通义千问编程工具 Qwen Code v0.29.10 发布",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10",
-      "source": "Qwen Code",
-      "date": "2026-12-12T13:17+08:00",
-      "excerpt": [
-        "_See the complete change list below._",
-        "No known breaking changes."
-      ]
-    },
-    {
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI",
-      "date": "2026-12-12T03:00+08:00",
-      "excerpt": [
-        "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
       ]
     }
   ]

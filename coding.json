@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T14:09+08:00",
+  "checked": "2026-12-26T13:58+08:00",
   "tasks": {
     "需求与设计": "把一句报销需求拆成角色、字段、状态和可执行的验收条件。",
     "Agent 编排": "模拟工具调用失败和人工确认，观察任务能否恢复且不重复提交。",
@@ -25,11 +25,11 @@
     {
       "id": 1042367133,
       "name": "github/spec-kit",
-      "stars": 156854,
+      "stars": 156990,
       "language": "Python",
       "created": "2025-08-21",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
-      "forks": 14053,
+      "forks": 14067,
       "topics": [
         "ai",
         "copilot",
@@ -45,16 +45,16 @@
       "summary": "用规格文档、实施计划和任务清单组织 AI 开发。",
       "topic": "",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 1032459340,
       "name": "Fission-AI/OpenSpec",
-      "stars": 77788,
+      "stars": 77843,
       "language": "TypeScript",
       "created": "2025-08-05",
       "description": "Spec-driven development (SDD) for AI coding assistants.",
-      "forks": 5314,
+      "forks": 5317,
       "topics": [
         "ai",
         "context-engineering",
@@ -73,16 +73,16 @@
       "summary": "把变更提案与既有规格分开，跟踪需求的增量修改。",
       "topic": "",
       "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 1073224795,
       "name": "obra/superpowers",
-      "stars": 343409,
+      "stars": 343783,
       "language": "Shell",
       "created": "2025-10-09",
       "description": "An agentic skills framework & software development methodology that works.",
-      "forks": 30408,
+      "forks": 30439,
       "topics": [
         "ai",
         "brainstorming",
@@ -115,17 +115,17 @@
       "stage": "需求与设计",
       "summary": "查看需求澄清、开发计划、测试驱动和调试技能。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 946380199,
       "name": "openai/openai-agents-python",
-      "stars": 31547,
+      "stars": 31574,
       "language": "Python",
       "created": "2025-03-11",
       "description": "A lightweight, powerful framework for multi-agent workflows",
-      "forks": 5307,
+      "forks": 5311,
       "topics": [
         "agents",
         "ai",
@@ -140,17 +140,17 @@
       "stage": "Agent 编排",
       "summary": "在 Python 中定义智能体、工具和任务交接。",
       "topic": "",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
       "id": 676672661,
       "name": "langchain-ai/langgraph",
-      "stars": 46767,
+      "stars": 46814,
       "language": "Python",
       "created": "2023-08-09",
       "description": "Build resilient agents.",
-      "forks": 8160,
+      "forks": 8164,
       "topics": [
         "agents",
         "ai",
@@ -168,17 +168,17 @@
       "stage": "Agent 编排",
       "summary": "用有状态的图管理多步任务、检查点和人工介入。",
       "topic": "",
-      "pushed": "2026-12-22",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
       "id": 644461337,
       "name": "vercel/ai",
-      "stars": 28725,
+      "stars": 28732,
       "language": "TypeScript",
       "created": "2023-05-23",
       "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents ",
-      "forks": 6043,
+      "forks": 6057,
       "topics": [
         "anthropic",
         "artificial-intelligence",
@@ -196,17 +196,17 @@
       "stage": "Agent 编排",
       "summary": "在 TypeScript 应用中接入模型、流式输出和工具调用。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 974445592,
       "name": "microsoft/agent-framework",
-      "stars": 490,
+      "stars": 504,
       "language": "Python",
       "created": "2025-04-28",
       "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
-      "forks": 2720,
+      "forks": 2721,
       "topics": [
         "agent-framework",
         "agentic-ai",
@@ -225,16 +225,16 @@
       "summary": "用 Python 或 .NET 组织智能体与工作流。",
       "topic": "",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 14164618,
       "name": "tree-sitter/tree-sitter",
-      "stars": 27849,
+      "stars": 27851,
       "language": "Rust",
       "created": "2013-11-06",
       "description": "An incremental parsing system for programming tools",
-      "forks": 3097,
+      "forks": 3098,
       "topics": [
         "c",
         "incremental",
@@ -249,17 +249,17 @@
       "stage": "上下文与检索",
       "summary": "把源码解析为语法树，定位函数、类型和修改范围。",
       "topic": "",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
       "id": 560704231,
       "name": "run-llama/llama_index",
-      "stars": 53380,
+      "stars": 53387,
       "language": "Python",
       "created": "2022-11-02",
       "description": "LlamaIndex is the document processing platform for AI",
-      "forks": 8918,
+      "forks": 8927,
       "topics": [
         "agents",
         "application",
@@ -278,16 +278,16 @@
       "summary": "把文档接入检索流程，为生成代码提供上下文。",
       "topic": "",
       "pushed": "2026-12-22",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 955620917,
       "name": "upstash/context7",
-      "stars": 66926,
+      "stars": 66969,
       "language": "TypeScript",
       "created": "2025-03-26",
       "description": "Context7 Platform -- Up-to-date docs for AI agents",
-      "forks": 3427,
+      "forks": 3426,
       "topics": [
         "llm",
         "mcp",
@@ -299,17 +299,17 @@
       "stage": "上下文与检索",
       "summary": "通过工具为编程助手提供库文档和用法示例。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 965415649,
       "name": "openai/codex",
-      "stars": 139962,
+      "stars": 140083,
       "language": "Rust",
       "created": "2025-04-13",
       "description": "Coding agent that runs in your terminal",
-      "forks": 22170,
+      "forks": 22178,
       "topics": [],
       "license": "Apache-2.0",
       "kind": "项目",
@@ -317,16 +317,16 @@
       "summary": "研究终端编程助手如何读取项目、修改代码并运行测试。",
       "topic": "",
       "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 638629097,
       "name": "Aider-AI/aider",
-      "stars": 50600,
+      "stars": 50609,
       "language": "Python",
       "created": "2023-05-09",
       "description": "aider is AI pair programming in your terminal",
-      "forks": 5202,
+      "forks": 5207,
       "topics": [
         "anthropic",
         "chatgpt",
@@ -345,16 +345,16 @@
       "summary": "研究代码地图、跨文件编辑和 Git 变更管理。",
       "topic": "",
       "pushed": "2026-05-22",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 771302083,
       "name": "OpenHands/OpenHands",
-      "stars": 96311,
+      "stars": 96390,
       "language": "TypeScript",
       "created": "2024-03-13",
       "description": "🙌 OpenHands: AI-Driven Development",
-      "forks": 12969,
+      "forks": 12980,
       "topics": [
         "agent",
         "artificial-intelligence",
@@ -371,17 +371,17 @@
       "stage": "代码生成",
       "summary": "参考软件开发智能体的任务执行和环境交互。",
       "topic": "",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
       "id": 1103643573,
       "name": "openai/skills",
-      "stars": 30774,
+      "stars": 30793,
       "language": "Python",
       "created": "2025-11-25",
       "description": "Skills Catalog for Codex",
-      "forks": 2214,
+      "forks": 2216,
       "topics": [],
       "license": null,
       "skills": [
@@ -435,16 +435,16 @@
       "summary": "按任务查看编程助手可用的技能说明与配套文件。",
       "topic": "",
       "pushed": "2026-10-28",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 275993885,
       "name": "appsmithorg/appsmith",
-      "stars": 41405,
+      "stars": 41413,
       "language": "TypeScript",
       "created": "2020-06-30",
       "description": "Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.",
-      "forks": 4867,
+      "forks": 4868,
       "topics": [
         "admin-dashboard",
         "admin-panels",
@@ -463,16 +463,16 @@
       "summary": "参考内部工具如何连接数据源、配置组件并触发操作。",
       "topic": "",
       "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 352933140,
       "name": "ToolJet/ToolJet",
-      "stars": 41407,
+      "stars": 41413,
       "language": "HTML",
       "created": "2021-03-30",
       "description": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀",
-      "forks": 5532,
+      "forks": 5535,
       "topics": [
         "ai-app-builder",
         "docker",
@@ -491,16 +491,16 @@
       "summary": "研究可视化应用搭建、查询绑定和业务操作的组合。",
       "topic": "",
       "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 306829688,
       "name": "nocobase/nocobase",
-      "stars": 25378,
+      "stars": 25394,
       "language": "TypeScript",
       "created": "2020-10-24",
       "description": "NocoBase is the open-source foundation for building business software with AI.  With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably.",
-      "forks": 3004,
+      "forks": 3005,
       "topics": [
         "admin-dashboard",
         "agent-harness",
@@ -518,8 +518,8 @@
       "stage": "应用搭建",
       "summary": "研究数据模型驱动的业务页面、插件和权限管理。",
       "topic": "",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
       "id": 48117679,
@@ -528,7 +528,7 @@
       "language": "TypeScript",
       "created": "2015-12-16",
       "description": "A React component for building Web forms from JSON Schema.",
-      "forks": 2358,
+      "forks": 2361,
       "topics": [
         "data-validation",
         "forms",
@@ -544,7 +544,7 @@
       "summary": "从 JSON Schema 生成 React 表单与校验规则。",
       "topic": "",
       "pushed": "2026-12-18",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 164768889,
@@ -572,16 +572,16 @@
       "summary": "组织动态表单、字段依赖和复杂联动。",
       "topic": "",
       "pushed": "2025-06-21",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 585146387,
       "name": "shadcn-ui/ui",
-      "stars": 131547,
+      "stars": 131635,
       "language": "TypeScript",
       "created": "2023-01-04",
       "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
-      "forks": 11157,
+      "forks": 11176,
       "topics": [
         "ai",
         "base-ui",
@@ -599,17 +599,17 @@
       "stage": "界面与表单",
       "summary": "复用可修改的界面组件，统一生成页面的样式。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 1112540808,
       "name": "vercel-labs/agent-skills",
-      "stars": 36339,
+      "stars": 36376,
       "language": "JavaScript",
       "created": "2025-12-08",
       "description": "Vercel's official collection of agent skills",
-      "forks": 3197,
+      "forks": 3199,
       "topics": [],
       "license": null,
       "skills": [
@@ -628,16 +628,16 @@
       "summary": "查看前端开发、性能优化与界面检查相关技能。",
       "topic": "",
       "pushed": "2026-12-11",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 71487058,
       "name": "TanStack/table",
-      "stars": 28835,
+      "stars": 28873,
       "language": "TypeScript",
       "created": "2016-10-20",
       "description": "🤖 Headless UI for building powerful tables & datagrids for TS/JS -  React-Table, Vue-Table, Solid-Table, Svelte-Table",
-      "forks": 3630,
+      "forks": 3635,
       "topics": [
         "datagrid",
         "datagrids",
@@ -656,16 +656,16 @@
       "summary": "为数据表格实现排序、筛选和分页逻辑。",
       "topic": "",
       "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 9185792,
       "name": "apache/echarts",
-      "stars": 68038,
+      "stars": 68044,
       "language": "TypeScript",
       "created": "2013-04-03",
       "description": "Apache ECharts is a powerful, interactive charting and data visualization library for browser",
-      "forks": 19922,
+      "forks": 19928,
       "topics": [
         "apache",
         "canvas",
@@ -683,16 +683,16 @@
       "summary": "把业务数据渲染为交互式图表和看板。",
       "topic": "",
       "pushed": "2026-12-15",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 27786663,
       "name": "exceljs/exceljs",
-      "stars": 15542,
+      "stars": 15541,
       "language": "JavaScript",
       "created": "2014-12-09",
       "description": "Excel Workbook Manager",
-      "forks": 2106,
+      "forks": 2108,
       "topics": [
         "csv",
         "exceljs",
@@ -711,16 +711,16 @@
       "summary": "读写 Excel 工作簿，生成带格式的报表。",
       "topic": "",
       "pushed": "2025-01-21",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 160919119,
       "name": "fastapi/fastapi",
-      "stars": 105630,
+      "stars": 105684,
       "language": "Python",
       "created": "2018-12-08",
       "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
-      "forks": 10363,
+      "forks": 10355,
       "topics": [
         "api",
         "async",
@@ -738,17 +738,17 @@
       "stage": "接口与后端",
       "summary": "以 Python 类型定义请求参数、校验和接口文档。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 80945428,
       "name": "nestjs/nest",
-      "stars": 77434,
+      "stars": 77450,
       "language": "TypeScript",
       "created": "2017-02-04",
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
-      "forks": 8602,
+      "forks": 8606,
       "topics": [
         "framework",
         "hacktoberfest",
@@ -766,17 +766,17 @@
       "stage": "接口与后端",
       "summary": "用 TypeScript 模块、控制器和服务组织后端。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 133134007,
       "name": "OpenAPITools/openapi-generator",
-      "stars": 26930,
+      "stars": 26936,
       "language": "Java",
       "created": "2018-05-12",
       "description": "OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)",
-      "forks": 7831,
+      "forks": 7837,
       "topics": [
         "api",
         "api-client",
@@ -795,16 +795,16 @@
       "summary": "从 OpenAPI 定义生成客户端 SDK 或服务端骨架。",
       "topic": "",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 192925833,
       "name": "prisma/orm",
-      "stars": 47753,
+      "stars": 47759,
       "language": "TypeScript",
       "created": "2019-06-20",
       "description": "The Prisma ORM: write your application in TypeScript with human-readable queries instead of SQL. Host your database on Prisma Postgres and your app on Prisma Compute.",
-      "forks": 2617,
+      "forks": 2618,
       "topics": [
         "cockroachdb",
         "database",
@@ -822,17 +822,17 @@
       "stage": "数据与迁移",
       "summary": "为应用定义数据模型、迁移脚本和类型化查询。",
       "topic": "",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
       "id": 214587193,
       "name": "supabase/supabase",
-      "stars": 116336,
+      "stars": 116375,
       "language": "TypeScript",
       "created": "2019-10-12",
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
-      "forks": 14789,
+      "forks": 14803,
       "topics": [
         "ai",
         "alternative",
@@ -850,13 +850,13 @@
       "stage": "数据与迁移",
       "summary": "研究如何组合数据库、身份认证、存储和数据接口。",
       "topic": "",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
       "id": 379865325,
       "name": "drizzle-team/drizzle-orm",
-      "stars": 36708,
+      "stars": 36719,
       "language": "TypeScript",
       "created": "2021-06-24",
       "description": "ORM",
@@ -878,13 +878,13 @@
       "stage": "数据与迁移",
       "summary": "在 TypeScript 中定义表结构并构建 SQL 查询。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 87617508,
       "name": "apache/casbin",
-      "stars": 20567,
+      "stars": 20568,
       "language": "Go",
       "created": "2017-04-08",
       "description": "Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC.",
@@ -907,16 +907,16 @@
       "summary": "将角色、资源与操作组合成可配置的授权策略。",
       "topic": "",
       "pushed": "2026-12-15",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 11125589,
       "name": "keycloak/keycloak",
-      "stars": 38731,
+      "stars": 38751,
       "language": "Java",
       "created": "2013-07-02",
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
-      "forks": 9429,
+      "forks": 9435,
       "topics": [
         "keycloak",
         "oidc",
@@ -928,12 +928,12 @@
       "summary": "集中管理登录、单点登录和用户身份。",
       "topic": "",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 501372599,
       "name": "openfga/openfga",
-      "stars": 6329,
+      "stars": 6330,
       "language": "Go",
       "created": "2022-06-08",
       "description": "A high-performance and flexible authorization/permission engine built for developers and inspired by Google Zanzibar.",
@@ -956,12 +956,12 @@
       "summary": "按用户、组织和资源关系判断访问权限。",
       "topic": "",
       "pushed": "2026-12-23",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 17592572,
       "name": "bpmn-io/bpmn-js",
-      "stars": 9796,
+      "stars": 9797,
       "language": "JavaScript",
       "created": "2014-03-10",
       "description": "A BPMN 2.0 rendering toolkit and web modeler.",
@@ -980,17 +980,17 @@
       "stage": "流程与审批",
       "summary": "在浏览器里绘制和编辑 BPMN 流程图。",
       "topic": "",
-      "pushed": "2026-12-23",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
       "id": 70780002,
       "name": "flowable/flowable-engine",
-      "stars": 9727,
+      "stars": 9728,
       "language": "Java",
       "created": "2016-10-13",
       "description": "A compact and highly efficient workflow and Business Process Management (BPM) platform for developers, system admins and business users.",
-      "forks": 2933,
+      "forks": 2934,
       "topics": [
         "bpmn",
         "java",
@@ -1003,7 +1003,7 @@
       "summary": "参考流程引擎处理人工任务、条件分支与审批节点。",
       "topic": "",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 451613653,
@@ -1027,7 +1027,7 @@
       "summary": "用 Python 定义支持持久化和重试的工作流。",
       "topic": "",
       "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 534665999,
@@ -1046,7 +1046,7 @@
       "summary": "通过 Microsoft Graph 操作授权范围内的邮件、日历和文件。",
       "topic": "",
       "pushed": "2026-12-22",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 352577854,
@@ -1063,16 +1063,16 @@
       "summary": "通过飞书开放平台接入消息、文档等办公能力。",
       "topic": "",
       "pushed": "2026-12-21",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 1061953414,
       "name": "anthropics/skills",
-      "stars": 212010,
+      "stars": 212298,
       "language": "Python",
       "created": "2025-09-22",
       "description": "Public repository for Agent Skills",
-      "forks": 24712,
+      "forks": 24752,
       "topics": [
         "agent-skills"
       ],
@@ -1103,16 +1103,16 @@
       "summary": "查看文档、电子表格、演示文稿及网页测试技能。",
       "topic": "",
       "pushed": "2026-12-22",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 862578138,
       "name": "modelcontextprotocol/typescript-sdk",
-      "stars": 13988,
+      "stars": 13994,
       "language": "TypeScript",
       "created": "2024-09-24",
       "description": "The official TypeScript SDK for Model Context Protocol servers and clients",
-      "forks": 2557,
+      "forks": 2564,
       "topics": [
         "mcp",
         "mcp-client",
@@ -1125,16 +1125,16 @@
       "summary": "用 TypeScript 构建 MCP 客户端和服务端。",
       "topic": "",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 862584018,
       "name": "modelcontextprotocol/python-sdk",
-      "stars": 25246,
+      "stars": 25257,
       "language": "Python",
       "created": "2024-09-24",
       "description": "The official Python SDK for Model Context Protocol servers and clients",
-      "forks": 4313,
+      "forks": 4316,
       "topics": [
         "mcp",
         "mcp-client",
@@ -1147,16 +1147,16 @@
       "summary": "用 Python 将业务接口封装成 MCP 工具。",
       "topic": "",
       "pushed": "2026-12-23",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 942771284,
       "name": "github/github-mcp-server",
-      "stars": 35532,
+      "stars": 35549,
       "language": "Go",
       "created": "2025-03-04",
       "description": "GitHub's official MCP Server",
-      "forks": 5629,
+      "forks": 5640,
       "topics": [
         "github",
         "mcp",
@@ -1168,16 +1168,16 @@
       "summary": "让智能体通过 MCP 查询仓库、议题和代码评审信息。",
       "topic": "",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 1135891523,
       "name": "microsoft/skills",
-      "stars": 3372,
+      "stars": 3376,
       "language": "TypeScript",
       "created": "2026-01-16",
       "description": "Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground Coding Agents",
-      "forks": 398,
+      "forks": 397,
       "topics": [
         "agent-skills",
         "agents",
@@ -1410,8 +1410,8 @@
       "stage": "工具与集成",
       "summary": "查看面向开发工具与云服务的技能和示例。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 340299463,
@@ -1436,16 +1436,16 @@
       "summary": "在网页中嵌入可编辑和预览的代码示例。",
       "topic": "",
       "pushed": "2025-04-24",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 609539715,
       "name": "e2b-dev/E2B",
-      "stars": 15368,
+      "stars": 15376,
       "language": "Python",
       "created": "2023-03-04",
       "description": "Open-source, secure environment with real-world tools for enterprise-grade agents.",
-      "forks": 1236,
+      "forks": 1237,
       "topics": [
         "agent",
         "ai",
@@ -1464,12 +1464,12 @@
       "summary": "研究如何为生成代码创建、操作和释放执行环境。",
       "topic": "",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 60630844,
       "name": "microsoft/monaco-editor",
-      "stars": 47089,
+      "stars": 47090,
       "language": "JavaScript",
       "created": "2016-06-07",
       "description": "A browser based code editor",
@@ -1486,17 +1486,17 @@
       "stage": "运行与预览",
       "summary": "在浏览器中嵌入代码编辑器，展示生成结果和诊断信息。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 221981891,
       "name": "microsoft/playwright",
-      "stars": 103373,
+      "stars": 103463,
       "language": "TypeScript",
       "created": "2019-11-15",
       "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
-      "forks": 7299,
+      "forks": 7310,
       "topics": [
         "automation",
         "chrome",
@@ -1514,17 +1514,17 @@
       "stage": "测试与评估",
       "summary": "自动操作浏览器，执行端到端验收测试。",
       "topic": "",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
       "id": 952688112,
       "name": "microsoft/playwright-mcp",
-      "stars": 41441,
+      "stars": 41473,
       "language": "TypeScript",
       "created": "2025-03-21",
       "description": "Playwright MCP server",
-      "forks": 3667,
+      "forks": 3671,
       "topics": [
         "mcp",
         "playwright"
@@ -1534,13 +1534,13 @@
       "stage": "测试与评估",
       "summary": "让智能体通过浏览器工具检查页面并执行操作。",
       "topic": "",
-      "pushed": "2026-12-23",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
       "id": 434708679,
       "name": "vitest-dev/vitest",
-      "stars": 17682,
+      "stars": 17683,
       "language": "TypeScript",
       "created": "2021-12-03",
       "description": "Next generation testing framework powered by Vite.",
@@ -1556,16 +1556,16 @@
       "summary": "为前端业务逻辑编写单元测试和回归测试。",
       "topic": "",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 633927609,
       "name": "promptfoo/promptfoo",
-      "stars": 28837,
+      "stars": 28877,
       "language": "TypeScript",
       "created": "2023-04-28",
       "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
-      "forks": 3141,
+      "forks": 3153,
       "topics": [
         "ci",
         "ci-cd",
@@ -1583,13 +1583,13 @@
       "stage": "测试与评估",
       "summary": "用固定样例和断言对比模型输出，发现生成质量回退。",
       "topic": "",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
       "id": 71133469,
       "name": "reviewdog/reviewdog",
-      "stars": 9832,
+      "stars": 9838,
       "language": "Go",
       "created": "2016-10-17",
       "description": "🐶 Automated code review tool integrated with any code analysis tools regardless of programming language",
@@ -1611,17 +1611,17 @@
       "stage": "代码审查",
       "summary": "把静态检查结果关联到代码变更，在评审中提示具体位置。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 671654508,
       "name": "biomejs/biome",
-      "stars": 26534,
+      "stars": 26548,
       "language": "Rust",
       "created": "2023-07-27",
       "description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
-      "forks": 1430,
+      "forks": 1432,
       "topics": [
         "css",
         "formatter",
@@ -1638,17 +1638,17 @@
       "stage": "代码审查",
       "summary": "对生成的前端代码统一执行格式化和静态检查。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
       "id": 523043277,
       "name": "astral-sh/ruff",
-      "stars": 52134,
+      "stars": 52167,
       "language": "Rust",
       "created": "2022-08-09",
       "description": "An extremely fast Python linter and code formatter, written in Rust.",
-      "forks": 2861,
+      "forks": 2867,
       "topics": [
         "linter",
         "pep8",
@@ -1666,17 +1666,17 @@
       "stage": "代码审查",
       "summary": "快速检查并格式化生成的 Python 代码。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 15045751,
       "name": "docker/compose",
-      "stars": 39448,
+      "stars": 39489,
       "language": "Go",
       "created": "2013-12-09",
       "description": "Define and run multi-container applications with Docker",
-      "forks": 5945,
+      "forks": 5943,
       "topics": [
         "docker",
         "docker-compose",
@@ -1689,17 +1689,17 @@
       "stage": "交付与监控",
       "summary": "用配置文件组装应用、数据库和依赖服务。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 185901023,
       "name": "open-telemetry/opentelemetry-js",
-      "stars": 3568,
+      "stars": 3571,
       "language": "TypeScript",
       "created": "2019-05-10",
       "description": "OpenTelemetry JavaScript Client",
-      "forks": 1239,
+      "forks": 1241,
       "topics": [
         "api",
         "distributed-tracing",
@@ -1713,16 +1713,16 @@
       "summary": "给 JavaScript 服务接入链路追踪与指标采集。",
       "topic": "",
       "pushed": "2026-12-23",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 1113922795,
       "name": "cloudflare/skills",
-      "stars": 3778,
+      "stars": 3786,
       "language": "Shell",
       "created": "2025-12-10",
       "description": "Skills for teaching agents how to build on Cloudflare.",
-      "forks": 401,
+      "forks": 403,
       "topics": [
         "agents",
         "cloudflare",
@@ -1762,16 +1762,16 @@
       "summary": "查看云端应用开发、配置和部署相关技能。",
       "topic": "",
       "pushed": "2026-12-17",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 1864233,
       "name": "frappe/erpnext",
-      "stars": 42460,
+      "stars": 42495,
       "language": "Python",
       "created": "2011-06-08",
       "description": "Free and Open Source Enterprise Resource Planning (ERP)",
-      "forks": 13914,
+      "forks": 13921,
       "topics": [
         "accounting",
         "asset-management",
@@ -1790,16 +1790,16 @@
       "summary": "从 ERP 入手，研究物料、生产工单和出入库单之间的数据关系。",
       "topic": "",
       "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 19745004,
       "name": "odoo/odoo",
-      "stars": 56670,
+      "stars": 56681,
       "language": "Python",
       "created": "2014-05-13",
       "description": "Odoo. Open Source Apps To Grow Your Business.",
-      "forks": 34626,
+      "forks": 34624,
       "topics": [
         "apps",
         "business",
@@ -1814,17 +1814,17 @@
       "stage": "行业应用",
       "summary": "以模块化业务应用为样本，比较销售、采购、库存及生产单据如何衔接。",
       "topic": "",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
       "id": 85894461,
       "name": "inventree/InvenTree",
-      "stars": 8256,
+      "stars": 8260,
       "language": "Python",
       "created": "2017-03-23",
       "description": "Open Source Inventory Management System",
-      "forks": 1719,
+      "forks": 1720,
       "topics": [
         "django",
         "hacktoberfest",
@@ -1835,13 +1835,13 @@
       "stage": "行业应用",
       "summary": "从零部件、物料清单和库存流水研究批次与装配追踪。",
       "topic": "",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
       "id": 12776324,
       "name": "frePPLe/frepple",
-      "stars": 802,
+      "stars": 804,
       "language": "JavaScript",
       "created": "2013-09-12",
       "description": "frePPLe - open source supply chain planning",
@@ -1852,17 +1852,17 @@
       "stage": "行业应用",
       "summary": "研究供应链排程中如何表达产能、交期和物料约束。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 75277003,
       "name": "thingsboard/thingsboard",
-      "stars": 22828,
+      "stars": 22831,
       "language": "Java",
       "created": "2016-12-01",
       "description": "All-in-one IoT Platform - Device management, data collection, processing and visualization.",
-      "forks": 6595,
+      "forks": 6594,
       "topics": [
         "big-data",
         "cloud",
@@ -1881,16 +1881,16 @@
       "summary": "参考物联网设备台账、遥测数据和告警面板的组织方式。",
       "topic": "",
       "pushed": "2026-12-23",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 234739976,
       "name": "medusajs/medusa",
-      "stars": 37884,
+      "stars": 37897,
       "language": "TypeScript",
       "created": "2020-01-18",
       "description": "The world's most flexible commerce platform for agents and developers",
-      "forks": 5676,
+      "forks": 5680,
       "topics": [
         "ai-coding",
         "ai-tools",
@@ -1909,12 +1909,12 @@
       "summary": "参考模块化电商后端如何拆分商品、购物车、订单和履约。",
       "topic": "",
       "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 8162715,
       "name": "saleor/saleor",
-      "stars": 23678,
+      "stars": 23680,
       "language": "Python",
       "created": "2013-02-12",
       "description": "Saleor Core: the high performance, composable, headless commerce API.",
@@ -1937,7 +1937,7 @@
       "summary": "从 GraphQL 接口研究多渠道商品、订单和库存管理。",
       "topic": "",
       "pushed": "2026-12-22",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 14724954,
@@ -1946,7 +1946,7 @@
       "language": "PHP",
       "created": "2013-11-26",
       "description": "Open Source Point of Sale is a web based point of sale application written in PHP using CodeIgniter framework. It uses MySQL as the data back end and has a Bootstrap 3 based user interface. If you like this project, please give it a star! Doing so helps maintain Popular OSS status for the project.",
-      "forks": 2693,
+      "forks": 2692,
       "topics": [
         "codeigniter4",
         "inventory-management",
@@ -1960,7 +1960,7 @@
       "summary": "参考门店收银、商品库存和销售报表的联动。",
       "topic": "",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 6001800,
@@ -1985,12 +1985,12 @@
       "summary": "研究仓库收发货、库位调拨和库存记录。",
       "topic": "",
       "pushed": "2026-12-23",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 540371158,
       "name": "fleetbase/fleetbase",
-      "stars": 5186,
+      "stars": 5185,
       "language": "JavaScript",
       "created": "2022-09-23",
       "description": "Modular logistics and supply chain operating system (LSOS)",
@@ -2013,16 +2013,16 @@
       "summary": "参考物流订单、司机派单和运单状态的组织方式。",
       "topic": "",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 4038949,
       "name": "traccar/traccar",
-      "stars": 8408,
+      "stars": 8430,
       "language": "Java",
       "created": "2012-04-16",
       "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
-      "forks": 3575,
+      "forks": 3577,
       "topics": [
         "docker",
         "fleet-management",
@@ -2040,8 +2040,8 @@
       "stage": "行业应用",
       "summary": "研究车辆定位、轨迹回放和位置事件如何接入调度系统。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
       "id": 486193432,
@@ -2065,16 +2065,16 @@
       "summary": "参考学校管理系统的学生档案、课程、排课和考勤。",
       "topic": "",
       "pushed": "2026-12-22",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 439861,
       "name": "moodle/moodle",
-      "stars": 7740,
+      "stars": 7741,
       "language": "PHP",
       "created": "2009-12-16",
       "description": "Moodle - the world's open source learning platform",
-      "forks": 7740,
+      "forks": 7739,
       "topics": [],
       "license": "GPL-3.0",
       "kind": "项目",
@@ -2082,7 +2082,7 @@
       "summary": "研究课程、学习活动、作业和成绩的组织方式。",
       "topic": "",
       "pushed": "2026-12-15",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 12769307,
@@ -2099,7 +2099,7 @@
       "summary": "从学校管理平台研究学生、班级、课表和教师权限。",
       "topic": "",
       "pushed": "2026-12-09",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 5187976,
@@ -2108,7 +2108,7 @@
       "language": "Java",
       "created": "2012-07-26",
       "description": "OpenMRS API and web application code",
-      "forks": 4568,
+      "forks": 4569,
       "topics": [
         "ehr",
         "emr",
@@ -2126,16 +2126,16 @@
       "summary": "参考医疗信息系统的人员档案、服务地点和访问记录设计。",
       "topic": "",
       "pushed": "2026-12-22",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 679584,
       "name": "openemr/openemr",
-      "stars": 5723,
+      "stars": 5725,
       "language": "PHP",
       "created": "2010-05-21",
       "description": "The most popular open source electronic health records and medical practice management solution.",
-      "forks": 3196,
+      "forks": 3198,
       "topics": [
         "ehr",
         "emr",
@@ -2154,7 +2154,7 @@
       "summary": "研究诊所的日程安排、预约登记和工作人员权限。",
       "topic": "",
       "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 399456228,
@@ -2182,16 +2182,16 @@
       "summary": "参考医疗机构的服务单据、预约与后台管理流程。",
       "topic": "",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 6899875,
       "name": "opf/openproject",
-      "stars": 18567,
+      "stars": 18591,
       "language": "Ruby",
       "created": "2012-11-28",
       "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
-      "forks": 4007,
+      "forks": 4011,
       "topics": [
         "agile-development",
         "angular",
@@ -2209,13 +2209,13 @@
       "stage": "行业应用",
       "summary": "研究项目分解、里程碑、依赖关系和任务协作。",
       "topic": "",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
       "id": 419635982,
       "name": "frappe/helpdesk",
-      "stars": 3563,
+      "stars": 3564,
       "language": "Vue",
       "created": "2021-10-21",
       "description": "Modern, Streamlined, Free and Open Source Customer Service Software",
@@ -2238,16 +2238,16 @@
       "summary": "参考服务工单的受理、分派、回复和关闭流程。",
       "topic": "",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 39182755,
       "name": "glpi-project/glpi",
-      "stars": 6779,
+      "stars": 6781,
       "language": "PHP",
       "created": "2015-07-16",
       "description": "GLPI is a Free Asset and IT Management Software package, Data center management, ITIL Service Desk, licenses tracking and software auditing.",
-      "forks": 1932,
+      "forks": 1934,
       "topics": [
         "asset-manager",
         "assets-management",
@@ -2266,16 +2266,16 @@
       "summary": "从 IT 服务管理研究设备、工单与维护历史的关联。",
       "topic": "",
       "pushed": "2026-12-23",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 14346979,
       "name": "grokability/snipe-it",
-      "stars": 15426,
+      "stars": 15430,
       "language": "PHP",
       "created": "2013-11-12",
       "description": "A free open source IT asset/license management system",
-      "forks": 4143,
+      "forks": 4144,
       "topics": [
         "asset-management",
         "asset-manager",
@@ -2288,17 +2288,17 @@
       "stage": "行业应用",
       "summary": "研究资产标签、领用、归还和责任人变更。",
       "topic": "",
-      "pushed": "2026-12-21",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 668199241,
       "name": "frappe/crm",
-      "stars": 4181,
+      "stars": 4185,
       "language": "JavaScript",
       "created": "2023-07-19",
       "description": "Fully featured, open source CRM",
-      "forks": 1703,
+      "forks": 1702,
       "topics": [
         "agent-first",
         "agentic-crm",
@@ -2316,17 +2316,17 @@
       "stage": "行业应用",
       "summary": "参考销售团队的线索、客户、商机和跟进记录。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 572984571,
       "name": "twentyhq/twenty",
-      "stars": 62693,
+      "stars": 62725,
       "language": "TypeScript",
       "created": "2022-12-01",
       "description": "The open alternative to Salesforce, designed for AI.",
-      "forks": 10575,
+      "forks": 10570,
       "topics": [
         "crm",
         "crm-system",
@@ -2344,17 +2344,17 @@
       "stage": "行业应用",
       "summary": "研究如何用可配置的对象、字段和视图搭建客户管理系统。",
       "topic": "",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
       "id": 202291859,
       "name": "chatwoot/chatwoot",
-      "stars": 41911,
+      "stars": 41939,
       "language": "Ruby",
       "created": "2019-08-14",
       "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
-      "forks": 10239,
+      "forks": 10247,
       "topics": [
         "actioncable",
         "chat-widget",
@@ -2372,13 +2372,13 @@
       "stage": "行业应用",
       "summary": "研究来自多个渠道的客户会话如何统一分配和协作处理。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 464415161,
       "name": "getlago/lago",
-      "stars": 11026,
+      "stars": 11032,
       "language": "Go",
       "created": "2022-02-28",
       "description": "Billing and monetization for AI and software companies. Real-time metering, pricing, billing and invoicing on Lago Cloud, for human and AI agent customers.",
@@ -2401,12 +2401,12 @@
       "summary": "研究用量事件、计费规则和账单的关联。",
       "topic": "",
       "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 6325420,
       "name": "killbill/killbill",
-      "stars": 5916,
+      "stars": 5917,
       "language": "Java",
       "created": "2012-10-21",
       "description": "Open-Source Subscription Billing & Payments Platform",
@@ -2422,13 +2422,13 @@
       "stage": "行业应用",
       "summary": "参考订阅生命周期、出账和支付事件的分层设计。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
       "id": 45409645,
       "name": "Qloapps/QloApps",
-      "stars": 14701,
+      "stars": 14705,
       "language": "PHP",
       "created": "2015-11-02",
       "description": "QloApps is a Free and Open-source hotel management and reservation system to take a hotel business online. QloApps offers a Property Management System (PMS), a Booking Engine, and an attractive Hotel Website. Elevate hotel operations with QloApps to streamline processes and provide an enhanced experience for both hoteliers and guests.",
@@ -2451,16 +2451,16 @@
       "summary": "参考酒店房型、可订日期和预订记录的管理方式。",
       "topic": "",
       "pushed": "2026-12-15",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 16455664,
       "name": "tastyigniter/TastyIgniter",
-      "stars": 3959,
+      "stars": 3975,
       "language": "PHP",
       "created": "2014-02-02",
       "description": ":fire: Powerful, yet easy to use, open-source online ordering, table reservation and management system for restaurants",
-      "forks": 1215,
+      "forks": 1217,
       "topics": [
         "food-ordering",
         "food-ordering-system",
@@ -2479,12 +2479,12 @@
       "summary": "研究在线点餐、餐桌预订和门店订单管理。",
       "topic": "",
       "pushed": "2026-12-23",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 16508135,
       "name": "farmOS/farmOS",
-      "stars": 1408,
+      "stars": 1410,
       "language": "PHP",
       "created": "2014-02-04",
       "description": "farmOS: A web-based farm record keeping application.",
@@ -2506,12 +2506,12 @@
       "summary": "研究农场如何按地块、资产和作业记录组织生产数据。",
       "topic": "",
       "pushed": "2026-12-19",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 501292795,
       "name": "frappe/hrms",
-      "stars": 9334,
+      "stars": 9335,
       "language": "Python",
       "created": "2022-06-08",
       "description": "Open Source HR and Payroll Software",
@@ -2534,7 +2534,7 @@
       "summary": "从人事系统研究员工档案、假勤、费用和审批单据。",
       "topic": "",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 78086782,
@@ -2562,16 +2562,16 @@
       "summary": "参考组织架构、人员信息与休假管理。",
       "topic": "",
       "pushed": "2026-12-15",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 71485542,
       "name": "kimai/kimai",
-      "stars": 5230,
+      "stars": 5232,
       "language": "PHP",
       "created": "2016-10-20",
       "description": "Kimai is the #1 open-source time-tracking application. From freelancers to companies and organisations - everyone can manage timesheets, generate reports, create invoices and so much more... Web-based multi-user application, available as On-Premise or SaaS version: https://www.kimai.org",
-      "forks": 909,
+      "forks": 911,
       "topics": [
         "doctrine",
         "invoice",
@@ -2589,17 +2589,17 @@
       "stage": "行业应用",
       "summary": "研究按客户、项目和活动记录工时并形成汇总。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 3898922,
       "name": "zammad/zammad",
-      "stars": 6228,
+      "stars": 6231,
       "language": "Ruby",
       "created": "2012-04-02",
       "description": "Zammad is a web based open source helpdesk/customer support system.",
-      "forks": 1140,
+      "forks": 1139,
       "topics": [
         "coffeescript",
         "customer-care",
@@ -2618,12 +2618,12 @@
       "summary": "研究工单队列、处理时限、转派和历史对话。",
       "topic": "",
       "pushed": "2026-12-23",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 17659600,
       "name": "projectsend/projectsend",
-      "stars": 2091,
+      "stars": 2092,
       "language": "PHP",
       "created": "2014-03-12",
       "description": "Share files with your clients, from your own server. Free, open source (GPLv2), self-hosted — or use ProjectSend Cloud, the official hosted version run by the same team.",
@@ -2646,7 +2646,7 @@
       "summary": "参考面向客户的文件分发、分组和下载权限设计。",
       "topic": "",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 66645293,
@@ -2698,7 +2698,7 @@
     {
       "id": 381979,
       "name": "fullcalendar/fullcalendar",
-      "stars": 20853,
+      "stars": 20857,
       "language": "TypeScript",
       "created": "2009-11-22",
       "description": "Full-sized drag & drop event calendar in JavaScript",
@@ -2714,7 +2714,7 @@
       "summary": "排班日历与预约。需要月、周、日视图切换时从标准插件开始，资源排程插件另查授权。",
       "topic": "",
       "pushed": "2026-12-17",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-26"
     },
     {
       "id": 41187219,
@@ -2787,11 +2787,11 @@
     {
       "id": 316086701,
       "name": "clauderic/dnd-kit",
-      "stars": 17960,
+      "stars": 18097,
       "language": "TypeScript",
       "created": "2020-11-26",
       "description": "The modern toolkit for building drag and drop interfaces",
-      "forks": 973,
+      "forks": 983,
       "topics": [
         "drag",
         "drag-and-drop",
@@ -2806,7 +2806,7 @@
       "summary": "拖拽看板与任务排序。需要自定义拖拽手柄、键盘行为和碰撞规则时选用。",
       "topic": "",
       "pushed": "2026-12-21",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-26"
     },
     {
       "id": 15308499,
@@ -2895,19 +2895,19 @@
     {
       "id": 621008232,
       "name": "gorules/zen",
-      "stars": 2217,
+      "stars": 2229,
       "language": "Rust",
       "created": "2023-03-29",
       "description": "Open-source Business Rules Engine for your Rust, NodeJS, Python, Go, Java, C#, Kotlin (JVM), Kotlin (Android) and Swift (iOS) applications.",
-      "forks": 247,
+      "forks": 246,
       "topics": [],
       "license": "MIT",
       "kind": "项目",
       "stage": "行业组件",
       "summary": "业务规则与条件判断。以决策表或决策图组织多条件业务判断。",
       "topic": "",
-      "pushed": "2026-12-22",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 199628708,
@@ -2988,7 +2988,7 @@
     {
       "id": 24349832,
       "name": "jquense/yup",
-      "stars": 23648,
+      "stars": 23646,
       "language": "TypeScript",
       "created": "2014-09-22",
       "description": "Dead simple Object schema validation",
@@ -3000,7 +3000,7 @@
       "summary": "数据校验与类型约束。需要条件校验和字段转换时以对象模式组织规则。",
       "topic": "",
       "pushed": "2026-12-22",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-26"
     },
     {
       "id": 182395618,
@@ -3089,7 +3089,7 @@
     {
       "id": 307905007,
       "name": "glideapps/glide-data-grid",
-      "stars": 5467,
+      "stars": 5469,
       "language": "TypeScript",
       "created": "2020-10-28",
       "description": "🚀 Glide Data Grid is a no compromise, outrageously fast react data grid with rich rendering, first class accessibility, and full TypeScript support.",
@@ -3111,7 +3111,7 @@
       "summary": "在线电子表格。偏重大量单元格滚动、选区和自定义编辑时评估画布网格。",
       "topic": "",
       "pushed": "2026-12-19",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-26"
     },
     {
       "id": 66841911,
@@ -3223,7 +3223,7 @@
       "summary": "高级筛选与查询构建。复杂条件树需要不同界面组件或多种导出格式时评估。",
       "topic": "",
       "pushed": "2026-12-16",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-26"
     },
     {
       "id": 2179572,
@@ -3288,19 +3288,19 @@
     {
       "id": 1663468,
       "name": "mozilla/pdf.js",
-      "stars": 54313,
+      "stars": 54325,
       "language": "JavaScript",
       "created": "2011-04-26",
       "description": "PDF Reader in JavaScript",
-      "forks": 10785,
+      "forks": 10798,
       "topics": [],
       "license": "Apache-2.0",
       "kind": "项目",
       "stage": "行业组件",
       "summary": "PDF 预览与提取。自定义页面渲染、文本层和多页查看器。",
       "topic": "",
-      "pushed": "2026-12-21",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 64670477,
@@ -3385,7 +3385,7 @@
       "language": "TypeScript",
       "created": "2016-12-12",
       "description": "Template-based docx report creation",
-      "forks": 180,
+      "forks": 182,
       "topics": [
         "docx",
         "docx-file",
@@ -3400,7 +3400,7 @@
       "summary": "Word 合同与公文生成。沿用业务人员维护的 DOCX 模板填充变量和循环。",
       "topic": "",
       "pushed": "2026-11-24",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-26"
     },
     {
       "id": 54804539,
@@ -3470,11 +3470,11 @@
     {
       "id": 126493684,
       "name": "gotenberg/gotenberg",
-      "stars": 13835,
+      "stars": 13849,
       "language": "Go",
       "created": "2018-03-23",
       "description": "A developer-friendly API for converting many document formats into PDF files, and more!",
-      "forks": 927,
+      "forks": 930,
       "topics": [
         "api",
         "chrome",
@@ -3492,8 +3492,8 @@
       "stage": "行业组件",
       "summary": "Office 在线预览与转档。通过独立 HTTP 服务批量转换 Office 文档与网页为 PDF。",
       "topic": "",
-      "pushed": "2026-12-18",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 52322425,
@@ -3583,7 +3583,7 @@
       "summary": "手写签名采集。在 Vue 单据中嵌入签名画布，处理清空和导出。",
       "topic": "",
       "pushed": "2026-11-30",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-26"
     },
     {
       "id": 613010835,
@@ -3672,11 +3672,11 @@
     {
       "id": 32363483,
       "name": "python-escpos/python-escpos",
-      "stars": 1332,
+      "stars": 1333,
       "language": "Python",
       "created": "2015-03-17",
       "description": "Python library to manipulate ESC/POS printers",
-      "forks": 319,
+      "forks": 322,
       "topics": [
         "escpos",
         "hacktoberfest",
@@ -3691,8 +3691,8 @@
       "stage": "行业组件",
       "summary": "小票与热敏打印。用本地 Python 服务驱动支持 ESC/POS 的打印机。",
       "topic": "",
-      "pushed": "2026-12-21",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-24",
+      "asOf": "2026-12-26"
     },
     {
       "id": 3069402,
@@ -3754,11 +3754,11 @@
     {
       "id": 56284158,
       "name": "nayuki/QR-Code-generator",
-      "stars": 6874,
+      "stars": 6878,
       "language": "Java",
       "created": "2016-04-15",
       "description": "High-quality QR Code generator library in Java, TypeScript/JavaScript, Python, Rust, C++, C.",
-      "forks": 1297,
+      "forks": 1299,
       "topics": [
         "c",
         "c-plus-plus",
@@ -3777,7 +3777,7 @@
       "summary": "二维码生成。需要多语言实现或控制二维码参数时评估。",
       "topic": "",
       "pushed": "2026-11-19",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-26"
     },
     {
       "id": 144936398,
@@ -3841,11 +3841,11 @@
     {
       "id": 262296122,
       "name": "PaddlePaddle/PaddleOCR",
-      "stars": 94815,
+      "stars": 94999,
       "language": "Python",
       "created": "2020-05-08",
       "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
-      "forks": 11851,
+      "forks": 11850,
       "topics": [
         "ai4science",
         "chineseocr",
@@ -3864,7 +3864,7 @@
       "summary": "OCR 文字与票据识别。调研中文文档检测、文字识别和版面分析流水线。",
       "topic": "",
       "pushed": "2026-12-03",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-26"
     },
     {
       "id": 37958358,
@@ -3940,11 +3940,11 @@
     {
       "id": 137795245,
       "name": "ValentinH/react-easy-crop",
-      "stars": 2795,
+      "stars": 2799,
       "language": "TypeScript",
       "created": "2018-06-18",
       "description": "A React component to crop images/videos with easy interactions",
-      "forks": 182,
+      "forks": 184,
       "topics": [
         "crop",
         "crop-image",
@@ -3957,8 +3957,8 @@
       "stage": "行业组件",
       "summary": "现场拍照与裁切。在 React 移动界面处理触控缩放和裁切区域。",
       "topic": "",
-      "pushed": "2026-12-17",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-23",
+      "asOf": "2026-12-26"
     },
     {
       "id": 17203748,
@@ -4031,11 +4031,11 @@
     {
       "id": 319779344,
       "name": "maplibre/maplibre-gl-js",
-      "stars": 12386,
+      "stars": 12414,
       "language": "TypeScript",
       "created": "2020-12-08",
       "description": "MapLibre GL JS - Interactive vector tile maps in the browser",
-      "forks": 1436,
+      "forks": 1449,
       "topics": [
         "hacktoberfest",
         "maplibre",
@@ -4050,8 +4050,8 @@
       "stage": "行业组件",
       "summary": "地图展示与地址标注。需要矢量瓦片和动态样式时渲染分层地图。",
       "topic": "",
-      "pushed": "2026-12-22",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 4723248,
@@ -4132,7 +4132,7 @@
     {
       "id": 2436255,
       "name": "Project-OSRM/osrm-backend",
-      "stars": 8316,
+      "stars": 8323,
       "language": "C++",
       "created": "2011-09-22",
       "description": "Open Source Routing Machine - C++ backend",
@@ -4154,8 +4154,8 @@
       "stage": "行业组件",
       "summary": "路径规划与配送里程。以道路网络计算行车路径与多点距离矩阵。",
       "topic": "",
-      "pushed": "2026-12-21",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 3480666,
@@ -4252,7 +4252,7 @@
       "summary": "建筑 BIM 与 IFC 查看。按组件组织 BIM 查看、选取和模型交互。",
       "topic": "",
       "pushed": "2026-12-21",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-26"
     },
     {
       "id": 159969464,
@@ -4337,11 +4337,11 @@
     {
       "id": 26417283,
       "name": "gridstack/gridstack.js",
-      "stars": 9274,
+      "stars": 9281,
       "language": "TypeScript",
       "created": "2014-11-10",
       "description": "Build interactive dashboards in minutes.",
-      "forks": 1419,
+      "forks": 1420,
       "topics": [
         "angular",
         "dashboard",
@@ -4358,8 +4358,8 @@
       "stage": "行业组件",
       "summary": "拖拽仪表盘布局。框架无关的网格面板，支持拖放和调整大小。",
       "topic": "",
-      "pushed": "2026-12-21",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-24",
+      "asOf": "2026-12-26"
     },
     {
       "id": 28538501,
@@ -4444,11 +4444,11 @@
     {
       "id": 368257515,
       "name": "duckdb/duckdb-wasm",
-      "stars": 2185,
+      "stars": 2187,
       "language": "TypeScript",
       "created": "2021-05-17",
       "description": "WebAssembly version of DuckDB",
-      "forks": 255,
+      "forks": 256,
       "topics": [
         "analytics",
         "browser",
@@ -4466,7 +4466,7 @@
       "summary": "本地分析与透视汇总。在浏览器中以 SQL 查询本地表格文件。",
       "topic": "",
       "pushed": "2026-12-14",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-26"
     },
     {
       "id": 109291007,
@@ -4548,11 +4548,11 @@
     {
       "id": 24841635,
       "name": "date-fns/date-fns",
-      "stars": 36670,
+      "stars": 36672,
       "language": "TypeScript",
       "created": "2014-10-06",
       "description": "⏳ Modern JavaScript date utility library ⌛️",
-      "forks": 2196,
+      "forks": 2213,
       "topics": [
         "date",
         "date-fns",
@@ -4569,7 +4569,7 @@
       "summary": "日期区间与时区。按需组合日期差、区间判断与本地化格式化函数。",
       "topic": "",
       "pushed": "2026-10-26",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-26"
     },
     {
       "id": 128907699,
@@ -4652,11 +4652,11 @@
     {
       "id": 47039255,
       "name": "codex-team/editor.js",
-      "stars": 32027,
+      "stars": 32029,
       "language": "TypeScript",
       "created": "2015-11-28",
       "description": "A block-style editor with clean JSON output",
-      "forks": 2262,
+      "forks": 2264,
       "topics": [
         "codex-editor",
         "editor",
@@ -4672,8 +4672,8 @@
       "stage": "行业组件",
       "summary": "富文本与知识库编辑。按内容块保存知识库文章和图文说明。",
       "topic": "",
-      "pushed": "2026-12-15",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 22392639,
@@ -4751,11 +4751,11 @@
     {
       "id": 106279637,
       "name": "pqina/filepond",
-      "stars": 16402,
+      "stars": 16405,
       "language": "TypeScript",
       "created": "2017-10-09",
       "description": "🌊 A flexible and fun JavaScript file upload library",
-      "forks": 851,
+      "forks": 850,
       "topics": [
         "drag-and-drop",
         "file-upload",
@@ -4770,8 +4770,8 @@
       "stage": "行业组件",
       "summary": "附件上传与预览。在现有表单中加入拖放、预览和文件校验。",
       "topic": "",
-      "pushed": "2026-12-10",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-22",
+      "asOf": "2026-12-26"
     },
     {
       "id": 33494170,
@@ -4845,11 +4845,11 @@
     {
       "id": 3305384,
       "name": "LimeSurvey/LimeSurvey",
-      "stars": 3823,
+      "stars": 3831,
       "language": "JavaScript",
       "created": "2012-01-30",
       "description": "🔥 LimeSurvey – A powerful, open-source survey platform. A free alternative to SurveyMonkey, Typeform, Qualtrics, and Google Forms, making it simple to create online surveys and forms with unmatched flexibility. Download at https://community.limesurvey.org",
-      "forks": 1130,
+      "forks": 1129,
       "topics": [
         "html5",
         "javascript",
@@ -4867,8 +4867,8 @@
       "stage": "行业组件",
       "summary": "调查问卷与测验。需要独立问卷管理、发布和答卷收集平台时评估。",
       "topic": "",
-      "pushed": "2026-12-21",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 684382,
@@ -4953,11 +4953,11 @@
     {
       "id": 79317191,
       "name": "typesense/typesense",
-      "stars": 27277,
+      "stars": 27295,
       "language": "C++",
       "created": "2017-01-18",
       "description": "Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch ⚡ 🔍 ✨ Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences",
-      "forks": 1061,
+      "forks": 1063,
       "topics": [
         "algolia",
         "datastore",
@@ -4976,7 +4976,7 @@
       "summary": "全文检索与分面过滤。需明确字段类型、排序权重与分面统计时调研。",
       "topic": "",
       "pushed": "2026-12-14",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-26"
     },
     {
       "id": 4467228,
@@ -5059,11 +5059,11 @@
     {
       "id": 400215964,
       "name": "novuhq/novu",
-      "stars": 40528,
+      "stars": 40542,
       "language": "TypeScript",
       "created": "2021-08-26",
       "description": "The open-source communication infrastructure for agents and products",
-      "forks": 4605,
+      "forks": 4607,
       "topics": [
         "agents",
         "communication",
@@ -5081,8 +5081,8 @@
       "stage": "行业组件",
       "summary": "通知中心与多渠道提醒。需要通知工作流、收件箱和多渠道模板时评估社区功能。",
       "topic": "",
-      "pushed": "2026-12-22",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-24",
+      "asOf": "2026-12-26"
     },
     {
       "id": 112024290,
@@ -5165,11 +5165,11 @@
     {
       "id": 1569980,
       "name": "mqttjs/MQTT.js",
-      "stars": 9137,
+      "stars": 9135,
       "language": "TypeScript",
       "created": "2011-04-05",
       "description": "The MQTT client for Node.js and the browser",
-      "forks": 1463,
+      "forks": 1474,
       "topics": [
         "hacktoberfest",
         "javascript",
@@ -5182,8 +5182,8 @@
       "stage": "行业组件",
       "summary": "MQTT 设备消息。在 JavaScript 客户端订阅设备状态和告警主题。",
       "topic": "",
-      "pushed": "2026-12-15",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-23",
+      "asOf": "2026-12-26"
     },
     {
       "id": 53614190,
@@ -5271,11 +5271,11 @@
     {
       "id": 2913579,
       "name": "pymodbus-dev/pymodbus",
-      "stars": 2825,
+      "stars": 2827,
       "language": "Python",
       "created": "2011-12-05",
       "description": "A full modbus protocol written in python",
-      "forks": 1099,
+      "forks": 1112,
       "topics": [
         "modbus",
         "modbus-library",
@@ -5292,8 +5292,8 @@
       "stage": "行业组件",
       "summary": "Modbus 仪表读取。用 Python 实现仪表数据读取和模拟环境联调。",
       "topic": "",
-      "pushed": "2026-12-21",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 481977,
@@ -5374,11 +5374,11 @@
     {
       "id": 44164233,
       "name": "OHIF/Viewers",
-      "stars": 4456,
+      "stars": 4463,
       "language": "TypeScript",
       "created": "2015-10-13",
       "description": "OHIF zero-footprint DICOM viewer and oncology specific Lesion Tracker, plus shared extension packages",
-      "forks": 4405,
+      "forks": 4413,
       "topics": [
         "cancer-imaging-research",
         "dicom",
@@ -5396,8 +5396,8 @@
       "stage": "行业组件",
       "summary": "医疗影像浏览 DICOM。需要完整影像浏览工作区时研究现有查看器架构。",
       "topic": "",
-      "pushed": "2026-12-22",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
       "id": 472313202,
@@ -5481,11 +5481,11 @@
     {
       "id": 53330030,
       "name": "quartz-scheduler/quartz",
-      "stars": 6760,
+      "stars": 6759,
       "language": "Java",
       "created": "2016-03-07",
       "description": "Code for Quartz Scheduler",
-      "forks": 1976,
+      "forks": 1975,
       "topics": [],
       "license": "Apache-2.0",
       "kind": "项目",
@@ -5493,7 +5493,7 @@
       "summary": "定时调度与周期任务。需要持久化调度与复杂触发规则时调研。",
       "topic": "",
       "pushed": "2026-12-14",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-26"
     },
     {
       "id": 1735515,
@@ -5571,11 +5571,11 @@
     {
       "id": 12618379,
       "name": "node-red/node-red",
-      "stars": 24008,
+      "stars": 24030,
       "language": "JavaScript",
       "created": "2013-09-05",
       "description": "Low-code programming for event-driven applications",
-      "forks": 4012,
+      "forks": 4002,
       "topics": [
         "flow-based-programming",
         "javascript",
@@ -5589,8 +5589,8 @@
       "stage": "行业组件",
       "summary": "系统连接与数据编排。用可视化节点串接设备消息、接口和数据转换。",
       "topic": "",
-      "pushed": "2026-12-18",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-23",
+      "asOf": "2026-12-26"
     },
     {
       "id": 206317,
@@ -5674,11 +5674,11 @@
     {
       "id": 281319253,
       "name": "element-plus/element-plus",
-      "stars": 27904,
+      "stars": 27910,
       "language": "TypeScript",
       "created": "2020-07-21",
       "description": "🎉 A Vue.js 3 UI Library made by Element team",
-      "forks": 19730,
+      "forks": 19722,
       "topics": [
         "component-library",
         "element-plus",
@@ -5692,8 +5692,8 @@
       "stage": "行业组件",
       "summary": "后台管理界面。为 Vue 3 后台提供表单、表格、弹窗和导航组件。",
       "topic": "",
-      "pushed": "2026-12-20",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-24",
+      "asOf": "2026-12-26"
     },
     {
       "id": 47093357,
@@ -5749,7 +5749,7 @@
     {
       "id": 1489817960,
       "name": "imagine-art/imagine-js",
-      "stars": 32,
+      "stars": 35,
       "language": "TypeScript",
       "created": "2026-12-09",
       "description": "Official TypeScript SDK for the ImagineArt API: image, video, uploads and workflow apps. Zero dependencies.",
@@ -5772,7 +5772,7 @@
       "summary": "",
       "topic": "ai-sdk",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 1487823080,
@@ -5800,16 +5800,16 @@
       "summary": "",
       "topic": "ai-sdk",
       "pushed": "2026-12-23",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
       "id": 1455312287,
       "name": "tensorpass/aiconnect",
-      "stars": 764,
+      "stars": 863,
       "language": "TypeScript",
       "created": "2026-11-12",
       "description": "AI Connect, TensorPass's open source SDK, runs a site's AI chat, a search bar that answers or an AI mode on each visitor's own ChatGPT, Claude, Gemini or OpenRouter account. Visitors connect with the AI Wallet extension or the TensorPass app for iOS and Android. It works with React, Web Components, MCP and the OpenAI, Anthropic and Vercel AI SDKs.",
-      "forks": 430,
+      "forks": 458,
       "topics": [
         "ai-chatbot",
         "ai-sdk",
@@ -5828,353 +5828,299 @@
       "summary": "",
       "topic": "ai-sdk",
       "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     },
     {
-      "id": 1241960226,
-      "name": "alibaba/open-code-review",
-      "stars": 60945,
-      "language": "Go",
-      "created": "2026-05-18",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "forks": 4711,
-      "topics": [
-        "agent",
-        "agent-skills",
-        "code-review",
-        "code-review-assistant",
-        "harness",
-        "repository-level-context"
-      ],
-      "license": "Apache-2.0",
-      "skills": [
-        "skills/open-code-review-delegate/SKILL.md",
-        "skills/open-code-review/SKILL.md",
-        "plugins/open-code-review/skills/open-code-review-delegate/SKILL.md",
-        "plugins/open-code-review/skills/open-code-review/SKILL.md",
-        "plugins/open-code-review/codex/skills/open-code-review-delegate/SKILL.md",
-        "plugins/open-code-review/codex/skills/open-code-review/SKILL.md"
-      ],
-      "kind": "Skill",
-      "stage": "代码审查",
-      "summary": "",
-      "topic": "agent-skills",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
-    },
-    {
-      "id": 1179264259,
-      "name": "garrytan/gstack",
-      "stars": 145705,
-      "language": "TypeScript",
-      "created": "2026-03-11",
-      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-      "forks": 21520,
+      "id": 1474780916,
+      "name": "riffkit/riffsheet",
+      "stars": 34,
+      "language": "Python",
+      "created": "2026-11-27",
+      "description": "Video breakdown for coding agents (Claude Code, Codex): your agent analyzes a short video shot by shot on your own machine, with cut, caption, loudness and word times measured. You get a riffsheet: what happens, why it holds a viewer, what your own version has to keep.",
+      "forks": 11,
       "topics": [
         "agent-skills",
-        "ai-agents",
         "claude-code",
-        "code-review",
-        "codex"
-      ],
-      "license": "MIT",
-      "skills": [
-        "SKILL.md",
-        "autoplan/SKILL.md",
-        "benchmark-models/SKILL.md",
-        "benchmark/SKILL.md",
-        "browse/SKILL.md",
-        "build-check/SKILL.md",
-        "canary/SKILL.md",
-        "captain/SKILL.md",
-        "careful/SKILL.md",
-        "ci-audit/SKILL.md",
-        "codex/SKILL.md",
-        "complexity-killer/SKILL.md",
-        "context-restore/SKILL.md",
-        "context-save/SKILL.md",
-        "design-consultation/SKILL.md",
-        "design-html/SKILL.md",
-        "design-motion/SKILL.md",
-        "design-shotgun/SKILL.md",
-        "design-taste/SKILL.md",
-        "deslop-shared-libs/SKILL.md",
-        "devex-review/SKILL.md",
-        "diagram/SKILL.md",
-        "digital-twin/SKILL.md",
-        "document-generate/SKILL.md",
-        "document-release/SKILL.md",
-        "eval-plan/SKILL.md",
-        "freeze/SKILL.md",
-        "gstack-upgrade/SKILL.md",
-        "guard/SKILL.md",
-        "health/SKILL.md",
-        "ios-clean/SKILL.md",
-        "ios-design-review/SKILL.md",
-        "ios-fix/SKILL.md",
-        "ios-qa/SKILL.md",
-        "ios-sync/SKILL.md",
-        "land-and-deploy/SKILL.md",
-        "landing-report/SKILL.md",
-        "learn/SKILL.md",
-        "make-pdf/SKILL.md",
-        "merge-queue/SKILL.md",
-        "modernize/SKILL.md",
-        "office-hours/SKILL.md",
-        "open-gstack-browser/SKILL.md",
-        "pair-agent/SKILL.md",
-        "plan-ceo-review/SKILL.md",
-        "plan-design-review/SKILL.md",
-        "plan-devex-review/SKILL.md",
-        "plan-eng-review/SKILL.md",
-        "plan-tune/SKILL.md",
-        "port/SKILL.md",
-        "retro/SKILL.md",
-        "review/SKILL.md",
-        "runaway-stopper/SKILL.md",
-        "scrape/SKILL.md",
-        "setup-browser-cookies/SKILL.md",
-        "setup-deploy/SKILL.md",
-        "setup-gbrain/SKILL.md",
-        "ship/SKILL.md",
-        "skillify/SKILL.md",
-        "spec/SKILL.md",
-        "sync-gbrain/SKILL.md",
-        "test-audit/SKILL.md",
-        "ubicloud/SKILL.md",
-        "unfreeze/SKILL.md",
-        "write-skill/SKILL.md",
-        "browser-skills/hackernews-frontpage/SKILL.md",
-        "capy/skill/gstack/SKILL.md",
-        "openclaw/skills/gstack-openclaw-ceo-review/SKILL.md",
-        "openclaw/skills/gstack-openclaw-office-hours/SKILL.md",
-        "openclaw/skills/gstack-openclaw-retro/SKILL.md",
-        "qm/sandbox/skills/gstack-plan/SKILL.md",
-        "qm/sandbox/skills/gstack-review/SKILL.md"
-      ],
-      "kind": "Skill",
-      "stage": "代码审查",
-      "summary": "",
-      "topic": "agent-skills",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
-    },
-    {
-      "id": 1163040616,
-      "name": "0xArchiveIO/0xarchive-quant",
-      "stars": 108,
-      "language": "Rust",
-      "created": "2026-02-21",
-      "description": "Hyperliquid and Lighter backtesting for coding agents. Reverse engineer any trader, test any idea: a deterministic Rust backtester, a trial ledger, a sealed holdout and a verdict you can rerun, on 0xArchive market data.",
-      "forks": 14,
-      "topics": [
-        "agent-skills",
-        "algorithmic-trading",
-        "backtester",
-        "backtesting",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skill",
+        "claude-skills",
         "codex",
-        "crypto",
-        "defi"
+        "reels",
+        "reference-video",
+        "scene-detection",
+        "short-video",
+        "shot-breakdown",
+        "shot-detection"
       ],
       "license": "MIT",
       "skills": [
-        "skills/backtest/SKILL.md",
-        "skills/query/SKILL.md"
+        "skills/riffsheet/SKILL.md"
       ],
       "kind": "Skill",
       "stage": "代码生成",
       "summary": "",
       "topic": "agent-skills",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
-      "id": 1497727887,
-      "name": "Mars-CRM-Agent/OpenSkydive",
-      "stars": 342,
+      "id": 1382646102,
+      "name": "Eliot5566/paper-radar",
+      "stars": 51,
+      "language": "Python",
+      "created": "2026-09-23",
+      "description": "A daily paper radar for you and your coding agent: reads every new arXiv paper, keeps the few that match your plain-English interests, and says why. MCP server + Claude Code/Codex skills, free daily and weekly feeds.",
+      "forks": 17,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "anthropic",
+        "arxiv",
+        "biorxiv",
+        "claude",
+        "claude-skills",
+        "codex",
+        "codex-skill",
+        "github-actions"
+      ],
+      "license": "MIT",
+      "skills": [
+        "skills/paper-radar/SKILL.md",
+        "plugins/paper-radar/skills/paper-radar-today/SKILL.md",
+        "plugins/paper-radar/skills/reading-list/SKILL.md",
+        "plugins/paper-radar/skills/related-work/SKILL.md"
+      ],
+      "kind": "Skill",
+      "stage": "代码生成",
+      "summary": "",
+      "topic": "agent-skills",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
+    },
+    {
+      "id": 1290364502,
+      "name": "attenlabs/hotato",
+      "stars": 217,
+      "language": "Python",
+      "created": "2026-07-05",
+      "description": "Test voice agents offline. hotato finds talk-overs and missed interruptions in two-channel call recordings, suggests the setting to change, pins each one as a test and proves the fix in CI. Python CLI for Vapi, Retell, LiveKit and Pipecat. No account needed.",
+      "forks": 209,
+      "topics": [
+        "agent-skills",
+        "barge-in",
+        "claude-code",
+        "evals",
+        "github-actions",
+        "latency",
+        "livekit",
+        "mcp",
+        "mcp-server",
+        "pipecat"
+      ],
+      "license": "MIT",
+      "skills": [
+        "skills/add-voice-regression-ci/SKILL.md",
+        "skills/find-voice-agent-interruptions/SKILL.md",
+        "skills/pin-and-prove-a-voice-fix/SKILL.md",
+        "skills/simulate-before-release/SKILL.md",
+        "skills/watch-production-calls/SKILL.md",
+        "plugins/hotato/skills/add-voice-regression-ci/SKILL.md",
+        "plugins/hotato/skills/find-voice-agent-interruptions/SKILL.md",
+        "plugins/hotato/skills/pin-and-prove-a-voice-fix/SKILL.md",
+        "plugins/hotato/skills/simulate-before-release/SKILL.md",
+        "plugins/hotato/skills/watch-production-calls/SKILL.md"
+      ],
+      "kind": "Skill",
+      "stage": "代码生成",
+      "summary": "",
+      "topic": "agent-skills",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
+    },
+    {
+      "id": 1497716043,
+      "name": "HarukiExplorer/TsubuNova",
+      "stars": 442,
       "language": "JavaScript",
       "created": "2026-12-15",
-      "description": "Background MCP computer use for any AI agent on macOS (available) and Windows (available). Independent, not affiliated with OpenAI.",
-      "forks": 44,
+      "description": "An open-source 3D VFX editor that runs offline in your browser. Combine particles and shaders, export to Unreal Engine, Unity, Godot or PNG flipbooks, and use AI optionally through MCP.",
+      "forks": 43,
       "topics": [
-        "ai-agents",
-        "automation",
-        "claude-code",
-        "computer-use",
-        "macos",
-        "mcp",
-        "mcp-server",
-        "windows"
-      ],
-      "license": "MIT",
-      "kind": "MCP",
-      "stage": "工具与集成",
-      "summary": "",
-      "topic": "mcp-server",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
-    },
-    {
-      "id": 1297916761,
-      "name": "maestrojeong/browser-rs-mcp",
-      "stars": 36,
-      "language": "Rust",
-      "created": "2026-07-12",
-      "description": "Lightweight stealth-oriented browser MCP server in Rust — one shared Chrome for many AI agents, 64+ Playwright-style tools, no Node.js runtime.",
-      "forks": 7,
-      "topics": [
-        "ai-agents",
-        "browser-automation",
-        "chrome-devtools-protocol",
-        "mcp",
+        "flipbook",
+        "game-development",
+        "godot",
         "mcp-server",
         "model-context-protocol",
-        "playwright",
-        "rust",
-        "stealth",
-        "web-scraping"
+        "particle-system",
+        "procedural-generation",
+        "shaders",
+        "unity",
+        "unreal-engine"
+      ],
+      "license": "MIT",
+      "kind": "MCP",
+      "stage": "工具与集成",
+      "summary": "",
+      "topic": "mcp-server",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
+    },
+    {
+      "id": 1481309855,
+      "name": "svetlovtech/capsa",
+      "stars": 49,
+      "language": "Go",
+      "created": "2026-12-02",
+      "description": "Personal memory and knowledge base for AI agents — one person or a small team: OKF Markdown in one PostgreSQL database you run yourself, served over MCP. Search by meaning and by words with no LLM in the loop — the agent decides what becomes knowledge. An Obsidian vault imports as a bundle. Self-hosted: one binary, one database. Apache-2.0.",
+      "forks": 1,
+      "topics": [
+        "agent-memory",
+        "ai-agents",
+        "bm25",
+        "claude-code",
+        "embeddings",
+        "go",
+        "golang",
+        "knowledge-base",
+        "local-first",
+        "mcp"
       ],
       "license": "Apache-2.0",
       "kind": "MCP",
       "stage": "工具与集成",
       "summary": "",
       "topic": "mcp-server",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
-      "id": 1479999306,
-      "name": "doveide/dove",
-      "stars": 24,
-      "language": "Rust",
-      "created": "2026-12-01",
-      "description": "The code editor with an agent team built in. Native, written in Rust, free and open source.",
+      "id": 1354080850,
+      "name": "Spytrend/spytrend-mcp",
+      "stars": 523,
+      "language": "Python",
+      "created": "2026-09-01",
+      "description": "Official Spytrend MCP server connection metadata, documentation, examples, and AI workflows for Meta and TikTok advertising analytics.",
       "forks": 2,
       "topics": [
-        "ai-agents",
-        "code-editor",
-        "coding-agent",
-        "gpui",
-        "ide",
-        "llm",
-        "reverse-enginnering",
-        "reversing",
-        "rust",
-        "windows"
+        "ad-analytics",
+        "ad-intelligence",
+        "advertising",
+        "ai-assistant-tools",
+        "chatgpt",
+        "claude",
+        "competitive-analysis",
+        "creative-analysis",
+        "cursor",
+        "facebook-ads"
       ],
-      "license": "Apache-2.0",
+      "license": "MIT",
+      "kind": "MCP",
+      "stage": "工具与集成",
+      "summary": "",
+      "topic": "mcp-server",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
+    },
+    {
+      "id": 1454923889,
+      "name": "JulianCodespoti/omp-pulse",
+      "stars": 21,
+      "language": "JavaScript",
+      "created": "2026-11-12",
+      "description": "OMP Pulse — Mobile app & PWA for the Oh My Pi (omp) AI coding agent. Drive desktop sessions from Android or iPhone, or run omp natively on Android.",
+      "forks": 3,
+      "topics": [
+        "ai-agent",
+        "ai-coding-agent",
+        "android",
+        "cli",
+        "coding-agent",
+        "developer-tools",
+        "mobile",
+        "oh-my-pi",
+        "omp",
+        "open-source"
+      ],
+      "license": "MIT",
       "kind": "项目",
       "stage": "代码生成",
       "summary": "",
       "topic": "coding-agent",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
-      "id": 1328657057,
-      "name": "memcode-ai/memcode",
-      "stars": 23,
-      "language": "Go",
-      "created": "2026-08-09",
-      "description": "Open Source Coding Agent",
-      "forks": 3,
+      "id": 1402211512,
+      "name": "opensec-git/Pi-Bolt",
+      "stars": 1263,
+      "language": "TypeScript",
+      "created": "2026-10-02",
+      "description": "⚡ Pi, the coding agent, compiled ahead of time to one native executable. 10× faster to start, 7× less CPU and 4.5× less memory than Pi on Node. Linux, macOS, Windows, ARM64 and Android (Termux).",
+      "forks": 77,
       "topics": [
-        "agent",
+        "ahead-of-time",
+        "ai-agent",
+        "ai-coding-assistant",
+        "android",
+        "arm64",
+        "bun",
+        "cli",
+        "coding-agent",
+        "developer-tools",
+        "linux"
+      ],
+      "license": "MIT",
+      "kind": "项目",
+      "stage": "代码生成",
+      "summary": "",
+      "topic": "coding-agent",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
+    },
+    {
+      "id": 1354278583,
+      "name": "Onion-L/holt",
+      "stars": 23,
+      "language": "Rust",
+      "created": "2026-09-02",
+      "description": "A native desktop coding agent built with Rust and GPUI. ",
+      "forks": 0,
+      "topics": [
         "ai",
         "ai-agent",
-        "ai-memory",
-        "claude",
-        "cli",
-        "code-assistant",
-        "codex",
+        "ai-agents",
+        "ai-tools",
+        "anthropic",
         "coding-agent",
-        "developer-tools"
+        "gemini",
+        "gpui",
+        "harness",
+        "kimi"
       ],
-      "license": "MIT",
+      "license": "GPL-3.0",
       "kind": "项目",
       "stage": "代码生成",
       "summary": "",
       "topic": "coding-agent",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
-      "id": 1326099407,
-      "name": "LodyAI/Lody",
-      "stars": 2072,
-      "language": "TypeScript",
-      "created": "2026-08-07",
-      "description": "Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.",
-      "forks": 237,
-      "topics": [
-        "acp",
-        "agent",
-        "agent-client-protocol",
-        "agentic-workflow",
-        "claude-code",
-        "codex",
-        "coding-agent",
-        "collaboration",
-        "developer-tools",
-        "git-worktree"
-      ],
-      "license": "Apache-2.0",
-      "kind": "项目",
-      "stage": "代码生成",
-      "summary": "",
-      "topic": "coding-agent",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25"
-    },
-    {
-      "id": 1411319560,
-      "name": "wack/slcr",
-      "stars": 30,
-      "language": "Rust",
-      "created": "2026-10-09",
-      "description": "An open standard for agent-native software requirements.",
+      "id": 1338128342,
+      "name": "YanZhiwei/speckit-delivery",
+      "stars": 23,
+      "language": "JavaScript",
+      "created": "2026-08-18",
+      "description": "Guided spec-driven development (SDD) workflows and agent skills for GitHub Spec Kit: evidence-first planning, ADRs, quality gates, independent code review and bounded Ralph loops. For Codex, Claude Code and OpenCode.",
       "forks": 1,
       "topics": [
-        "acceptance-criteria",
-        "ai-agents",
-        "cli",
-        "context-engineering",
-        "developer-tools",
-        "open-standard",
-        "rust",
-        "software-requirements",
-        "spec-driven-development",
-        "specification"
-      ],
-      "license": "MIT",
-      "kind": "项目",
-      "stage": "需求与设计",
-      "summary": "",
-      "topic": "spec-driven-development",
-      "pushed": "2026-12-22",
-      "asOf": "2026-12-22"
-    },
-    {
-      "id": 1225533642,
-      "name": "DyanGalih/architecture-guard",
-      "stars": 37,
-      "language": "TypeScript",
-      "created": "2026-04-30",
-      "description": "Engineering orchestration and governance layer for AI coding agents using spec-driven workflows, architectural guardrails, independent reviews, bounded feedback loops, and configurable human oversight.",
-      "forks": 3,
-      "topics": [
-        "ai-agents",
-        "ai-assisted-development",
-        "antigravity",
-        "architecture-governance",
+        "agent-orchestration",
+        "agent-skills",
+        "agentic-workflows",
+        "ai-coding",
+        "architecture-decision-records",
         "claude-code",
-        "code-quality",
+        "code-review",
         "codex",
-        "governance",
-        "multi-agent-systems",
+        "coding-agents",
         "opencode"
       ],
       "license": "MIT",
@@ -6182,32 +6128,51 @@
       "stage": "需求与设计",
       "summary": "",
       "topic": "spec-driven-development",
-      "pushed": "2026-12-22",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26"
     },
     {
-      "id": 1108518040,
-      "name": "alfredoperez/speckit-companion",
-      "stars": 122,
-      "language": "HTML",
-      "created": "2025-12-02",
-      "description": "VS Code extension for spec-driven development — manage specs, workflows, and steering docs for AI CLI tools (Claude Code, Gemini CLI, Copilot CLI)",
-      "forks": 30,
+      "id": 1246625636,
+      "name": "open-gsd/gsd-core",
+      "stars": 12611,
+      "language": "JavaScript",
+      "created": "2026-05-22",
+      "description": "Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
+      "forks": 931,
       "topics": [
-        "ai-tools",
         "claude-code",
-        "developer-tools",
-        "spec-driven-development",
-        "typescript",
-        "vscode-extension"
+        "context-engineering",
+        "meta-prompting",
+        "spec-driven-development"
       ],
       "license": "MIT",
       "kind": "项目",
       "stage": "需求与设计",
       "summary": "",
       "topic": "spec-driven-development",
-      "pushed": "2026-12-22",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
+    },
+    {
+      "id": 1246600517,
+      "name": "open-gsd/gsd-pi",
+      "stars": 1457,
+      "language": "TypeScript",
+      "created": "2026-05-22",
+      "description": "A powerful meta-prompting, context engineering and spec-driven development system that enables agents to work for long periods of time autonomously without losing track of the big picture",
+      "forks": 129,
+      "topics": [
+        "context-engineering",
+        "meta-prompting",
+        "spec-driven-development"
+      ],
+      "license": "MIT",
+      "kind": "项目",
+      "stage": "需求与设计",
+      "summary": "",
+      "topic": "spec-driven-development",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
       "id": 1376989846,
@@ -6454,88 +6419,88 @@
       "asOf": "2026-12-25"
     },
     {
-      "id": 1314386748,
-      "name": "TanStack/charts",
-      "stars": 892,
-      "language": "TypeScript",
-      "created": "2026-07-28",
-      "description": "A tiny TypeScript visualization grammar for responsive, accessible, server-rendered charts—powered by granular D3 primitives.",
-      "forks": 60,
+      "id": 1334499503,
+      "name": "dbt-labs/dbt-charts",
+      "stars": 621,
+      "language": "Rust",
+      "created": "2026-08-14",
+      "description": "Declarative YAML around SQL for dbt-native dashboards: easy for agents to write, easy for humans to audit.",
+      "forks": 21,
       "topics": [
-        "accessible-charts",
-        "charting-library",
-        "charts",
-        "d3",
-        "data-visualization",
-        "dataviz",
-        "grammar-of-graphics",
-        "javascript",
-        "octane",
-        "react"
-      ],
-      "license": "MIT",
-      "kind": "项目",
-      "stage": "表格与报表",
-      "summary": "",
-      "topic": "data-visualization",
-      "pushed": "2026-12-22",
-      "asOf": "2026-12-22"
-    },
-    {
-      "id": 849448704,
-      "name": "xability/maidr",
-      "stars": 28,
-      "language": "TypeScript",
-      "created": "2024-08-29",
-      "description": "Multimodal Access and Interactive Data Representation - a TypeScript library that makes any SVG chart explorable by keyboard, sonification, braille, text, and AI description — and the engine behind py-maidr and r-maidr",
-      "forks": 9,
-      "topics": [
-        "a11y",
-        "accessibility",
-        "assistive-technology",
-        "braille",
-        "charts",
-        "data-science",
-        "data-visualization",
-        "dataviz",
-        "javascript",
-        "maidr"
-      ],
-      "license": "MIT",
-      "kind": "项目",
-      "stage": "表格与报表",
-      "summary": "",
-      "topic": "data-visualization",
-      "pushed": "2026-12-22",
-      "asOf": "2026-12-22"
-    },
-    {
-      "id": 211381955,
-      "name": "leeoniya/uPlot",
-      "stars": 10743,
-      "language": "JavaScript",
-      "created": "2019-09-27",
-      "description": "📈 A small, fast chart for time series, lines, areas, ohlc & bars",
-      "forks": 476,
-      "topics": [
+        "ai-agents",
         "analytics",
-        "chart",
+        "analytics-engineering",
+        "business-intelligence",
         "charts",
+        "dashboards",
+        "dashboards-as-code",
         "data-visualization",
-        "graph",
-        "graphs",
-        "lightweight",
-        "line-chart",
-        "ohlc",
-        "performance"
+        "dataviz",
+        "dbt"
+      ],
+      "license": "Apache-2.0",
+      "kind": "项目",
+      "stage": "表格与报表",
+      "summary": "",
+      "topic": "data-visualization",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
+    },
+    {
+      "id": 1233859846,
+      "name": "airoasting/slide",
+      "stars": 22,
+      "language": "JavaScript",
+      "created": "2026-05-09",
+      "description": "50 HTML slide templates and 50 charts for AI agents. Build business presentations with Claude Code, Codex, and reusable design systems.",
+      "forks": 6,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "charts",
+        "claude-code",
+        "codex",
+        "data-visualization",
+        "html-templates",
+        "presentation",
+        "slide-templates",
+        "slides"
       ],
       "license": "MIT",
       "kind": "项目",
       "stage": "表格与报表",
       "summary": "",
       "topic": "data-visualization",
-      "pushed": "2026-12-22",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
+    },
+    {
+      "id": 1216672009,
+      "name": "Zafer-Liu/Data-Analysis-Agent",
+      "stars": 2691,
+      "language": "Python",
+      "created": "2026-04-21",
+      "description": "Self-hosted AI data analyst and text-to-SQL workspace for Excel, CSV, Parquet, PDF tables, and SQL databases. Turn plain-language questions into verifiable SQL, 41 charts, statistical forecasts, and Word/Excel/PPT reports. Ollama & OpenAI-compatible LLMs. Apache-2.0.",
+      "forks": 234,
+      "topics": [
+        "agent",
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "ai-tools",
+        "analytics",
+        "business-intelligence",
+        "charts",
+        "chat-with-your-data",
+        "data-analysis"
+      ],
+      "license": "Apache-2.0",
+      "kind": "项目",
+      "stage": "表格与报表",
+      "summary": "",
+      "topic": "data-visualization",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
       "id": 1442232279,
@@ -6806,17 +6771,17 @@
       "stage": "办公与文档",
       "summary": "",
       "topic": "document-processing",
-      "pushed": "2026-12-20",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-23",
+      "asOf": "2026-12-26"
     },
     {
       "id": 1398086162,
       "name": "storytold/pdfcraft",
-      "stars": 24184,
+      "stars": 24478,
       "language": "Rust",
       "created": "2026-09-30",
       "description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
-      "forks": 8160,
+      "forks": 8212,
       "topics": [
         "document-processing",
         "documents",
@@ -6832,13 +6797,13 @@
       "stage": "办公与文档",
       "summary": "",
       "topic": "document-processing",
-      "pushed": "2026-12-22",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
       "id": 1361377862,
       "name": "complydoc/complydoc",
-      "stars": 47,
+      "stars": 52,
       "language": "Python",
       "created": "2026-09-08",
       "description": "Get document loading right. Compare loaders, trace every step and evaluate what reaches your model.",
@@ -6860,8 +6825,8 @@
       "stage": "办公与文档",
       "summary": "",
       "topic": "document-processing",
-      "pushed": "2026-12-22",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-24",
+      "asOf": "2026-12-26"
     },
     {
       "id": 473329387,
@@ -7002,32 +6967,32 @@
       "asOf": "2026-12-24"
     },
     {
-      "id": 1338128342,
-      "name": "YanZhiwei/speckit-delivery",
+      "id": 1480578221,
+      "name": "manish59/rigel",
       "stars": 23,
-      "language": "JavaScript",
-      "created": "2026-08-18",
-      "description": "Guided spec-driven development (SDD) workflows and agent skills for GitHub Spec Kit: evidence-first planning, ADRs, quality gates, independent code review and bounded Ralph loops. For Codex, Claude Code and OpenCode.",
-      "forks": 1,
+      "language": "Rust",
+      "created": "2026-12-02",
+      "description": "Fast, native, open-source end-to-end testing tool in Rust: API, database, Kafka/Redis and email in one test, with an MCP server so AI assistants can write and run tests.",
+      "forks": 0,
       "topics": [
-        "agent-orchestration",
-        "agent-skills",
-        "agentic-workflows",
-        "ai-coding",
-        "architecture-decision-records",
-        "claude-code",
-        "code-review",
-        "codex",
-        "coding-agents",
-        "opencode"
+        "ai-agents",
+        "api-client",
+        "api-testing",
+        "database-testing",
+        "developer-tools",
+        "e2e-testing",
+        "end-to-end-testing",
+        "gpui",
+        "grpc",
+        "http-client"
       ],
-      "license": "MIT",
+      "license": "Apache-2.0",
       "kind": "项目",
-      "stage": "代码审查",
+      "stage": "测试与评估",
       "summary": "",
-      "topic": "code-review",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-24"
+      "topic": "end-to-end-testing",
+      "pushed": "2026-12-23",
+      "asOf": "2026-12-26"
     },
     {
       "id": 1432407185,
@@ -7055,16 +7020,16 @@
       "summary": "",
       "topic": "end-to-end-testing",
       "pushed": "2026-12-15",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-26"
     },
     {
       "id": 1308631234,
       "name": "e2e-inc/e2e",
-      "stars": 15275,
+      "stars": 15389,
       "language": "TypeScript",
       "created": "2026-07-22",
       "description": "e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.",
-      "forks": 893,
+      "forks": 906,
       "topics": [
         "agentic-testing",
         "ai-testing",
@@ -7082,36 +7047,8 @@
       "stage": "测试与评估",
       "summary": "",
       "topic": "end-to-end-testing",
-      "pushed": "2026-12-22",
-      "asOf": "2026-12-22"
-    },
-    {
-      "id": 1190481444,
-      "name": "mobile-next/mobilewright",
-      "stars": 549,
-      "language": "TypeScript",
-      "created": "2026-03-24",
-      "description": "Playwright for mobile: one API for iOS and Android apps and devices. Test on simulators, emulators and real devices.",
-      "forks": 82,
-      "topics": [
-        "ai",
-        "ai-agents",
-        "android",
-        "app",
-        "e2e-testing",
-        "end-to-end-testing",
-        "ios",
-        "mobilewright",
-        "playwright",
-        "real-device-automation"
-      ],
-      "license": "Apache-2.0",
-      "kind": "项目",
-      "stage": "测试与评估",
-      "summary": "",
-      "topic": "end-to-end-testing",
-      "pushed": "2026-12-19",
-      "asOf": "2026-12-22"
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
     },
     {
       "id": 1334129425,
@@ -7497,6 +7434,55 @@
       "asOf": "2026-12-25"
     },
     {
+      "id": 934441434,
+      "name": "Grashjs/cmms",
+      "stars": 907,
+      "language": "TypeScript",
+      "created": "2025-02-17",
+      "description": "#1 Self hosted CMMS web & mobile application that allows you to manage enterprise maintenance for free - Computerized Maintenance Management System",
+      "forks": 273,
+      "topics": [
+        "asset-management",
+        "asset-tracking",
+        "cmms",
+        "docker",
+        "equipment-maintenance",
+        "expo",
+        "facility-management",
+        "gmao",
+        "inventory-management",
+        "java"
+      ],
+      "license": "AGPL-3.0",
+      "kind": "项目",
+      "stage": "行业应用",
+      "summary": "",
+      "topic": "facility-management",
+      "pushed": "2026-12-24",
+      "asOf": "2026-12-26"
+    },
+    {
+      "id": 1439473,
+      "name": "wyeworks/nucore-open",
+      "stars": 41,
+      "language": "Ruby",
+      "created": "2011-03-04",
+      "description": "Northwestern University Core Facility Management Software (NUCore)",
+      "forks": 29,
+      "topics": [
+        "core",
+        "facility-management",
+        "nucore"
+      ],
+      "license": "MIT",
+      "kind": "项目",
+      "stage": "行业应用",
+      "summary": "",
+      "topic": "facility-management",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26"
+    },
+    {
       "id": 1192708627,
       "name": "PerpetualSoftware/pad",
       "stars": 217,
@@ -7788,6 +7774,7 @@
     714074,
     931135,
     1186030,
+    1439473,
     1569980,
     1663468,
     1735515,
@@ -7991,6 +7978,7 @@
     862578138,
     862584018,
     921452094,
+    934441434,
     940531356,
     942771284,
     946380199,
@@ -8026,16 +8014,21 @@
     1192708627,
     1207053967,
     1211207463,
+    1216672009,
     1223939135,
     1225533642,
+    1233859846,
     1238165856,
     1241960226,
     1246290402,
+    1246600517,
+    1246625636,
     1251258620,
     1269449119,
     1271809289,
     1273370027,
     1284653133,
+    1290364502,
     1297733801,
     1297916761,
     1300740351,
@@ -8046,12 +8039,16 @@
     1326099407,
     1328657057,
     1334129425,
+    1334499503,
     1338128342,
     1353079340,
+    1354080850,
+    1354278583,
     1361377862,
     1373892668,
     1374244528,
     1376989846,
+    1382646102,
     1386312637,
     1398086162,
     1400042068,
@@ -8068,27 +8065,497 @@
     1434190323,
     1438510179,
     1442232279,
+    1454923889,
     1455312287,
     1462349786,
     1466721855,
     1468552698,
     1469799088,
     1473134157,
+    1474780916,
     1479999306,
+    1480578221,
+    1481309855,
     1483665686,
     1487823080,
     1489817960,
     1495009867,
+    1497716043,
     1497727887,
     1498518870,
     1504529408
   ],
-  "since": "2026-12-19",
+  "since": "2026-12-20",
   "recent": [
+    {
+      "id": 1474780916,
+      "name": "riffkit/riffsheet",
+      "stars": 34,
+      "language": "Python",
+      "created": "2026-11-27",
+      "description": "Video breakdown for coding agents (Claude Code, Codex): your agent analyzes a short video shot by shot on your own machine, with cut, caption, loudness and word times measured. You get a riffsheet: what happens, why it holds a viewer, what your own version has to keep.",
+      "forks": 11,
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "reels",
+        "reference-video",
+        "scene-detection",
+        "short-video",
+        "shot-breakdown",
+        "shot-detection"
+      ],
+      "license": "MIT",
+      "skills": [
+        "skills/riffsheet/SKILL.md"
+      ],
+      "kind": "Skill",
+      "stage": "代码生成",
+      "summary": "",
+      "topic": "agent-skills",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "id": 1382646102,
+      "name": "Eliot5566/paper-radar",
+      "stars": 51,
+      "language": "Python",
+      "created": "2026-09-23",
+      "description": "A daily paper radar for you and your coding agent: reads every new arXiv paper, keeps the few that match your plain-English interests, and says why. MCP server + Claude Code/Codex skills, free daily and weekly feeds.",
+      "forks": 17,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "anthropic",
+        "arxiv",
+        "biorxiv",
+        "claude",
+        "claude-skills",
+        "codex",
+        "codex-skill",
+        "github-actions"
+      ],
+      "license": "MIT",
+      "skills": [
+        "skills/paper-radar/SKILL.md",
+        "plugins/paper-radar/skills/paper-radar-today/SKILL.md",
+        "plugins/paper-radar/skills/reading-list/SKILL.md",
+        "plugins/paper-radar/skills/related-work/SKILL.md"
+      ],
+      "kind": "Skill",
+      "stage": "代码生成",
+      "summary": "",
+      "topic": "agent-skills",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "id": 1290364502,
+      "name": "attenlabs/hotato",
+      "stars": 217,
+      "language": "Python",
+      "created": "2026-07-05",
+      "description": "Test voice agents offline. hotato finds talk-overs and missed interruptions in two-channel call recordings, suggests the setting to change, pins each one as a test and proves the fix in CI. Python CLI for Vapi, Retell, LiveKit and Pipecat. No account needed.",
+      "forks": 209,
+      "topics": [
+        "agent-skills",
+        "barge-in",
+        "claude-code",
+        "evals",
+        "github-actions",
+        "latency",
+        "livekit",
+        "mcp",
+        "mcp-server",
+        "pipecat"
+      ],
+      "license": "MIT",
+      "skills": [
+        "skills/add-voice-regression-ci/SKILL.md",
+        "skills/find-voice-agent-interruptions/SKILL.md",
+        "skills/pin-and-prove-a-voice-fix/SKILL.md",
+        "skills/simulate-before-release/SKILL.md",
+        "skills/watch-production-calls/SKILL.md",
+        "plugins/hotato/skills/add-voice-regression-ci/SKILL.md",
+        "plugins/hotato/skills/find-voice-agent-interruptions/SKILL.md",
+        "plugins/hotato/skills/pin-and-prove-a-voice-fix/SKILL.md",
+        "plugins/hotato/skills/simulate-before-release/SKILL.md",
+        "plugins/hotato/skills/watch-production-calls/SKILL.md"
+      ],
+      "kind": "Skill",
+      "stage": "代码生成",
+      "summary": "",
+      "topic": "agent-skills",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "id": 1497716043,
+      "name": "HarukiExplorer/TsubuNova",
+      "stars": 442,
+      "language": "JavaScript",
+      "created": "2026-12-15",
+      "description": "An open-source 3D VFX editor that runs offline in your browser. Combine particles and shaders, export to Unreal Engine, Unity, Godot or PNG flipbooks, and use AI optionally through MCP.",
+      "forks": 43,
+      "topics": [
+        "flipbook",
+        "game-development",
+        "godot",
+        "mcp-server",
+        "model-context-protocol",
+        "particle-system",
+        "procedural-generation",
+        "shaders",
+        "unity",
+        "unreal-engine"
+      ],
+      "license": "MIT",
+      "kind": "MCP",
+      "stage": "工具与集成",
+      "summary": "",
+      "topic": "mcp-server",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "id": 1481309855,
+      "name": "svetlovtech/capsa",
+      "stars": 49,
+      "language": "Go",
+      "created": "2026-12-02",
+      "description": "Personal memory and knowledge base for AI agents — one person or a small team: OKF Markdown in one PostgreSQL database you run yourself, served over MCP. Search by meaning and by words with no LLM in the loop — the agent decides what becomes knowledge. An Obsidian vault imports as a bundle. Self-hosted: one binary, one database. Apache-2.0.",
+      "forks": 1,
+      "topics": [
+        "agent-memory",
+        "ai-agents",
+        "bm25",
+        "claude-code",
+        "embeddings",
+        "go",
+        "golang",
+        "knowledge-base",
+        "local-first",
+        "mcp"
+      ],
+      "license": "Apache-2.0",
+      "kind": "MCP",
+      "stage": "工具与集成",
+      "summary": "",
+      "topic": "mcp-server",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "id": 1354080850,
+      "name": "Spytrend/spytrend-mcp",
+      "stars": 523,
+      "language": "Python",
+      "created": "2026-09-01",
+      "description": "Official Spytrend MCP server connection metadata, documentation, examples, and AI workflows for Meta and TikTok advertising analytics.",
+      "forks": 2,
+      "topics": [
+        "ad-analytics",
+        "ad-intelligence",
+        "advertising",
+        "ai-assistant-tools",
+        "chatgpt",
+        "claude",
+        "competitive-analysis",
+        "creative-analysis",
+        "cursor",
+        "facebook-ads"
+      ],
+      "license": "MIT",
+      "kind": "MCP",
+      "stage": "工具与集成",
+      "summary": "",
+      "topic": "mcp-server",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "id": 1454923889,
+      "name": "JulianCodespoti/omp-pulse",
+      "stars": 21,
+      "language": "JavaScript",
+      "created": "2026-11-12",
+      "description": "OMP Pulse — Mobile app & PWA for the Oh My Pi (omp) AI coding agent. Drive desktop sessions from Android or iPhone, or run omp natively on Android.",
+      "forks": 3,
+      "topics": [
+        "ai-agent",
+        "ai-coding-agent",
+        "android",
+        "cli",
+        "coding-agent",
+        "developer-tools",
+        "mobile",
+        "oh-my-pi",
+        "omp",
+        "open-source"
+      ],
+      "license": "MIT",
+      "kind": "项目",
+      "stage": "代码生成",
+      "summary": "",
+      "topic": "coding-agent",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "id": 1354278583,
+      "name": "Onion-L/holt",
+      "stars": 23,
+      "language": "Rust",
+      "created": "2026-09-02",
+      "description": "A native desktop coding agent built with Rust and GPUI. ",
+      "forks": 0,
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "ai-tools",
+        "anthropic",
+        "coding-agent",
+        "gemini",
+        "gpui",
+        "harness",
+        "kimi"
+      ],
+      "license": "GPL-3.0",
+      "kind": "项目",
+      "stage": "代码生成",
+      "summary": "",
+      "topic": "coding-agent",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "id": 1246625636,
+      "name": "open-gsd/gsd-core",
+      "stars": 12611,
+      "language": "JavaScript",
+      "created": "2026-05-22",
+      "description": "Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
+      "forks": 931,
+      "topics": [
+        "claude-code",
+        "context-engineering",
+        "meta-prompting",
+        "spec-driven-development"
+      ],
+      "license": "MIT",
+      "kind": "项目",
+      "stage": "需求与设计",
+      "summary": "",
+      "topic": "spec-driven-development",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "id": 1246600517,
+      "name": "open-gsd/gsd-pi",
+      "stars": 1457,
+      "language": "TypeScript",
+      "created": "2026-05-22",
+      "description": "A powerful meta-prompting, context engineering and spec-driven development system that enables agents to work for long periods of time autonomously without losing track of the big picture",
+      "forks": 129,
+      "topics": [
+        "context-engineering",
+        "meta-prompting",
+        "spec-driven-development"
+      ],
+      "license": "MIT",
+      "kind": "项目",
+      "stage": "需求与设计",
+      "summary": "",
+      "topic": "spec-driven-development",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "id": 1334499503,
+      "name": "dbt-labs/dbt-charts",
+      "stars": 621,
+      "language": "Rust",
+      "created": "2026-08-14",
+      "description": "Declarative YAML around SQL for dbt-native dashboards: easy for agents to write, easy for humans to audit.",
+      "forks": 21,
+      "topics": [
+        "ai-agents",
+        "analytics",
+        "analytics-engineering",
+        "business-intelligence",
+        "charts",
+        "dashboards",
+        "dashboards-as-code",
+        "data-visualization",
+        "dataviz",
+        "dbt"
+      ],
+      "license": "Apache-2.0",
+      "kind": "项目",
+      "stage": "表格与报表",
+      "summary": "",
+      "topic": "data-visualization",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "id": 1233859846,
+      "name": "airoasting/slide",
+      "stars": 22,
+      "language": "JavaScript",
+      "created": "2026-05-09",
+      "description": "50 HTML slide templates and 50 charts for AI agents. Build business presentations with Claude Code, Codex, and reusable design systems.",
+      "forks": 6,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "charts",
+        "claude-code",
+        "codex",
+        "data-visualization",
+        "html-templates",
+        "presentation",
+        "slide-templates",
+        "slides"
+      ],
+      "license": "MIT",
+      "kind": "项目",
+      "stage": "表格与报表",
+      "summary": "",
+      "topic": "data-visualization",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "id": 1216672009,
+      "name": "Zafer-Liu/Data-Analysis-Agent",
+      "stars": 2691,
+      "language": "Python",
+      "created": "2026-04-21",
+      "description": "Self-hosted AI data analyst and text-to-SQL workspace for Excel, CSV, Parquet, PDF tables, and SQL databases. Turn plain-language questions into verifiable SQL, 41 charts, statistical forecasts, and Word/Excel/PPT reports. Ollama & OpenAI-compatible LLMs. Apache-2.0.",
+      "forks": 234,
+      "topics": [
+        "agent",
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "ai-tools",
+        "analytics",
+        "business-intelligence",
+        "charts",
+        "chat-with-your-data",
+        "data-analysis"
+      ],
+      "license": "Apache-2.0",
+      "kind": "项目",
+      "stage": "表格与报表",
+      "summary": "",
+      "topic": "data-visualization",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "id": 1480578221,
+      "name": "manish59/rigel",
+      "stars": 23,
+      "language": "Rust",
+      "created": "2026-12-02",
+      "description": "Fast, native, open-source end-to-end testing tool in Rust: API, database, Kafka/Redis and email in one test, with an MCP server so AI assistants can write and run tests.",
+      "forks": 0,
+      "topics": [
+        "ai-agents",
+        "api-client",
+        "api-testing",
+        "database-testing",
+        "developer-tools",
+        "e2e-testing",
+        "end-to-end-testing",
+        "gpui",
+        "grpc",
+        "http-client"
+      ],
+      "license": "Apache-2.0",
+      "kind": "项目",
+      "stage": "测试与评估",
+      "summary": "",
+      "topic": "end-to-end-testing",
+      "pushed": "2026-12-23",
+      "asOf": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "id": 934441434,
+      "name": "Grashjs/cmms",
+      "stars": 907,
+      "language": "TypeScript",
+      "created": "2025-02-17",
+      "description": "#1 Self hosted CMMS web & mobile application that allows you to manage enterprise maintenance for free - Computerized Maintenance Management System",
+      "forks": 273,
+      "topics": [
+        "asset-management",
+        "asset-tracking",
+        "cmms",
+        "docker",
+        "equipment-maintenance",
+        "expo",
+        "facility-management",
+        "gmao",
+        "inventory-management",
+        "java"
+      ],
+      "license": "AGPL-3.0",
+      "kind": "项目",
+      "stage": "行业应用",
+      "summary": "",
+      "topic": "facility-management",
+      "pushed": "2026-12-24",
+      "asOf": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "id": 1439473,
+      "name": "wyeworks/nucore-open",
+      "stars": 41,
+      "language": "Ruby",
+      "created": "2011-03-04",
+      "description": "Northwestern University Core Facility Management Software (NUCore)",
+      "forks": 29,
+      "topics": [
+        "core",
+        "facility-management",
+        "nucore"
+      ],
+      "license": "MIT",
+      "kind": "项目",
+      "stage": "行业应用",
+      "summary": "",
+      "topic": "facility-management",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26",
+      "added": "2026-12-26"
+    },
     {
       "id": 1489817960,
       "name": "imagine-art/imagine-js",
-      "stars": 32,
+      "stars": 35,
       "language": "TypeScript",
       "created": "2026-12-09",
       "description": "Official TypeScript SDK for the ImagineArt API: image, video, uploads and workflow apps. Zero dependencies.",
@@ -8111,7 +8578,7 @@
       "summary": "",
       "topic": "ai-sdk",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-25"
     },
     {
@@ -8518,7 +8985,7 @@
       "summary": "",
       "topic": "ai-sdk",
       "pushed": "2026-12-23",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-24"
     },
     {
@@ -9030,11 +9497,11 @@
       ],
       "license": "MIT",
       "kind": "项目",
-      "stage": "代码审查",
+      "stage": "需求与设计",
       "summary": "",
-      "topic": "code-review",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-24",
+      "topic": "spec-driven-development",
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-24"
     },
     {
@@ -9942,11 +10409,11 @@
     {
       "id": 1864233,
       "name": "frappe/erpnext",
-      "stars": 42460,
+      "stars": 42495,
       "language": "Python",
       "created": "2011-06-08",
       "description": "Free and Open Source Enterprise Resource Planning (ERP)",
-      "forks": 13914,
+      "forks": 13921,
       "topics": [
         "accounting",
         "asset-management",
@@ -9965,17 +10432,17 @@
       "summary": "从 ERP 入手，研究物料、生产工单和出入库单之间的数据关系。",
       "topic": "",
       "pushed": "2026-12-25",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 19745004,
       "name": "odoo/odoo",
-      "stars": 56670,
+      "stars": 56681,
       "language": "Python",
       "created": "2014-05-13",
       "description": "Odoo. Open Source Apps To Grow Your Business.",
-      "forks": 34626,
+      "forks": 34624,
       "topics": [
         "apps",
         "business",
@@ -9990,18 +10457,18 @@
       "stage": "行业应用",
       "summary": "以模块化业务应用为样本，比较销售、采购、库存及生产单据如何衔接。",
       "topic": "",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 85894461,
       "name": "inventree/InvenTree",
-      "stars": 8256,
+      "stars": 8260,
       "language": "Python",
       "created": "2017-03-23",
       "description": "Open Source Inventory Management System",
-      "forks": 1719,
+      "forks": 1720,
       "topics": [
         "django",
         "hacktoberfest",
@@ -10012,14 +10479,14 @@
       "stage": "行业应用",
       "summary": "从零部件、物料清单和库存流水研究批次与装配追踪。",
       "topic": "",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 12776324,
       "name": "frePPLe/frepple",
-      "stars": 802,
+      "stars": 804,
       "language": "JavaScript",
       "created": "2013-09-12",
       "description": "frePPLe - open source supply chain planning",
@@ -10030,18 +10497,18 @@
       "stage": "行业应用",
       "summary": "研究供应链排程中如何表达产能、交期和物料约束。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25",
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 75277003,
       "name": "thingsboard/thingsboard",
-      "stars": 22828,
+      "stars": 22831,
       "language": "Java",
       "created": "2016-12-01",
       "description": "All-in-one IoT Platform - Device management, data collection, processing and visualization.",
-      "forks": 6595,
+      "forks": 6594,
       "topics": [
         "big-data",
         "cloud",
@@ -10060,17 +10527,17 @@
       "summary": "参考物联网设备台账、遥测数据和告警面板的组织方式。",
       "topic": "",
       "pushed": "2026-12-23",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 234739976,
       "name": "medusajs/medusa",
-      "stars": 37884,
+      "stars": 37897,
       "language": "TypeScript",
       "created": "2020-01-18",
       "description": "The world's most flexible commerce platform for agents and developers",
-      "forks": 5676,
+      "forks": 5680,
       "topics": [
         "ai-coding",
         "ai-tools",
@@ -10089,13 +10556,13 @@
       "summary": "参考模块化电商后端如何拆分商品、购物车、订单和履约。",
       "topic": "",
       "pushed": "2026-12-25",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 8162715,
       "name": "saleor/saleor",
-      "stars": 23678,
+      "stars": 23680,
       "language": "Python",
       "created": "2013-02-12",
       "description": "Saleor Core: the high performance, composable, headless commerce API.",
@@ -10118,7 +10585,7 @@
       "summary": "从 GraphQL 接口研究多渠道商品、订单和库存管理。",
       "topic": "",
       "pushed": "2026-12-22",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -10128,7 +10595,7 @@
       "language": "PHP",
       "created": "2013-11-26",
       "description": "Open Source Point of Sale is a web based point of sale application written in PHP using CodeIgniter framework. It uses MySQL as the data back end and has a Bootstrap 3 based user interface. If you like this project, please give it a star! Doing so helps maintain Popular OSS status for the project.",
-      "forks": 2693,
+      "forks": 2692,
       "topics": [
         "codeigniter4",
         "inventory-management",
@@ -10142,7 +10609,7 @@
       "summary": "参考门店收银、商品库存和销售报表的联动。",
       "topic": "",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -10168,13 +10635,13 @@
       "summary": "研究仓库收发货、库位调拨和库存记录。",
       "topic": "",
       "pushed": "2026-12-23",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 540371158,
       "name": "fleetbase/fleetbase",
-      "stars": 5186,
+      "stars": 5185,
       "language": "JavaScript",
       "created": "2022-09-23",
       "description": "Modular logistics and supply chain operating system (LSOS)",
@@ -10197,17 +10664,17 @@
       "summary": "参考物流订单、司机派单和运单状态的组织方式。",
       "topic": "",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 4038949,
       "name": "traccar/traccar",
-      "stars": 8408,
+      "stars": 8430,
       "language": "Java",
       "created": "2012-04-16",
       "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
-      "forks": 3575,
+      "forks": 3577,
       "topics": [
         "docker",
         "fleet-management",
@@ -10225,8 +10692,8 @@
       "stage": "行业应用",
       "summary": "研究车辆定位、轨迹回放和位置事件如何接入调度系统。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -10251,17 +10718,17 @@
       "summary": "参考学校管理系统的学生档案、课程、排课和考勤。",
       "topic": "",
       "pushed": "2026-12-22",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 439861,
       "name": "moodle/moodle",
-      "stars": 7740,
+      "stars": 7741,
       "language": "PHP",
       "created": "2009-12-16",
       "description": "Moodle - the world's open source learning platform",
-      "forks": 7740,
+      "forks": 7739,
       "topics": [],
       "license": "GPL-3.0",
       "kind": "项目",
@@ -10269,7 +10736,7 @@
       "summary": "研究课程、学习活动、作业和成绩的组织方式。",
       "topic": "",
       "pushed": "2026-12-15",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -10287,7 +10754,7 @@
       "summary": "从学校管理平台研究学生、班级、课表和教师权限。",
       "topic": "",
       "pushed": "2026-12-09",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -10297,7 +10764,7 @@
       "language": "Java",
       "created": "2012-07-26",
       "description": "OpenMRS API and web application code",
-      "forks": 4568,
+      "forks": 4569,
       "topics": [
         "ehr",
         "emr",
@@ -10315,17 +10782,17 @@
       "summary": "参考医疗信息系统的人员档案、服务地点和访问记录设计。",
       "topic": "",
       "pushed": "2026-12-22",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 679584,
       "name": "openemr/openemr",
-      "stars": 5723,
+      "stars": 5725,
       "language": "PHP",
       "created": "2010-05-21",
       "description": "The most popular open source electronic health records and medical practice management solution.",
-      "forks": 3196,
+      "forks": 3198,
       "topics": [
         "ehr",
         "emr",
@@ -10344,7 +10811,7 @@
       "summary": "研究诊所的日程安排、预约登记和工作人员权限。",
       "topic": "",
       "pushed": "2026-12-25",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -10373,17 +10840,17 @@
       "summary": "参考医疗机构的服务单据、预约与后台管理流程。",
       "topic": "",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 6899875,
       "name": "opf/openproject",
-      "stars": 18567,
+      "stars": 18591,
       "language": "Ruby",
       "created": "2012-11-28",
       "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
-      "forks": 4007,
+      "forks": 4011,
       "topics": [
         "agile-development",
         "angular",
@@ -10401,14 +10868,14 @@
       "stage": "行业应用",
       "summary": "研究项目分解、里程碑、依赖关系和任务协作。",
       "topic": "",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 419635982,
       "name": "frappe/helpdesk",
-      "stars": 3563,
+      "stars": 3564,
       "language": "Vue",
       "created": "2021-10-21",
       "description": "Modern, Streamlined, Free and Open Source Customer Service Software",
@@ -10431,17 +10898,17 @@
       "summary": "参考服务工单的受理、分派、回复和关闭流程。",
       "topic": "",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 39182755,
       "name": "glpi-project/glpi",
-      "stars": 6779,
+      "stars": 6781,
       "language": "PHP",
       "created": "2015-07-16",
       "description": "GLPI is a Free Asset and IT Management Software package, Data center management, ITIL Service Desk, licenses tracking and software auditing.",
-      "forks": 1932,
+      "forks": 1934,
       "topics": [
         "asset-manager",
         "assets-management",
@@ -10460,17 +10927,17 @@
       "summary": "从 IT 服务管理研究设备、工单与维护历史的关联。",
       "topic": "",
       "pushed": "2026-12-23",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 14346979,
       "name": "grokability/snipe-it",
-      "stars": 15426,
+      "stars": 15430,
       "language": "PHP",
       "created": "2013-11-12",
       "description": "A free open source IT asset/license management system",
-      "forks": 4143,
+      "forks": 4144,
       "topics": [
         "asset-management",
         "asset-manager",
@@ -10483,18 +10950,18 @@
       "stage": "行业应用",
       "summary": "研究资产标签、领用、归还和责任人变更。",
       "topic": "",
-      "pushed": "2026-12-21",
-      "asOf": "2026-12-25",
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 668199241,
       "name": "frappe/crm",
-      "stars": 4181,
+      "stars": 4185,
       "language": "JavaScript",
       "created": "2023-07-19",
       "description": "Fully featured, open source CRM",
-      "forks": 1703,
+      "forks": 1702,
       "topics": [
         "agent-first",
         "agentic-crm",
@@ -10512,18 +10979,18 @@
       "stage": "行业应用",
       "summary": "参考销售团队的线索、客户、商机和跟进记录。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25",
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 572984571,
       "name": "twentyhq/twenty",
-      "stars": 62693,
+      "stars": 62725,
       "language": "TypeScript",
       "created": "2022-12-01",
       "description": "The open alternative to Salesforce, designed for AI.",
-      "forks": 10575,
+      "forks": 10570,
       "topics": [
         "crm",
         "crm-system",
@@ -10541,18 +11008,18 @@
       "stage": "行业应用",
       "summary": "研究如何用可配置的对象、字段和视图搭建客户管理系统。",
       "topic": "",
-      "pushed": "2026-12-25",
-      "asOf": "2026-12-25",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 202291859,
       "name": "chatwoot/chatwoot",
-      "stars": 41911,
+      "stars": 41939,
       "language": "Ruby",
       "created": "2019-08-14",
       "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
-      "forks": 10239,
+      "forks": 10247,
       "topics": [
         "actioncable",
         "chat-widget",
@@ -10570,14 +11037,14 @@
       "stage": "行业应用",
       "summary": "研究来自多个渠道的客户会话如何统一分配和协作处理。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25",
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 464415161,
       "name": "getlago/lago",
-      "stars": 11026,
+      "stars": 11032,
       "language": "Go",
       "created": "2022-02-28",
       "description": "Billing and monetization for AI and software companies. Real-time metering, pricing, billing and invoicing on Lago Cloud, for human and AI agent customers.",
@@ -10600,13 +11067,13 @@
       "summary": "研究用量事件、计费规则和账单的关联。",
       "topic": "",
       "pushed": "2026-12-25",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 6325420,
       "name": "killbill/killbill",
-      "stars": 5916,
+      "stars": 5917,
       "language": "Java",
       "created": "2012-10-21",
       "description": "Open-Source Subscription Billing & Payments Platform",
@@ -10622,14 +11089,14 @@
       "stage": "行业应用",
       "summary": "参考订阅生命周期、出账和支付事件的分层设计。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25",
+      "pushed": "2026-12-26",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 45409645,
       "name": "Qloapps/QloApps",
-      "stars": 14701,
+      "stars": 14705,
       "language": "PHP",
       "created": "2015-11-02",
       "description": "QloApps is a Free and Open-source hotel management and reservation system to take a hotel business online. QloApps offers a Property Management System (PMS), a Booking Engine, and an attractive Hotel Website. Elevate hotel operations with QloApps to streamline processes and provide an enhanced experience for both hoteliers and guests.",
@@ -10652,17 +11119,17 @@
       "summary": "参考酒店房型、可订日期和预订记录的管理方式。",
       "topic": "",
       "pushed": "2026-12-15",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 16455664,
       "name": "tastyigniter/TastyIgniter",
-      "stars": 3959,
+      "stars": 3975,
       "language": "PHP",
       "created": "2014-02-02",
       "description": ":fire: Powerful, yet easy to use, open-source online ordering, table reservation and management system for restaurants",
-      "forks": 1215,
+      "forks": 1217,
       "topics": [
         "food-ordering",
         "food-ordering-system",
@@ -10681,13 +11148,13 @@
       "summary": "研究在线点餐、餐桌预订和门店订单管理。",
       "topic": "",
       "pushed": "2026-12-23",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 16508135,
       "name": "farmOS/farmOS",
-      "stars": 1408,
+      "stars": 1410,
       "language": "PHP",
       "created": "2014-02-04",
       "description": "farmOS: A web-based farm record keeping application.",
@@ -10709,13 +11176,13 @@
       "summary": "研究农场如何按地块、资产和作业记录组织生产数据。",
       "topic": "",
       "pushed": "2026-12-19",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 501292795,
       "name": "frappe/hrms",
-      "stars": 9334,
+      "stars": 9335,
       "language": "Python",
       "created": "2022-06-08",
       "description": "Open Source HR and Payroll Software",
@@ -10738,7 +11205,7 @@
       "summary": "从人事系统研究员工档案、假勤、费用和审批单据。",
       "topic": "",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -10767,17 +11234,17 @@
       "summary": "参考组织架构、人员信息与休假管理。",
       "topic": "",
       "pushed": "2026-12-15",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 71485542,
       "name": "kimai/kimai",
-      "stars": 5230,
+      "stars": 5232,
       "language": "PHP",
       "created": "2016-10-20",
       "description": "Kimai is the #1 open-source time-tracking application. From freelancers to companies and organisations - everyone can manage timesheets, generate reports, create invoices and so much more... Web-based multi-user application, available as On-Premise or SaaS version: https://www.kimai.org",
-      "forks": 909,
+      "forks": 911,
       "topics": [
         "doctrine",
         "invoice",
@@ -10795,18 +11262,18 @@
       "stage": "行业应用",
       "summary": "研究按客户、项目和活动记录工时并形成汇总。",
       "topic": "",
-      "pushed": "2026-12-24",
-      "asOf": "2026-12-25",
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 3898922,
       "name": "zammad/zammad",
-      "stars": 6228,
+      "stars": 6231,
       "language": "Ruby",
       "created": "2012-04-02",
       "description": "Zammad is a web based open source helpdesk/customer support system.",
-      "forks": 1140,
+      "forks": 1139,
       "topics": [
         "coffeescript",
         "customer-care",
@@ -10825,13 +11292,13 @@
       "summary": "研究工单队列、处理时限、转派和历史对话。",
       "topic": "",
       "pushed": "2026-12-23",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
       "id": 17659600,
       "name": "projectsend/projectsend",
-      "stars": 2091,
+      "stars": 2092,
       "language": "PHP",
       "created": "2014-03-12",
       "description": "Share files with your clients, from your own server. Free, open source (GPLv2), self-hosted — or use ProjectSend Cloud, the official hosted version run by the same team.",
@@ -10854,7 +11321,7 @@
       "summary": "参考面向客户的文件分发、分组和下载权限设计。",
       "topic": "",
       "pushed": "2026-12-24",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -11077,7 +11544,7 @@
     {
       "id": 381979,
       "name": "fullcalendar/fullcalendar",
-      "stars": 20853,
+      "stars": 20857,
       "language": "TypeScript",
       "created": "2009-11-22",
       "description": "Full-sized drag & drop event calendar in JavaScript",
@@ -11093,7 +11560,7 @@
       "summary": "排班日历与预约。需要月、周、日视图切换时从标准插件开始，资源排程插件另查授权。",
       "topic": "",
       "pushed": "2026-12-17",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -11170,11 +11637,11 @@
     {
       "id": 316086701,
       "name": "clauderic/dnd-kit",
-      "stars": 17960,
+      "stars": 18097,
       "language": "TypeScript",
       "created": "2020-11-26",
       "description": "The modern toolkit for building drag and drop interfaces",
-      "forks": 973,
+      "forks": 983,
       "topics": [
         "drag",
         "drag-and-drop",
@@ -11189,7 +11656,7 @@
       "summary": "拖拽看板与任务排序。需要自定义拖拽手柄、键盘行为和碰撞规则时选用。",
       "topic": "",
       "pushed": "2026-12-21",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -11282,19 +11749,19 @@
     {
       "id": 621008232,
       "name": "gorules/zen",
-      "stars": 2217,
+      "stars": 2229,
       "language": "Rust",
       "created": "2023-03-29",
       "description": "Open-source Business Rules Engine for your Rust, NodeJS, Python, Go, Java, C#, Kotlin (JVM), Kotlin (Android) and Swift (iOS) applications.",
-      "forks": 247,
+      "forks": 246,
       "topics": [],
       "license": "MIT",
       "kind": "项目",
       "stage": "行业组件",
       "summary": "业务规则与条件判断。以决策表或决策图组织多条件业务判断。",
       "topic": "",
-      "pushed": "2026-12-22",
-      "asOf": "2026-12-22",
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -11379,7 +11846,7 @@
     {
       "id": 24349832,
       "name": "jquense/yup",
-      "stars": 23648,
+      "stars": 23646,
       "language": "TypeScript",
       "created": "2014-09-22",
       "description": "Dead simple Object schema validation",
@@ -11391,7 +11858,7 @@
       "summary": "数据校验与类型约束。需要条件校验和字段转换时以对象模式组织规则。",
       "topic": "",
       "pushed": "2026-12-22",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -11484,7 +11951,7 @@
     {
       "id": 307905007,
       "name": "glideapps/glide-data-grid",
-      "stars": 5467,
+      "stars": 5469,
       "language": "TypeScript",
       "created": "2020-10-28",
       "description": "🚀 Glide Data Grid is a no compromise, outrageously fast react data grid with rich rendering, first class accessibility, and full TypeScript support.",
@@ -11506,7 +11973,7 @@
       "summary": "在线电子表格。偏重大量单元格滚动、选区和自定义编辑时评估画布网格。",
       "topic": "",
       "pushed": "2026-12-19",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -11622,7 +12089,7 @@
       "summary": "高级筛选与查询构建。复杂条件树需要不同界面组件或多种导出格式时评估。",
       "topic": "",
       "pushed": "2026-12-16",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -11691,19 +12158,19 @@
     {
       "id": 1663468,
       "name": "mozilla/pdf.js",
-      "stars": 54313,
+      "stars": 54325,
       "language": "JavaScript",
       "created": "2011-04-26",
       "description": "PDF Reader in JavaScript",
-      "forks": 10785,
+      "forks": 10798,
       "topics": [],
       "license": "Apache-2.0",
       "kind": "项目",
       "stage": "行业组件",
       "summary": "PDF 预览与提取。自定义页面渲染、文本层和多页查看器。",
       "topic": "",
-      "pushed": "2026-12-21",
-      "asOf": "2026-12-22",
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -11792,7 +12259,7 @@
       "language": "TypeScript",
       "created": "2016-12-12",
       "description": "Template-based docx report creation",
-      "forks": 180,
+      "forks": 182,
       "topics": [
         "docx",
         "docx-file",
@@ -11807,7 +12274,7 @@
       "summary": "Word 合同与公文生成。沿用业务人员维护的 DOCX 模板填充变量和循环。",
       "topic": "",
       "pushed": "2026-11-24",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -11881,11 +12348,11 @@
     {
       "id": 126493684,
       "name": "gotenberg/gotenberg",
-      "stars": 13835,
+      "stars": 13849,
       "language": "Go",
       "created": "2018-03-23",
       "description": "A developer-friendly API for converting many document formats into PDF files, and more!",
-      "forks": 927,
+      "forks": 930,
       "topics": [
         "api",
         "chrome",
@@ -11903,8 +12370,8 @@
       "stage": "行业组件",
       "summary": "Office 在线预览与转档。通过独立 HTTP 服务批量转换 Office 文档与网页为 PDF。",
       "topic": "",
-      "pushed": "2026-12-18",
-      "asOf": "2026-12-22",
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -11998,7 +12465,7 @@
       "summary": "手写签名采集。在 Vue 单据中嵌入签名画布，处理清空和导出。",
       "topic": "",
       "pushed": "2026-11-30",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -12091,11 +12558,11 @@
     {
       "id": 32363483,
       "name": "python-escpos/python-escpos",
-      "stars": 1332,
+      "stars": 1333,
       "language": "Python",
       "created": "2015-03-17",
       "description": "Python library to manipulate ESC/POS printers",
-      "forks": 319,
+      "forks": 322,
       "topics": [
         "escpos",
         "hacktoberfest",
@@ -12110,8 +12577,8 @@
       "stage": "行业组件",
       "summary": "小票与热敏打印。用本地 Python 服务驱动支持 ESC/POS 的打印机。",
       "topic": "",
-      "pushed": "2026-12-21",
-      "asOf": "2026-12-22",
+      "pushed": "2026-12-24",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -12177,11 +12644,11 @@
     {
       "id": 56284158,
       "name": "nayuki/QR-Code-generator",
-      "stars": 6874,
+      "stars": 6878,
       "language": "Java",
       "created": "2016-04-15",
       "description": "High-quality QR Code generator library in Java, TypeScript/JavaScript, Python, Rust, C++, C.",
-      "forks": 1297,
+      "forks": 1299,
       "topics": [
         "c",
         "c-plus-plus",
@@ -12200,7 +12667,7 @@
       "summary": "二维码生成。需要多语言实现或控制二维码参数时评估。",
       "topic": "",
       "pushed": "2026-11-19",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -12268,11 +12735,11 @@
     {
       "id": 262296122,
       "name": "PaddlePaddle/PaddleOCR",
-      "stars": 94815,
+      "stars": 94999,
       "language": "Python",
       "created": "2020-05-08",
       "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
-      "forks": 11851,
+      "forks": 11850,
       "topics": [
         "ai4science",
         "chineseocr",
@@ -12291,7 +12758,7 @@
       "summary": "OCR 文字与票据识别。调研中文文档检测、文字识别和版面分析流水线。",
       "topic": "",
       "pushed": "2026-12-03",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -12371,11 +12838,11 @@
     {
       "id": 137795245,
       "name": "ValentinH/react-easy-crop",
-      "stars": 2795,
+      "stars": 2799,
       "language": "TypeScript",
       "created": "2018-06-18",
       "description": "A React component to crop images/videos with easy interactions",
-      "forks": 182,
+      "forks": 184,
       "topics": [
         "crop",
         "crop-image",
@@ -12388,8 +12855,8 @@
       "stage": "行业组件",
       "summary": "现场拍照与裁切。在 React 移动界面处理触控缩放和裁切区域。",
       "topic": "",
-      "pushed": "2026-12-17",
-      "asOf": "2026-12-22",
+      "pushed": "2026-12-23",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -12466,11 +12933,11 @@
     {
       "id": 319779344,
       "name": "maplibre/maplibre-gl-js",
-      "stars": 12386,
+      "stars": 12414,
       "language": "TypeScript",
       "created": "2020-12-08",
       "description": "MapLibre GL JS - Interactive vector tile maps in the browser",
-      "forks": 1436,
+      "forks": 1449,
       "topics": [
         "hacktoberfest",
         "maplibre",
@@ -12485,8 +12952,8 @@
       "stage": "行业组件",
       "summary": "地图展示与地址标注。需要矢量瓦片和动态样式时渲染分层地图。",
       "topic": "",
-      "pushed": "2026-12-22",
-      "asOf": "2026-12-22",
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -12571,7 +13038,7 @@
     {
       "id": 2436255,
       "name": "Project-OSRM/osrm-backend",
-      "stars": 8316,
+      "stars": 8323,
       "language": "C++",
       "created": "2011-09-22",
       "description": "Open Source Routing Machine - C++ backend",
@@ -12593,8 +13060,8 @@
       "stage": "行业组件",
       "summary": "路径规划与配送里程。以道路网络计算行车路径与多点距离矩阵。",
       "topic": "",
-      "pushed": "2026-12-21",
-      "asOf": "2026-12-22",
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -12695,7 +13162,7 @@
       "summary": "建筑 BIM 与 IFC 查看。按组件组织 BIM 查看、选取和模型交互。",
       "topic": "",
       "pushed": "2026-12-21",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -12784,11 +13251,11 @@
     {
       "id": 26417283,
       "name": "gridstack/gridstack.js",
-      "stars": 9274,
+      "stars": 9281,
       "language": "TypeScript",
       "created": "2014-11-10",
       "description": "Build interactive dashboards in minutes.",
-      "forks": 1419,
+      "forks": 1420,
       "topics": [
         "angular",
         "dashboard",
@@ -12805,8 +13272,8 @@
       "stage": "行业组件",
       "summary": "拖拽仪表盘布局。框架无关的网格面板，支持拖放和调整大小。",
       "topic": "",
-      "pushed": "2026-12-21",
-      "asOf": "2026-12-22",
+      "pushed": "2026-12-24",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -12895,11 +13362,11 @@
     {
       "id": 368257515,
       "name": "duckdb/duckdb-wasm",
-      "stars": 2185,
+      "stars": 2187,
       "language": "TypeScript",
       "created": "2021-05-17",
       "description": "WebAssembly version of DuckDB",
-      "forks": 255,
+      "forks": 256,
       "topics": [
         "analytics",
         "browser",
@@ -12917,7 +13384,7 @@
       "summary": "本地分析与透视汇总。在浏览器中以 SQL 查询本地表格文件。",
       "topic": "",
       "pushed": "2026-12-14",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -13003,11 +13470,11 @@
     {
       "id": 24841635,
       "name": "date-fns/date-fns",
-      "stars": 36670,
+      "stars": 36672,
       "language": "TypeScript",
       "created": "2014-10-06",
       "description": "⏳ Modern JavaScript date utility library ⌛️",
-      "forks": 2196,
+      "forks": 2213,
       "topics": [
         "date",
         "date-fns",
@@ -13024,7 +13491,7 @@
       "summary": "日期区间与时区。按需组合日期差、区间判断与本地化格式化函数。",
       "topic": "",
       "pushed": "2026-10-26",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -13111,11 +13578,11 @@
     {
       "id": 47039255,
       "name": "codex-team/editor.js",
-      "stars": 32027,
+      "stars": 32029,
       "language": "TypeScript",
       "created": "2015-11-28",
       "description": "A block-style editor with clean JSON output",
-      "forks": 2262,
+      "forks": 2264,
       "topics": [
         "codex-editor",
         "editor",
@@ -13131,8 +13598,8 @@
       "stage": "行业组件",
       "summary": "富文本与知识库编辑。按内容块保存知识库文章和图文说明。",
       "topic": "",
-      "pushed": "2026-12-15",
-      "asOf": "2026-12-22",
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -13214,11 +13681,11 @@
     {
       "id": 106279637,
       "name": "pqina/filepond",
-      "stars": 16402,
+      "stars": 16405,
       "language": "TypeScript",
       "created": "2017-10-09",
       "description": "🌊 A flexible and fun JavaScript file upload library",
-      "forks": 851,
+      "forks": 850,
       "topics": [
         "drag-and-drop",
         "file-upload",
@@ -13233,8 +13700,8 @@
       "stage": "行业组件",
       "summary": "附件上传与预览。在现有表单中加入拖放、预览和文件校验。",
       "topic": "",
-      "pushed": "2026-12-10",
-      "asOf": "2026-12-22",
+      "pushed": "2026-12-22",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -13312,11 +13779,11 @@
     {
       "id": 3305384,
       "name": "LimeSurvey/LimeSurvey",
-      "stars": 3823,
+      "stars": 3831,
       "language": "JavaScript",
       "created": "2012-01-30",
       "description": "🔥 LimeSurvey – A powerful, open-source survey platform. A free alternative to SurveyMonkey, Typeform, Qualtrics, and Google Forms, making it simple to create online surveys and forms with unmatched flexibility. Download at https://community.limesurvey.org",
-      "forks": 1130,
+      "forks": 1129,
       "topics": [
         "html5",
         "javascript",
@@ -13334,8 +13801,8 @@
       "stage": "行业组件",
       "summary": "调查问卷与测验。需要独立问卷管理、发布和答卷收集平台时评估。",
       "topic": "",
-      "pushed": "2026-12-21",
-      "asOf": "2026-12-22",
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -13424,11 +13891,11 @@
     {
       "id": 79317191,
       "name": "typesense/typesense",
-      "stars": 27277,
+      "stars": 27295,
       "language": "C++",
       "created": "2017-01-18",
       "description": "Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch ⚡ 🔍 ✨ Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences",
-      "forks": 1061,
+      "forks": 1063,
       "topics": [
         "algolia",
         "datastore",
@@ -13447,7 +13914,7 @@
       "summary": "全文检索与分面过滤。需明确字段类型、排序权重与分面统计时调研。",
       "topic": "",
       "pushed": "2026-12-14",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -13534,11 +14001,11 @@
     {
       "id": 400215964,
       "name": "novuhq/novu",
-      "stars": 40528,
+      "stars": 40542,
       "language": "TypeScript",
       "created": "2021-08-26",
       "description": "The open-source communication infrastructure for agents and products",
-      "forks": 4605,
+      "forks": 4607,
       "topics": [
         "agents",
         "communication",
@@ -13556,8 +14023,8 @@
       "stage": "行业组件",
       "summary": "通知中心与多渠道提醒。需要通知工作流、收件箱和多渠道模板时评估社区功能。",
       "topic": "",
-      "pushed": "2026-12-22",
-      "asOf": "2026-12-22",
+      "pushed": "2026-12-24",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -13644,11 +14111,11 @@
     {
       "id": 1569980,
       "name": "mqttjs/MQTT.js",
-      "stars": 9137,
+      "stars": 9135,
       "language": "TypeScript",
       "created": "2011-04-05",
       "description": "The MQTT client for Node.js and the browser",
-      "forks": 1463,
+      "forks": 1474,
       "topics": [
         "hacktoberfest",
         "javascript",
@@ -13661,8 +14128,8 @@
       "stage": "行业组件",
       "summary": "MQTT 设备消息。在 JavaScript 客户端订阅设备状态和告警主题。",
       "topic": "",
-      "pushed": "2026-12-15",
-      "asOf": "2026-12-22",
+      "pushed": "2026-12-23",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -13754,11 +14221,11 @@
     {
       "id": 2913579,
       "name": "pymodbus-dev/pymodbus",
-      "stars": 2825,
+      "stars": 2827,
       "language": "Python",
       "created": "2011-12-05",
       "description": "A full modbus protocol written in python",
-      "forks": 1099,
+      "forks": 1112,
       "topics": [
         "modbus",
         "modbus-library",
@@ -13775,8 +14242,8 @@
       "stage": "行业组件",
       "summary": "Modbus 仪表读取。用 Python 实现仪表数据读取和模拟环境联调。",
       "topic": "",
-      "pushed": "2026-12-21",
-      "asOf": "2026-12-22",
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -13861,11 +14328,11 @@
     {
       "id": 44164233,
       "name": "OHIF/Viewers",
-      "stars": 4456,
+      "stars": 4463,
       "language": "TypeScript",
       "created": "2015-10-13",
       "description": "OHIF zero-footprint DICOM viewer and oncology specific Lesion Tracker, plus shared extension packages",
-      "forks": 4405,
+      "forks": 4413,
       "topics": [
         "cancer-imaging-research",
         "dicom",
@@ -13883,8 +14350,8 @@
       "stage": "行业组件",
       "summary": "医疗影像浏览 DICOM。需要完整影像浏览工作区时研究现有查看器架构。",
       "topic": "",
-      "pushed": "2026-12-22",
-      "asOf": "2026-12-22",
+      "pushed": "2026-12-25",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -13972,11 +14439,11 @@
     {
       "id": 53330030,
       "name": "quartz-scheduler/quartz",
-      "stars": 6760,
+      "stars": 6759,
       "language": "Java",
       "created": "2016-03-07",
       "description": "Code for Quartz Scheduler",
-      "forks": 1976,
+      "forks": 1975,
       "topics": [],
       "license": "Apache-2.0",
       "kind": "项目",
@@ -13984,7 +14451,7 @@
       "summary": "定时调度与周期任务。需要持久化调度与复杂触发规则时调研。",
       "topic": "",
       "pushed": "2026-12-14",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -14066,11 +14533,11 @@
     {
       "id": 12618379,
       "name": "node-red/node-red",
-      "stars": 24008,
+      "stars": 24030,
       "language": "JavaScript",
       "created": "2013-09-05",
       "description": "Low-code programming for event-driven applications",
-      "forks": 4012,
+      "forks": 4002,
       "topics": [
         "flow-based-programming",
         "javascript",
@@ -14084,8 +14551,8 @@
       "stage": "行业组件",
       "summary": "系统连接与数据编排。用可视化节点串接设备消息、接口和数据转换。",
       "topic": "",
-      "pushed": "2026-12-18",
-      "asOf": "2026-12-22",
+      "pushed": "2026-12-23",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
@@ -14173,11 +14640,11 @@
     {
       "id": 281319253,
       "name": "element-plus/element-plus",
-      "stars": 27904,
+      "stars": 27910,
       "language": "TypeScript",
       "created": "2020-07-21",
       "description": "🎉 A Vue.js 3 UI Library made by Element team",
-      "forks": 19730,
+      "forks": 19722,
       "topics": [
         "component-library",
         "element-plus",
@@ -14191,8 +14658,8 @@
       "stage": "行业组件",
       "summary": "后台管理界面。为 Vue 3 后台提供表单、表格、弹窗和导航组件。",
       "topic": "",
-      "pushed": "2026-12-20",
-      "asOf": "2026-12-22",
+      "pushed": "2026-12-24",
+      "asOf": "2026-12-26",
       "added": "2026-12-22"
     },
     {
