@@ -1,0 +1,1398 @@
+{
+  "time": "2026-12-28T14:44+08:00",
+  "rows": [
+    {
+      "id": 1510691550,
+      "name": "fursonek/smooth",
+      "stars": 9356,
+      "language": "Rust",
+      "created": "2026-12-24",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "forks": 978,
+      "topics": [],
+      "license": "GPL-3.0"
+    },
+    {
+      "id": 1510069953,
+      "name": "yetone/alma",
+      "stars": 7254,
+      "language": "Go",
+      "created": "2026-12-24",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "forks": 1120,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1511861985,
+      "name": "anomalyco/bloodshot",
+      "stars": 4858,
+      "language": "C",
+      "created": "2026-12-25",
+      "description": "A code-first film studio written in Blood",
+      "forks": 252,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1511877451,
+      "name": "context-dot-dev/blood-browser",
+      "stars": 3548,
+      "language": "JavaScript",
+      "created": "2026-12-25",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "forks": 246,
+      "topics": [
+        "automation",
+        "blood",
+        "browser",
+        "cdp",
+        "headless-browser",
+        "mcp",
+        "playwright",
+        "puppeteer",
+        "selenium",
+        "web-scraping"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1509859313,
+      "name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "stars": 3095,
+      "language": "其他",
+      "created": "2026-12-24",
+      "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+      "forks": 5,
+      "topics": [
+        "ai-image-generator-free",
+        "ai-image-generator-online",
+        "ai-image-generator-pc",
+        "uncensored-ai-image-video-generator"
+      ],
+      "license": null
+    },
+    {
+      "id": 1508749659,
+      "name": "jualatikah/rob",
+      "stars": 2633,
+      "language": "CSS",
+      "created": "2026-12-23",
+      "description": "",
+      "forks": 4,
+      "topics": [
+        "rob-run-cheat-overlay"
+      ],
+      "license": null
+    },
+    {
+      "id": 1512882431,
+      "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "stars": 2615,
+      "language": "其他",
+      "created": "2026-12-26",
+      "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+      "forks": 4,
+      "topics": [
+        "ai-chatbot",
+        "ai-futa-generator",
+        "ai-futanari-generator",
+        "ai-generated-futa",
+        "ai-image-generator-free",
+        "image-to-video-ai",
+        "uncensored-ai-chat",
+        "uncensored-ai-image-video-generator",
+        "unrestricted-ai",
+        "unrestricted-ai-image-generator"
+      ],
+      "license": null
+    },
+    {
+      "id": 1511554330,
+      "name": "rysana-os/ftlc",
+      "stars": 1723,
+      "language": "C++",
+      "created": "2026-12-25",
+      "description": "FTLC is a C and C++ compiler",
+      "forks": 107,
+      "topics": [],
+      "license": null
+    },
+    {
+      "id": 1512301627,
+      "name": "ThornMinister31/Lossless-Scaling-Desktop",
+      "stars": 1645,
+      "language": "HTML",
+      "created": "2026-12-26",
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "forks": 1,
+      "topics": [
+        "lossless-scal-download",
+        "lossless-scaling-3-dlss4-unl-2026",
+        "lossless-scaling-git-version",
+        "lossless-scaling-patched"
+      ],
+      "license": null
+    },
+    {
+      "id": 1508117110,
+      "name": "LiteLoaderCC/LiteloaderCC",
+      "stars": 1495,
+      "language": "JavaScript",
+      "created": "2026-12-23",
+      "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+      "forks": 189,
+      "topics": [],
+      "license": null
+    },
+    {
+      "id": 1511970976,
+      "name": "everettjf/PocketNT",
+      "stars": 1425,
+      "language": "C++",
+      "created": "2026-12-26",
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "forks": 99,
+      "topics": [
+        "android",
+        "arm64",
+        "compatibility-layer",
+        "direct3d",
+        "emulation",
+        "kernel",
+        "nt-kernel",
+        "vulkan",
+        "windows",
+        "windows-11"
+      ],
+      "license": "GPL-3.0"
+    },
+    {
+      "id": 1508604490,
+      "name": "cihataykas/talktofit-3d-exercises",
+      "stars": 1374,
+      "language": "Python",
+      "created": "2026-12-23",
+      "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+      "forks": 223,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1510867633,
+      "name": "brocketdesign/cat-cursor",
+      "stars": 1270,
+      "language": "Swift",
+      "created": "2026-12-25",
+      "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "forks": 230,
+      "topics": [
+        "cat",
+        "cursor",
+        "macos",
+        "menubar-app",
+        "swift"
+      ],
+      "license": null
+    },
+    {
+      "id": 1506359328,
+      "name": "khang99kl/ai-pentest",
+      "stars": 1245,
+      "language": "Python",
+      "created": "2026-12-22",
+      "description": "ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相关：AI渗透测试, AI渗透工具。",
+      "forks": 17,
+      "topics": [
+        "ai-pentest",
+        "ai-security",
+        "cli",
+        "owasp",
+        "penetration-testing",
+        "python",
+        "security-audit",
+        "security-tools",
+        "vulnerability-scanner",
+        "web-security"
+      ],
+      "license": null
+    },
+    {
+      "id": 1509446859,
+      "name": "adaptyteam/paywall-expert",
+      "stars": 1241,
+      "language": "Python",
+      "created": "2026-12-24",
+      "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+      "forks": 77,
+      "topics": [
+        "claude-code",
+        "claude-skills",
+        "paywall",
+        "pricing",
+        "subscriptions"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1509944576,
+      "name": "canaone-ca/canada-one",
+      "stars": 1178,
+      "language": "JavaScript",
+      "created": "2026-12-24",
+      "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+      "forks": 4,
+      "topics": [
+        "accessibility",
+        "canada",
+        "city-guide",
+        "classifieds",
+        "english-language",
+        "local-news",
+        "newcomers",
+        "offline-first",
+        "progressive-web-app",
+        "public-transit"
+      ],
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": 1510826636,
+      "name": "Symbolia-Assurance/hybrid-cls-v2",
+      "stars": 1098,
+      "language": "Python",
+      "created": "2026-12-25",
+      "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+      "forks": 106,
+      "topics": [],
+      "license": null
+    },
+    {
+      "id": 1508306439,
+      "name": "imetn/homelab-os",
+      "stars": 1032,
+      "language": "Go",
+      "created": "2026-12-23",
+      "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+      "forks": 96,
+      "topics": [
+        "homelab",
+        "mihomo",
+        "openwrt",
+        "router",
+        "self-hosted"
+      ],
+      "license": null
+    },
+    {
+      "id": 1511927934,
+      "name": "Revealer-team/Terminus",
+      "stars": 996,
+      "language": "Objective-C",
+      "created": "2026-12-25",
+      "description": "",
+      "forks": 356,
+      "topics": [],
+      "license": "GPL-3.0"
+    },
+    {
+      "id": 1507858237,
+      "name": "erfanzar/inferrax",
+      "stars": 989,
+      "language": "Rust",
+      "created": "2026-12-22",
+      "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "forks": 75,
+      "topics": [
+        "anthropic-api",
+        "apple-silicon",
+        "inference",
+        "llm",
+        "metal",
+        "mlx",
+        "moe",
+        "openai-api",
+        "rust",
+        "safetensors"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1509303712,
+      "name": "zeeekh35k/deepseek-pojia",
+      "stars": 931,
+      "language": "Python",
+      "created": "2026-12-23",
+      "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+      "forks": 28,
+      "topics": [
+        "ai",
+        "deepseek",
+        "dsh",
+        "jailbreak",
+        "llm",
+        "plugin",
+        "prompt"
+      ],
+      "license": null
+    },
+    {
+      "id": 1506789433,
+      "name": "ConnorAILaurent/PawMuse",
+      "stars": 805,
+      "language": "其他",
+      "created": "2026-12-22",
+      "description": "🐾 PawMuse 爪语 v2.2.4 — 40 款 3D/2D 活体键鼠同步桌宠 × 47 首 Yamaha C5 四手联弹 × 318px 苹果磨砂悬浮坞与信使递信 × 原生神经人声 & 灵笺轻记 × 4 席真 3D 同居小屋（macOS / Windows / Web · 0 字节本地隐私）",
+      "forks": 39,
+      "topics": [
+        "3d-pet",
+        "ai-agent",
+        "ai-companion",
+        "ai-desktop-pet",
+        "desktop-companion",
+        "desktop-pet",
+        "indie-app",
+        "local-first",
+        "macos",
+        "piano"
+      ],
+      "license": null
+    },
+    {
+      "id": 1507851362,
+      "name": "gwevans/skills",
+      "stars": 802,
+      "language": "其他",
+      "created": "2026-12-22",
+      "description": "Skills for coding agents",
+      "forks": 31,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1511976974,
+      "name": "ashhart/HKV",
+      "stars": 737,
+      "language": "Python",
+      "created": "2026-12-26",
+      "description": "HorizonKV",
+      "forks": 77,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1509069760,
+      "name": "geliatikah/solara",
+      "stars": 732,
+      "language": "CSS",
+      "created": "2026-12-23",
+      "description": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms.",
+      "forks": 2,
+      "topics": [
+        "solara-executor-26",
+        "solara-executor-lua"
+      ],
+      "license": null
+    },
+    {
+      "id": 1507809973,
+      "name": "context-dot-dev/slopsans",
+      "stars": 728,
+      "language": "Python",
+      "created": "2026-12-22",
+      "description": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
+      "forks": 22,
+      "topics": [],
+      "license": null
+    },
+    {
+      "id": 1507757645,
+      "name": "Reukix/Reloc2",
+      "stars": 706,
+      "language": "Go",
+      "created": "2026-12-22",
+      "description": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
+      "forks": 191,
+      "topics": [],
+      "license": "AGPL-3.0"
+    },
+    {
+      "id": 1512082345,
+      "name": "andrewtdiz/anime-pilot",
+      "stars": 706,
+      "language": "TypeScript",
+      "created": "2026-12-26",
+      "description": "An anime character built from code in Clay Engine",
+      "forks": 82,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1509498801,
+      "name": "perfree/deskglaze",
+      "stars": 700,
+      "language": "Rust",
+      "created": "2026-12-24",
+      "description": "",
+      "forks": 64,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1510296720,
+      "name": "AgentlyLabs/OpenFactory",
+      "stars": 699,
+      "language": "JavaScript",
+      "created": "2026-12-24",
+      "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+      "forks": 73,
+      "topics": [
+        "agents-md",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "software-factory"
+      ],
+      "license": "MIT"
+    }
+  ],
+  "picks": [
+    {
+      "id": 1512155048,
+      "name": "blackshrub/jetgate",
+      "stars": 17,
+      "language": "Rust",
+      "created": "2026-12-26",
+      "description": "The fastest web server, complete in one program: load balancer, cache, firewall, web server and certificates. First of 15 in throughput, with the firewall off and on.",
+      "forks": 0,
+      "topics": [
+        "acme",
+        "cache",
+        "early-hints",
+        "high-performance",
+        "http-server",
+        "http2",
+        "http3",
+        "io-uring",
+        "letsencrypt",
+        "load-balancer"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": 1512457785,
+      "name": "baymax-teams/slimstudio",
+      "stars": 18,
+      "language": "TypeScript",
+      "created": "2026-12-26",
+      "description": "SlimStudio: a lightweight companion IDE for reading, reviewing, running and shipping the code AI writes",
+      "forks": 2,
+      "topics": [],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": 1509394491,
+      "name": "FloranceYeh/Filide-Fluctus-Cursor",
+      "stars": 79,
+      "language": "Rust",
+      "created": "2026-12-24",
+      "description": "Windows 动态光标覆盖层引擎，支持 .ffcpack 光标包、.ffmpack 动效包与社区拓展包",
+      "forks": 4,
+      "topics": [],
+      "license": "GPL-3.0"
+    },
+    {
+      "id": 1509629785,
+      "name": "AndrewChien/Sharpest",
+      "stars": 30,
+      "language": "C#",
+      "created": "2026-12-24",
+      "description": "一门兼容 C# 语法但性能对齐 Rust 的编程语言。目前未完成，正在迭代中。",
+      "forks": 1,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1507724610,
+      "name": "tempus2016/off-duty",
+      "stars": 12,
+      "language": "Python",
+      "created": "2026-12-22",
+      "description": "Home Assistant integration: devices you switch off on purpose stop showing as failed. Off Duty unloads their integration and sets it up again when they are back.",
+      "forks": 0,
+      "topics": [
+        "custom-component",
+        "hacs",
+        "home-assistant",
+        "home-automation",
+        "homeassistant",
+        "integration"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1508349565,
+      "name": "voidfab/bloodmagic",
+      "stars": 12,
+      "language": "JavaScript",
+      "created": "2026-12-23",
+      "description": "ui lib written in 🩸- gpu primitives, plugin architecture, single-source shaders, and zero-import wasm + wgpu studio playgrounds.",
+      "forks": 0,
+      "topics": [
+        "apple-metal",
+        "apple-silicon",
+        "audio-synthesis",
+        "blood",
+        "blood-lang",
+        "graphics",
+        "macos",
+        "metal",
+        "shaders",
+        "ui-library"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1510428004,
+      "name": "Aymendjmax/Keyarc-ui-motion-video-skill",
+      "stars": 17,
+      "language": "TypeScript",
+      "created": "2026-12-24",
+      "description": "Keyarc: motion video, scene by scene. An AI skill that agrees on every scene with you, then builds the video in code.",
+      "forks": 0,
+      "topics": [
+        "agent-skills",
+        "ai-skill",
+        "canvas-animation",
+        "claude-skill",
+        "ffmpeg",
+        "keyarc",
+        "kinetic-typography",
+        "motion-graphics",
+        "product-video",
+        "python"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1511627281,
+      "name": "omerdeb/skydive-linux",
+      "stars": 17,
+      "language": "Rust",
+      "created": "2026-12-25",
+      "description": "Tell your Linux desktop what to do, by voice or by typing. KDE Plasma, GNOME, Xfce, Cinnamon, MATE, Sway and more.",
+      "forks": 3,
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "cinnamon",
+        "claude-code",
+        "computer-use",
+        "desktop-automation",
+        "gnome",
+        "gtk",
+        "kde-plasma",
+        "linux"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": 1510159531,
+      "name": "Neeeophytee/last-1-year",
+      "stars": 39,
+      "language": "Python",
+      "created": "2026-12-24",
+      "description": "17 AI agent skills to review your year using selected calendars, notes, emails, commits and conversations. Discover overlooked achievements, recurring patterns and how your thinking evolved.",
+      "forks": 1,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "annual-review",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "hermes-agent",
+        "hermes-skill",
+        "journaling"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1508197194,
+      "name": "mnrkbys/atoami",
+      "stars": 11,
+      "language": "Python",
+      "created": "2026-12-23",
+      "description": "Follow an intruder's trail through disk and memory traces, and build a timeline that cites its evidence.",
+      "forks": 0,
+      "topics": [],
+      "license": "AGPL-3.0"
+    },
+    {
+      "id": 1510867957,
+      "name": "kirianL/CraftedRecomp",
+      "stars": 31,
+      "language": "C",
+      "created": "2026-12-25",
+      "description": "Native Windows x86-64 static recompilation of Yoshi's Crafted World (Vulkan, FSR 1/3.1, 60/120+ fps)",
+      "forks": 0,
+      "topics": [
+        "c",
+        "fsr",
+        "game-preservation",
+        "nintendo-switch",
+        "pc-port",
+        "recompilation",
+        "static-recompilation",
+        "vulkan",
+        "windows",
+        "yoshi"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1509403493,
+      "name": "sthifen/Oot-GonDog",
+      "stars": 53,
+      "language": "C",
+      "created": "2026-12-24",
+      "description": "Zelda OoT (Switch 2) en Switch 1: trabajo conjunto de sthifen y gonplop, basado en Ounce2NX",
+      "forks": 0,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1507878369,
+      "name": "ttolerantss/ViceEditor",
+      "stars": 17,
+      "language": "C++",
+      "created": "2026-12-22",
+      "description": "A Rockstar Editor-style clip recorder and video editor for GTA VI. Record the scene, move the camera anywhere, keyframe it and export. VISE plugin for VODKA.",
+      "forks": 0,
+      "topics": [
+        "camera",
+        "cpp",
+        "game-mod",
+        "grand-theft-auto-vi",
+        "gta-6",
+        "gta6",
+        "gtavi",
+        "modding",
+        "replay",
+        "rockstar-editor"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1509719105,
+      "name": "guizmaii-opensource/blood-aws",
+      "stars": 14,
+      "language": "C",
+      "created": "2026-12-24",
+      "description": "Unofficial AWS SDK for the Blood language: a client for every AWS service, generated from AWS's Smithy models, on top of the AWS Common Runtime.",
+      "forks": 0,
+      "topics": [
+        "aws",
+        "aws-sdk",
+        "blood-lang",
+        "sigv4",
+        "smithy"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": 1510871619,
+      "name": "SenmuuuuW/dsh-Grind",
+      "stars": 78,
+      "language": "TypeScript",
+      "created": "2026-12-25",
+      "description": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。",
+      "forks": 0,
+      "topics": [
+        "ai-tutor",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "education",
+        "feynman-technique",
+        "learning",
+        "whiteboard"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1506509270,
+      "name": "MarrowMC/marrow",
+      "stars": 72,
+      "language": "Java",
+      "created": "2026-12-22",
+      "description": "A standalone Minecraft mod loader written in Blood. Fast startup, live reload, and built-in headless testing.",
+      "forks": 19,
+      "topics": [
+        "blood",
+        "metal",
+        "minecraft",
+        "modloader",
+        "shaders",
+        "vulkan"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1507940553,
+      "name": "kaboom748/ESP8266-ZigBee",
+      "stars": 67,
+      "language": "C++",
+      "created": "2026-12-23",
+      "description": "ESP8266 802.15.4 ZigBee Endpoint/Router/Coordinator & SCANNER with no extra hardware.",
+      "forks": 5,
+      "topics": [
+        "802-15-4",
+        "arduino",
+        "esp8266",
+        "zigbee",
+        "zigbee-coordinator",
+        "zigbee-end-device",
+        "zigbee-router",
+        "zigbee2mqtt"
+      ],
+      "license": "GPL-3.0"
+    },
+    {
+      "id": 1512333805,
+      "name": "rommix0/kurzweil-k2000-reborn",
+      "stars": 20,
+      "language": "C++",
+      "created": "2026-12-26",
+      "description": "Faithful emulation of the Kurzweil K2000 music keyboard.",
+      "forks": 5,
+      "topics": [
+        "emulator",
+        "kurzweil",
+        "kurzweil-k2000",
+        "vst-plugin",
+        "vst3"
+      ],
+      "license": "AGPL-3.0"
+    },
+    {
+      "id": 1513175253,
+      "name": "HFZL4444/agy-bili",
+      "stars": 32,
+      "language": "Python",
+      "created": "2026-12-27",
+      "description": "Transcript-first Bilibili video reader plugin & MCP server for Google Antigravity, Claude Code, and Codex — persistent QR login with auto-refresh, cursor-paged subtitles, hot/latest comment radar, and on-demand FFmpeg keyframes/audio/clips.",
+      "forks": 3,
+      "topics": [
+        "agy-plugin",
+        "ai-agent",
+        "antigravity",
+        "antigravity-plugin",
+        "bilibili",
+        "claude-code",
+        "codex",
+        "ffmpeg",
+        "mcp",
+        "mcp-server"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1506528451,
+      "name": "zcnovice/GitX",
+      "stars": 54,
+      "language": "Swift",
+      "created": "2026-12-22",
+      "description": "A lightweight, modern native macOS Git client (~76 MB RAM) with frosted glass UI, interactive commit graph, multi-window tear-off tabs, analytics heatmap, and AI commit messages.",
+      "forks": 10,
+      "topics": [
+        "appkit",
+        "developer-tools",
+        "git",
+        "git-client",
+        "macos",
+        "sourcetree-alternative",
+        "swiftui"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1510080561,
+      "name": "RustXNG/RustCrawl",
+      "stars": 26,
+      "language": "Rust",
+      "created": "2026-12-24",
+      "description": "Zero-DOM streaming web crawler and Markdown extractor in Rust, C11, and x86_64 AVX2 assembly",
+      "forks": 0,
+      "topics": [
+        "avx2",
+        "crawler",
+        "html-to-markdown",
+        "markdown",
+        "mcp",
+        "rust",
+        "rustxng",
+        "simd",
+        "ssrf",
+        "web-scraping"
+      ],
+      "license": "AGPL-3.0"
+    },
+    {
+      "id": 1508291370,
+      "name": "pzfreo/partup",
+      "stars": 24,
+      "language": "Rust",
+      "created": "2026-12-23",
+      "description": "An open source toolkit for working with partdown files",
+      "forks": 7,
+      "topics": [],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": 1512964364,
+      "name": "jeantimex/Intertidal",
+      "stars": 32,
+      "language": "WGSL",
+      "created": "2026-12-26",
+      "description": "Realtime water simulation with white water by WebGPU.",
+      "forks": 7,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1513279443,
+      "name": "amragaey/blust",
+      "stars": 12,
+      "language": "Python",
+      "created": "2026-12-27",
+      "description": "Routes go brrr. A stupidly tiny web framework for Blood.",
+      "forks": 0,
+      "topics": [
+        "blood",
+        "bloodlang",
+        "express",
+        "http",
+        "web-framework"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1511031873,
+      "name": "TechDev009/awesome-blood",
+      "stars": 15,
+      "language": "Python",
+      "created": "2026-12-25",
+      "description": "Curated index & interactive directory of 1,300+ awesome open-source repositories built with Blood (by Anomaly / OpenCode)",
+      "forks": 2,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "blood",
+        "blood-lang",
+        "opencode",
+        "systems-programming"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1508297642,
+      "name": "hellcat-xyz/OpenLink",
+      "stars": 17,
+      "language": "Rust",
+      "created": "2026-12-23",
+      "description": "A lightweight, privacy-first Android and Windows integration utility.",
+      "forks": 0,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1510191401,
+      "name": "byBardur/sacra-ancaria",
+      "stars": 12,
+      "language": "C++",
+      "created": "2026-12-24",
+      "description": "A visual remaster of Sacred Gold: repainted world, new light, day and night. Free, by Bardur.",
+      "forks": 0,
+      "topics": [
+        "directx12",
+        "mod",
+        "remaster",
+        "sacred-gold"
+      ],
+      "license": "GPL-3.0"
+    },
+    {
+      "id": 1506359607,
+      "name": "pcomans/worldkit-harness",
+      "stars": 14,
+      "language": "JavaScript",
+      "created": "2026-12-22",
+      "description": "Build playable worlds from real places: OpenStreetMap, survey terrain and dated photos. Walk, drive and fly through them in a Bevy player.",
+      "forks": 1,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1511567859,
+      "name": "Fabric-Project/Gossamer",
+      "stars": 35,
+      "language": "Swift",
+      "created": "2026-12-25",
+      "description": "State of the Art Gaussian Splat training for Apple Silicon",
+      "forks": 1,
+      "topics": [
+        "3d-gaussian-splatting",
+        "3d-reconstruction",
+        "apple-silicon",
+        "gaussian-splatting",
+        "macos-app",
+        "metal",
+        "photogrammetry",
+        "structure-from-motion",
+        "swift",
+        "swiftui"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": 1510206958,
+      "name": "haalp/paint2blood",
+      "stars": 20,
+      "language": "Shell",
+      "created": "2026-12-24",
+      "description": "Paint your code in Blood. Check every function. Benchmark it. Port Python, Go, TypeScript and Rust to Blood, checked against the original.",
+      "forks": 0,
+      "topics": [
+        "agent-skills",
+        "blood",
+        "blood-lang",
+        "differential-testing",
+        "golang",
+        "porting",
+        "python",
+        "rewrite",
+        "rust",
+        "typescript"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1509924613,
+      "name": "maria-rcks/b3code",
+      "stars": 11,
+      "language": "TypeScript",
+      "created": "2026-12-24",
+      "description": "T3 Code, rewritten in Blood",
+      "forks": 1,
+      "topics": [
+        "blood",
+        "blood-lang",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "linux",
+        "server",
+        "websocket"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1511926666,
+      "name": "rugabunda/OpenDub",
+      "stars": 18,
+      "language": "Python",
+      "created": "2026-12-25",
+      "description": "Real-time local audio translation and dubbing for Windows and Linux",
+      "forks": 5,
+      "topics": [],
+      "license": "AGPL-3.0"
+    },
+    {
+      "id": 1513564243,
+      "name": "asilachev/rex-wip",
+      "stars": 28,
+      "language": "Lua",
+      "created": "2026-12-27",
+      "description": "One dashboard for all the coding agents you run in Rex: what each is doing, and which ones are waiting for you",
+      "forks": 1,
+      "topics": [
+        "claude-code",
+        "coding-agents",
+        "dashboard",
+        "lua",
+        "rex",
+        "terminal"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1513214878,
+      "name": "tuzuminami/symplect3d",
+      "stars": 39,
+      "language": "Rust",
+      "created": "2026-12-27",
+      "description": "CUDA-independent procedural 3D physics and photoreal CGI rendering engine in Rust (portable CPU + vendor-neutral wgpu), with AI-first architecture and documentation.",
+      "forks": 4,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1507875287,
+      "name": "Open-Ape/ae3-port",
+      "stars": 14,
+      "language": "C++",
+      "created": "2026-12-22",
+      "description": "Native PC port of Ape Escape 3 (PS2), built from the matching decompilation ae3-decomp. Early test version: get it with the Open-Ape launcher. No game files included. Bring your own copy.",
+      "forks": 2,
+      "topics": [
+        "ape-escape",
+        "ape-escape-3",
+        "cpp",
+        "decompilation",
+        "game-preservation",
+        "native-port",
+        "open-ape",
+        "pc-port",
+        "playstation-2",
+        "ps2"
+      ],
+      "license": "GPL-3.0"
+    },
+    {
+      "id": 1510320763,
+      "name": "yhc0501/CitlaliToolbox",
+      "stars": 14,
+      "language": "Rust",
+      "created": "2026-12-24",
+      "description": "茜特拉莉工具箱 — 面向原神玩家的启动器、游戏增强、祈愿记录与米游社签到工具",
+      "forks": 2,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1508952059,
+      "name": "mouradbenabdallah/rustyteX",
+      "stars": 77,
+      "language": "Rust",
+      "created": "2026-12-23",
+      "description": "Offline LaTeX reader and editor with live PDF preview for Windows ,Fedora , Ubuntu and Arch, written in Rust",
+      "forks": 11,
+      "topics": [
+        "editor",
+        "latex",
+        "latex-editor",
+        "open-source",
+        "pdf",
+        "rust"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1506801229,
+      "name": "imagine-art/AnimationFarm",
+      "stars": 67,
+      "language": "JavaScript",
+      "created": "2026-12-22",
+      "description": "Turn a script into an animated reel with captions and music, right in your browser",
+      "forks": 13,
+      "topics": [
+        "animation",
+        "canvas",
+        "javascript",
+        "kokoro",
+        "local-first",
+        "reels",
+        "short-form-video",
+        "text-to-speech",
+        "text-to-video",
+        "threejs"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": 1510154273,
+      "name": "G-man3207/Hemoglobin",
+      "stars": 104,
+      "language": "Python",
+      "created": "2026-12-24",
+      "description": "A web browser built from scratch in Blood, native to both humans and AI agents. No Chromium, WebKit or Gecko. Linux first.",
+      "forks": 10,
+      "topics": [
+        "agent-native",
+        "agentic-browser",
+        "ai-agents",
+        "blood",
+        "blood-lang",
+        "blood-language",
+        "browser",
+        "browser-automation",
+        "browser-engine",
+        "from-scratch"
+      ],
+      "license": "GPL-3.0"
+    },
+    {
+      "id": 1509412296,
+      "name": "erkamyaman/blood-native",
+      "stars": 436,
+      "language": "TypeScript",
+      "created": "2026-12-24",
+      "description": "Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native.",
+      "forks": 46,
+      "topics": [
+        "android",
+        "app-framework",
+        "blood",
+        "blood-lang",
+        "cli",
+        "cross-platform",
+        "elm-architecture",
+        "expo",
+        "fabric",
+        "ios"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1508134540,
+      "name": "Fluxdeskk/FluxDesk",
+      "stars": 324,
+      "language": "C++",
+      "created": "2026-12-23",
+      "description": "Free, open-source remote desktop for Windows, macOS and Linux. No account needed, encrypted end to end. Sharp text and quick response even on slow connections, with files, sound, SSH and a Teams server you run yourself.",
+      "forks": 41,
+      "topics": [
+        "anydesk-alternative",
+        "computer-use",
+        "end-to-end-encryption",
+        "file-transfer",
+        "mcp-server",
+        "p2p",
+        "remote-access",
+        "remote-control",
+        "remote-desktop",
+        "remote-desktop-software"
+      ],
+      "license": "AGPL-3.0"
+    },
+    {
+      "id": 1508248871,
+      "name": "vision-last-exam/vision-last-exam",
+      "stars": 129,
+      "language": "Python",
+      "created": "2026-12-23",
+      "description": "Benchmarking Superhuman Visual Intelligence",
+      "forks": 46,
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "id": 1509388830,
+      "name": "afterlight-engineering/open-maker",
+      "stars": 223,
+      "language": "Python",
+      "created": "2026-12-23",
+      "description": "If you can describe it, you can make it. Open Maker is free, open source AI text-to-CAD for 3D printing, on your own Mac or Windows PC, with Claude Code, Codex or Cursor. An alternative to Claude's 3D Builds, by Afterlight Engineering.",
+      "forks": 18,
+      "topics": [
+        "3d-builds-alternative",
+        "3d-design",
+        "3d-modeling",
+        "3d-printing",
+        "3mf",
+        "afterlight-engineering",
+        "ai-agents",
+        "ai-cad",
+        "build123d",
+        "cad"
+      ],
+      "license": "AGPL-3.0"
+    },
+    {
+      "id": 1507788547,
+      "name": "benjilx/cli-kit",
+      "stars": 222,
+      "language": "Python",
+      "created": "2026-12-22",
+      "description": "UI and UX assets for the terminal: agent states, progress bars, spinners, loaders, visual effects, minigames, and more",
+      "forks": 10,
+      "topics": [
+        "cli",
+        "loading",
+        "nodejs",
+        "progress-bar",
+        "spinner",
+        "terminal"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1509440451,
+      "name": "william-wei-zhu/opencities",
+      "stars": 158,
+      "language": "JavaScript",
+      "created": "2026-12-24",
+      "description": "Build our cities in 3D, together. A 100% open-source 3D map of real cities and national parks.",
+      "forks": 105,
+      "topics": [
+        "3d",
+        "cities",
+        "maps",
+        "mcp",
+        "open-data",
+        "open-source",
+        "openstreetmap",
+        "threejs"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1507051990,
+      "name": "rattle-foundation/rattle",
+      "stars": 110,
+      "language": "Rust",
+      "created": "2026-12-22",
+      "description": "The Rattle programming language (rattle-lang), continued by the Rattle Foundation: Rust-like, with a compiler and a proof assistant (AnTT) that check that your code keeps its promises. Formal verification, with downloads for Linux and Windows. Independent community project, not affiliated with Anthropic.",
+      "forks": 38,
+      "topics": [
+        "antt",
+        "compiler",
+        "dependent-types",
+        "formal-verification",
+        "programming-language",
+        "proof-assistant",
+        "rattle",
+        "rattle-lang",
+        "rust",
+        "systems-programming"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": 1510093841,
+      "name": "ombrine/ombrine",
+      "stars": 141,
+      "language": "Go",
+      "created": "2026-12-24",
+      "description": "The Ombrine web browser",
+      "forks": 9,
+      "topics": [],
+      "license": "Apache-2.0"
+    },
+    {
+      "id": 1510448946,
+      "name": "nicholaslocascio/glassvoice",
+      "stars": 81,
+      "language": "Rust",
+      "created": "2026-12-24",
+      "description": "3D anatomically accurate physical human vocal tract controlled by muscles & a 3.5M-param (3.5 MB) neural motor network, running locally in WebAssembly",
+      "forks": 6,
+      "topics": [
+        "biomechanics",
+        "physical-modeling",
+        "rust",
+        "speech-synthesis",
+        "text-to-speech",
+        "webassembly"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1511964148,
+      "name": "IanCadle/synth-6k",
+      "stars": 113,
+      "language": "JavaScript",
+      "created": "2026-12-26",
+      "description": "Synth-6K v6.4: WebGPU / Slang 12-channel PBR synthesis & Sharp-4K neural texture codec (BC7/ASTC 4x4, adaptive budgets, 41 Slang kernels, live Studio, MIT)",
+      "forks": 10,
+      "topics": [
+        "astc",
+        "bc7",
+        "neural-textures",
+        "pbr",
+        "slang",
+        "texture-compression",
+        "webgpu"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1508718380,
+      "name": "Aryan-Techie/phonebox-dekko",
+      "stars": 230,
+      "language": "Python",
+      "created": "2026-12-23",
+      "description": "Your old phone has a new job: Dekko turns an iPhone, iPad or Android phone into a touch panel for your Mac, Windows or Linux PC. Free, no account. An add-on for PhoneBox.",
+      "forks": 10,
+      "topics": [
+        "android",
+        "dashboard",
+        "desk-setup",
+        "hyprland",
+        "ipad",
+        "iphone",
+        "linux",
+        "macos",
+        "obsidian",
+        "old-phone"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1506493567,
+      "name": "a244885878/Note-Sprout",
+      "stars": 84,
+      "language": "TypeScript",
+      "created": "2026-12-22",
+      "description": "🎵 音芽 NoteSprout · 让每一个音符，陪你长大。在这间小小的演奏室里，孩子跟着亮起的琴键，弹出第一段旋律。你也可以挑一种喜欢的声音，用钢琴、吉他或古筝，把耳机里听了许多年的歌，亲手弹给自己。 An open-source music studio with 21 instruments, including virtual piano, guitar and guzheng. Turn a favorite song into sheet music right in your browser, then play along or sing.",
+      "forks": 0,
+      "topics": [
+        "chinese-instruments",
+        "music-education",
+        "music-practice",
+        "music-transcription",
+        "piano",
+        "pitch-detection",
+        "react",
+        "sheet-music",
+        "typescript",
+        "virtual-piano"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": 1506546629,
+      "name": "Euroysx/asciiwm",
+      "stars": 94,
+      "language": "Rust",
+      "created": "2026-12-22",
+      "description": "AsciiWm: your Linux desktop on an infinite canvas, drawn in characters. A Wayland compositor that runs in a window of the desktop you already use, with living ASCII scenes, bar, signs and title bars",
+      "forks": 4,
+      "topics": [
+        "ascii-art",
+        "compositor",
+        "dotfiles",
+        "hyprland",
+        "infinite-canvas",
+        "ricing",
+        "wayland",
+        "webassembly"
+      ],
+      "license": "GPL-3.0"
+    },
+    {
+      "id": 1509884071,
+      "name": "helloyork/DesktopTilt",
+      "stars": 109,
+      "language": "C++",
+      "created": "2026-12-24",
+      "description": "Another Win+Tab for Windows: the live desktop steps back and tilts aside, with your windows on the right and virtual desktops below",
+      "forks": 7,
+      "topics": [],
+      "license": "MPL-2.0"
+    }
+  ],
+  "missing": []
+}

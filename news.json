@@ -1,9 +1,166 @@
 {
-  "checked": "2026-12-27T13:51+08:00",
+  "checked": "2026-12-28T14:44+08:00",
   "failed": [
     "arXiv"
   ],
   "articles": [
+    {
+      "title": "Anthropic 工程师回应 Claude Desktop 隐藏设备检测模块争议：系反滥用测试，现已关闭",
+      "url": "https://www.ithome.com/1/048/431.htm",
+      "source": "IT之家",
+      "date": "2026-12-28T14:39+08:00",
+      "excerpt": [
+        "Addy Osmani 在回应中写道：“这是对部分 Claude Desktop 账号进行的一项测试，目的是帮助我们识别账号农场以及违反我们政策转售 Claude 访问权限的人员。",
+        "它没有读取你的聊天记录，而且我们已经关闭了这项测试。"
+      ]
+    },
+    {
+      "title": "魅族 AI 小方块开启预约，1 月 6 日发布",
+      "url": "https://www.ithome.com/1/048/428.htm",
+      "source": "IT之家",
+      "date": "2026-12-28T14:36+08:00",
+      "excerpt": [
+        "魅族 AI 小方块现已在京东开启预约，定价暂未公布，新机将于 1 月 6 日 14:30 发布。",
+        "京东魅族 AI 小方块暂未公布立即预约"
+      ]
+    },
+    {
+      "title": "AI 当阅卷老师：韩国首尔拟于 2030 年在全市学校普及 AI 主观题评阅系统",
+      "url": "https://www.ithome.com/1/048/427.htm",
+      "source": "IT之家",
+      "date": "2026-12-28T14:33+08:00",
+      "excerpt": [
+        "据韩联社于韩国时间 12 月 28 日报道，韩国首尔市教育厅于 12 月 28 日正式公布了《2027~2030 首尔教育中期发展规划》，计划到 2030 年在辖区内所有学校推广使用人工智能（AI）主观题与论述题评阅辅助系统“채움AI”（Chaeum AI）。",
+        "该规划以“面向所有人的基础教育，幸福的合作教育”为愿景，旨在保障所有学生获得必要的学习条件与教育环境，推动学校现场发生实质性变革。"
+      ]
+    },
+    {
+      "title": "“把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡",
+      "url": "https://www.ithome.com/1/048/403.htm",
+      "source": "IT之家",
+      "date": "2026-12-28T13:05+08:00",
+      "excerpt": [
+        "DeepSeek 算子方面的研究员刘胜与在 9 月 14 日发文 《我不得不把才华埋葬在昨天》，引发网络热议，微信公众号获得 10 万 + 的阅读量，冲上了知乎热榜第一，并在 X 上也引发了不小的讨论。",
+        "时隔三个多月，刘胜与 12 月 27 日晚再度发布长文，总结了自己的 2026 年，表示“2026 年的夏天是我工作以来最好的夏天”。"
+      ]
+    },
+    {
+      "title": "我国境内发现针对人工智能开发环境的木马病毒：会恶意“挖矿”，还意图窃取用户浏览器登录凭据等",
+      "url": "https://www.ithome.com/1/048/361.htm",
+      "source": "IT之家",
+      "date": "2026-12-28T11:41+08:00",
+      "excerpt": [
+        "据介绍，该木马病毒伪装成 Windows 系统服务隐藏在操作系统后台长期驻留，不仅利用本机的 CPU 和 GPU 算力恶意“挖矿”，还意图窃取用户的人工智能编程助手以及用户浏览器中存储的登录凭据，可能造成用户个人和所在单位敏感信息泄露以及经济损失。",
+        "▲ 相关病毒样本信息"
+      ]
+    },
+    {
+      "title": "通义千问编程工具 Qwen Code v0.33.1 发布",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+      "source": "Qwen Code",
+      "date": "2026-12-28T11:28+08:00",
+      "excerpt": [
+        "_See the complete change list below._",
+        "No known breaking changes."
+      ]
+    },
+    {
+      "title": "《Science》最新发现：被患者不断反驳后，AI 大概率会放弃正确医疗建议",
+      "url": "https://www.ithome.com/1/048/355.htm",
+      "source": "IT之家",
+      "date": "2026-12-28T11:26+08:00",
+      "excerpt": [
+        "哈佛医学院、康奈尔大学威尔医学院等机构于当地时间 12 月 24 日在《Science》发表研究，发现 AI 大模型在患者抗拒的情况下，大概率会放弃安全医疗建议。",
+        "论文称，目前约三分之一的美国成年人使用 AI 聊天机器人获取健康信息，每周有超过 3 亿人向 ChatGPT 提出与健康相关的问题。"
+      ]
+    },
+    {
+      "title": "科大讯飞 AI 陪伴台灯 LL‑20Pro 上架：支持智能坐姿引导、AI 学伴智能问答，1499 元",
+      "url": "https://www.ithome.com/1/048/344.htm",
+      "source": "IT之家",
+      "date": "2026-12-28T11:09+08:00",
+      "excerpt": [
+        "科大讯飞现已在京东上架“科大讯飞 AI 陪伴台灯 LL‑20Pro”，该产品主打“AI 智能坐姿引导”及“AI 学伴智能问答”功能，定价为 1499 元。",
+        "京东科大讯飞 AI 智能护眼台灯 LL‑20Pro 1499 元直达链接"
+      ]
+    },
+    {
+      "title": "网友让 AI 解决马桶水溅屁股难题，图纸坐标已开源",
+      "url": "https://www.ithome.com/1/048/338.htm",
+      "source": "IT之家",
+      "date": "2026-12-28T11:04+08:00",
+      "excerpt": [
+        "上厕所被马桶水溅到屁股的百年难题，终于被不用马桶的 AI 解决了～",
+        "最近，一位名叫 @noclipepe 的外国小哥，决定用先进 AI 工具保护屁屁，vibe coding 一款好马桶。"
+      ]
+    },
+    {
+      "title": "前 Win7 项目经理质疑微软：既然 Win11 照片应用都用 AI 编程重构了，为啥还要塞浏览器？",
+      "url": "https://www.ithome.com/1/048/330.htm",
+      "source": "IT之家",
+      "date": "2026-12-28T10:38+08:00",
+      "excerpt": [
+        "微软近期发文称，公司团队利用 AI 智能体，通过 WebView2 和 WebGL 重构 Windows 11 系统照片应用（Microsoft Photos）的部分功能，应用大部分前端代码现已由 AI 智能体编写。",
+        "曾参与 Windows 7 开发的前微软项目经理丹尼尔 · 科尔涅夫上周（IT之家注：12 月 25 日）在 X 平台发文称，既然微软已经有自己的 WPF 和 WinUI 3.0 框架，那为什么不能用自家框架搞 Vibe Coding（氛围编程）呢？"
+      ]
+    },
+    {
+      "title": "我国人工智能法草案今日提请审议",
+      "url": "https://www.ithome.com/1/048/329.htm",
+      "source": "IT之家",
+      "date": "2026-12-28T10:34+08:00",
+      "excerpt": [
+        "据央视新闻报道，《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议。",
+        "草案从人工智能发展、治理和国际合作等方面作出规定，同时为人工智能在各行业应用发展预留制度空间，共 6 章 81 条。"
+      ]
+    },
+    {
+      "title": "“AI 教父”辛顿预警：2027 年，AI 行业可能遇到切尔诺贝利一样的事故",
+      "url": "https://www.ithome.com/1/048/321.htm",
+      "source": "IT之家",
+      "date": "2026-12-28T10:16+08:00",
+      "excerpt": [
+        "诺贝尔奖得主杰弗里 · 辛顿周日在美国广播公司的《本周》节目中表示，随着 AI 模型越来越智能、高效，人类可能面临一场大规模危机。",
+        "IT之家了解到，辛顿表示：“许多人都认为，2027 年可能是 AI 试图夺取控制权的一年，其中就包括 OpenAI 董事会成员保罗 · 克里斯蒂亚诺，他对 AI 风险有着非常深入的了解。"
+      ]
+    },
+    {
+      "title": "魅族科技 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日",
+      "url": "https://www.ithome.com/1/048/318.htm",
+      "source": "IT之家",
+      "date": "2026-12-28T10:08+08:00",
+      "excerpt": [
+        "魅族科技今日官宣，魅族科技 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日 14:30 全网直播。",
+        "对未来的想象，从未停止"
+      ]
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "date": "2026-12-28T06:15+08:00",
+      "excerpt": [
+        "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
+      ]
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch",
+      "date": "2026-12-28T03:32+08:00",
+      "excerpt": [
+        "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+      ]
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch",
+      "date": "2026-12-28T01:00+08:00",
+      "excerpt": [
+        "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
+      ]
+    },
     {
       "title": "吸干流量却零分成：Meta 版权诉讼案法庭文件解封，内部员工坦言 AI 正截留出版商流量",
       "url": "https://www.ithome.com/1/048/036.htm",
@@ -2192,63 +2349,6 @@
       "date": "2026-12-15T02:00+08:00",
       "excerpt": [
         "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
-      ]
-    },
-    {
-      "title": "Preserving human understanding in the age of superintelligence",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "source": "OpenAI",
-      "date": "2026-12-14T20:00+08:00",
-      "excerpt": [
-        "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
-      ]
-    },
-    {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "OpenAI",
-      "date": "2026-12-14T08:00+08:00",
-      "excerpt": [
-        "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
-      ]
-    },
-    {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "source": "OpenAI",
-      "date": "2026-12-14T08:00+08:00",
-      "excerpt": [
-        "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
-      ]
-    },
-    {
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "source": "OpenAI",
-      "date": "2026-12-14T08:00+08:00",
-      "excerpt": [
-        "MIXI uses Codex to test mobile games and build tools across teams.",
-        "One employee who had never coded connected a robot to a sensor for a trial in about a week."
-      ]
-    },
-    {
-      "title": "通义千问编程工具 Qwen Code v0.30.0 发布",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
-      "source": "Qwen Code",
-      "date": "2026-12-14T02:52+08:00",
-      "excerpt": [
-        "Web Shell sidebar rename adds an on-demand AI title generation button that fills the draft for review without overwriting existing titles.",
-        "Hooks gain persistent per-hook disabling, session-scoped circuit breaking with recovery, and read-only health diagnosis via status surfaces."
-      ]
-    },
-    {
-      "title": "DeepSeek-V4.1-Flash-1214 更新",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-更新",
-      "source": "DeepSeek",
-      "date": "2026-12-14T00:00+08:00",
-      "excerpt": [
-        "DeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。",
-        "API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。"
       ]
     }
   ]
