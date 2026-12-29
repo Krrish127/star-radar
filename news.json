@@ -1,9 +1,175 @@
 {
-  "checked": "2026-12-28T14:44+08:00",
+  "checked": "2026-12-29T15:19+08:00",
   "failed": [
     "arXiv"
   ],
   "articles": [
+    {
+      "title": "三星电子设备体验部门引入办公 AI 智能体“角宿一”，旨在提高生产力",
+      "url": "https://www.ithome.com/1/049/099.htm",
+      "source": "IT之家",
+      "date": "2026-12-29T14:55+08:00",
+      "excerpt": [
+        "据韩媒 Etnews 今天报道，三星电子近日为设备体验（DX）部门员工部署办公 AI 智能体“角宿一”（Spica）。",
+        "该智能体将自动处理员工的重复性劳动，旨在提高生产力。"
+      ]
+    },
+    {
+      "title": "AI 讲段子拼不过人类：盲测 141 幅漫画配文，74% 回合惨败",
+      "url": "https://www.ithome.com/1/049/087.htm",
+      "source": "IT之家",
+      "date": "2026-12-29T14:40+08:00",
+      "excerpt": [
+        "AI 数据公司 Mercor 于 12 月 22 日发布最新研究报告，其答案是“目前还不太行”。",
+        "该研究让 GPT-6.2 Astra 与《纽约客》漫画配文大赛的真实获奖作品对决，结果 AI 有 74% 的概率输给顶尖人类选手。"
+      ]
+    },
+    {
+      "title": "AI 时代越努力越吃亏？360 周鸿祎谈“大睡理论”",
+      "url": "https://www.ithome.com/1/049/071.htm",
+      "source": "IT之家",
+      "date": "2026-12-29T14:29+08:00",
+      "excerpt": [
+        "360 集团创始人、董事长周鸿祎今天（12 月 29 日）发布微博，谈到近期流行的“大睡理论”，指出 AI 越进化，越要避开“贬值的努力”。",
+        "IT之家注：“大睡理论”核心主张是与其现在熬夜硬扛难题，不如先好好休息，等更强的 AI 出来再解决。"
+      ]
+    },
+    {
+      "title": "高盛：预计明年 AI 投资支出将达 1.4 万亿美元",
+      "url": "https://www.ithome.com/1/049/060.htm",
+      "source": "IT之家",
+      "date": "2026-12-29T14:21+08:00",
+      "excerpt": [
+        "雅虎财经今天（29 日）凌晨报道称，高盛发布的最新报告预计，明年 AI 投资将再增 5,000 亿美元（IT之家注：现汇率约合 3.35 万亿元人民币），到 2027 年底，年化支出将达到 1.4 万亿美元（现汇率约合 9.37 万亿元人民币）。",
+        "与 2026 年新增的 5,500 亿美元（现汇率约合 3.68 万亿元人民币）相比，明年的投资增量仅略有回落。"
+      ]
+    },
+    {
+      "title": "“最不对齐模型”：7 名 AI 研究员宣誓作证曝光 OpenAI、Anthropic 安全问题",
+      "url": "https://www.ithome.com/1/049/045.htm",
+      "source": "IT之家",
+      "date": "2026-12-29T14:14+08:00",
+      "excerpt": [
+        "路透社昨日（12 月 28 日）发布博文，一批来自大型人工智能（AI）公司的研究人员，近日通过法庭文件首次较为具体地披露了公司内部的安全隐患。",
+        "他们指称，OpenAI、Anthropic 等公司为推进产品发布，存在简化安全审查、放宽内部标准的做法。"
+      ]
+    },
+    {
+      "title": "普及率超全球水平两倍，今年 Q3 韩国每卖出 10 部智能机就有 9 部支持生成式 AI",
+      "url": "https://www.ithome.com/1/049/042.htm",
+      "source": "IT之家",
+      "date": "2026-12-29T14:11+08:00",
+      "excerpt": [
+        "据韩媒《电子新闻》报道，今年第三季度，韩国每卖出 10 部智能手机，就有 9 部支持生成式 AI，普及率超过全球平均水平的两倍。",
+        "当地时间 29 日，市场研究机构 Counterpoint Research 公布的数据显示，今年第三季度，生成式 AI 手机占韩国智能手机销量的 90%，较去年同期的 75% 提高 15 个百分点。"
+      ]
+    },
+    {
+      "title": "3000 万定制 4 英寸柔性 AMOLED 小方屏，魅族 AI 小方块官宣支持原生 10bit 色深、120Hz 多档高刷",
+      "url": "https://www.ithome.com/1/049/025.htm",
+      "source": "IT之家",
+      "date": "2026-12-29T13:59+08:00",
+      "excerpt": [
+        "魅族 AI 小方块已开启预约，新机定档 1 月 6 日 14:30 发布。",
+        "根据魅族科技官方最新预热，魅族花费 3000 万为 AI 小方块定制了一块 4 英寸柔性 AMOLED 小方屏，支持原生 10bit 色深、120Hz 多档高刷。"
+      ]
+    },
+    {
+      "title": "腾讯 AI 原生语音助手 Chatterfly 鸿蒙版上线，登陆华为应用市场",
+      "url": "https://www.ithome.com/1/049/009.htm",
+      "source": "IT之家",
+      "date": "2026-12-29T12:32+08:00",
+      "excerpt": [
+        "HarmonyOS 开发者今天在微博宣布，腾讯 AI 原生语音助手 Chatterfly 鸿蒙版现已登陆华为应用市场，这款应用已在此前推出 Windows、macOS、Android 和 iOS 版本。",
+        "作为参考，Chatterfly 由腾讯开发，它除了能将语音变成文字外，还能理解上下文，识别不同的意图和场景，以及听懂用户的需求，帮用户执行任务。"
+      ]
+    },
+    {
+      "title": "英国前内阁大臣用 AI 开发“末日应用”，指导民众应对突发事件如何做好准备",
+      "url": "https://www.ithome.com/1/049/006.htm",
+      "source": "IT之家",
+      "date": "2026-12-29T12:25+08:00",
+      "excerpt": [
+        "当地时间 28 日，据英国《卫报》报道，出于对网络攻击日益频繁的担忧，英国前内阁大臣达伦 · 琼斯开发了一款“末日应用”，列出民众应对突发事件需要做的各项准备。",
+        "曾任英国前首相基尔 · 斯塔默首席秘书的琼斯介绍，自己借助 AI 工具，只花了几个小时就开发出这款应用，帮助民众列购物清单、逐项完成准备工作，以应对自然灾害、网络攻击或停电。"
+      ]
+    },
+    {
+      "title": "不止 Claude Desktop：Anthropic 承认 Claude 移动版曾收集用户数据",
+      "url": "https://www.ithome.com/1/048/978.htm",
+      "source": "IT之家",
+      "date": "2026-12-29T11:58+08:00",
+      "excerpt": [
+        "近日，多名用户发现 Anthropic 在 Claude Desktop 应用程序中收集大量个人数据，该公司后续回应称系列措施是针对部分账号进行的反滥用测试，目前已关闭。",
+        "如今 Anthropic 在官网承认，iOS 版和 Android 版 Claude 应用程序也存在过类似测试代码，这些代码目前已关闭，不再收集数据，公司将删除收集到的相关数据。"
+      ]
+    },
+    {
+      "title": "“令人失望”：曝三星 Galaxy S27 Ultra 手机 3 倍变焦 AI 味太重",
+      "url": "https://www.ithome.com/1/048/977.htm",
+      "source": "IT之家",
+      "date": "2026-12-29T11:58+08:00",
+      "excerpt": [
+        "消息源 @i冰宇宙 今天（12 月 29 日）在 X 平台发布推文，对三星 Galaxy S27 Ultra 的 3 倍成像表现表达不满，称其“令人失望”。",
+        "他指出，这款手机的 3 倍画面由 HP6 主摄通过数码变焦实现，成像出现涂抹感、过度锐化和明显噪点。"
+      ]
+    },
+    {
+      "title": "AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS",
+      "url": "https://www.ithome.com/1/048/933.htm",
+      "source": "IT之家",
+      "date": "2026-12-29T11:09+08:00",
+      "excerpt": [
+        "IT之家 12 月 29 日现场消息，摩尔线程今日召开 MUSA 开发者大会 · 2026（MDC 2026），现场发布 MTT C256 超节点，该产品主打 10 万亿参数模型训推，是 AI 工厂的算力底座。",
+        "据介绍，MTT C256 超节点由 256 颗 MTT S6000 组成，面向 10 万亿级大模型训练与高并发云端推理。"
+      ]
+    },
+    {
+      "title": "通义千问编程工具 Qwen Code v0.34.0 发布",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+      "source": "Qwen Code",
+      "date": "2026-12-29T09:00+08:00",
+      "excerpt": [
+        "_See the complete change list below._",
+        "No known breaking changes."
+      ]
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "date": "2026-12-29T06:30+08:00",
+      "excerpt": [
+        "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+      ]
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "date": "2026-12-29T05:27+08:00",
+      "excerpt": [
+        "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+      ]
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch",
+      "date": "2026-12-29T04:33+08:00",
+      "excerpt": [
+        "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+      ]
+    },
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI",
+      "date": "2026-12-29T00:00+08:00",
+      "excerpt": [
+        "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027."
+      ]
+    },
     {
       "title": "Anthropic 工程师回应 Claude Desktop 隐藏设备检测模块争议：系反滥用测试，现已关闭",
       "url": "https://www.ithome.com/1/048/431.htm",
@@ -267,7 +433,7 @@
       "source": "TechCrunch",
       "date": "2026-12-27T05:30+08:00",
       "excerpt": [
-        "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+        "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
       ]
     },
     {
@@ -2262,93 +2428,6 @@
       "date": "2026-12-16T00:00+08:00",
       "excerpt": [
         "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1."
-      ]
-    },
-    {
-      "title": "How scientists really use AI, according to new data",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "source": "Google AI",
-      "date": "2026-12-15T23:00+08:00",
-      "excerpt": [
-        "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions."
-      ]
-    },
-    {
-      "title": "通义千问编程工具 Qwen Code v0.30.2 发布",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.2",
-      "source": "Qwen Code",
-      "date": "2026-12-15T22:28+08:00",
-      "excerpt": [
-        "Goal verifier feedback is retained until the continuation carrying it reaches the model, so rejected completions keep their reason.",
-        "Adds a one-click Care Mode preset with high-contrast colors and thick focus rings, persisted locally and synced across tabs without affecting host page styles."
-      ]
-    },
-    {
-      "title": "3 things we learned from 60 million AI interactions",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "source": "Google AI",
-      "date": "2026-12-15T22:00+08:00",
-      "excerpt": [
-        "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work.",
-        "Here’s what else our latest ATLAS data shows."
-      ]
-    },
-    {
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "source": "OpenAI",
-      "date": "2026-12-15T16:00+08:00",
-      "excerpt": [
-        "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
-      ]
-    },
-    {
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "source": "OpenAI",
-      "date": "2026-12-15T14:00+08:00",
-      "excerpt": [
-        "Enterprise AI use more than doubled in 2026, and agents spread across industries.",
-        "See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
-      ]
-    },
-    {
-      "title": "通义千问编程工具 Qwen Code v0.30.1 发布",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.1",
-      "source": "Qwen Code",
-      "date": "2026-12-15T13:10+08:00",
-      "excerpt": [
-        "Remote qwen serve deployments gain built-in GitHub and OIDC OAuth 2.0 login with short-lived revocable HttpOnly session cookies against an identity allowlist.",
-        "Web Shell can ask a question mid-turn while the agent keeps working, and the answer reaches the agent with the next tool result."
-      ]
-    },
-    {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "source": "OpenAI",
-      "date": "2026-12-15T04:00+08:00",
-      "excerpt": [
-        "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop.",
-        "Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
-      ]
-    },
-    {
-      "title": "Meet Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "source": "OpenAI",
-      "date": "2026-12-15T02:00+08:00",
-      "excerpt": [
-        "Skydive lets ChatGPT see and operate your Mac in real time.",
-        "Give it typed or voice instructions and guide it while it works."
-      ]
-    },
-    {
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "source": "OpenAI",
-      "date": "2026-12-15T02:00+08:00",
-      "excerpt": [
-        "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
       ]
     }
   ]
