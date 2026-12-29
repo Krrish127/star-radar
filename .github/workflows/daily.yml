@@ -56,6 +56,8 @@ jobs:
           git diff --exit-code -- index.html
       - name: Collect public repositories
         if: steps.plan.outputs.action == 'collect'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: python3 tracker.py
       - name: Discover development resources
         if: steps.plan.outputs.action == 'collect'

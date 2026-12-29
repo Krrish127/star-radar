@@ -2,10 +2,12 @@
 import argparse
 from datetime import datetime, timedelta, timezone
 import json
+import os
 from pathlib import Path
 import re
 import subprocess
 import sys
+import time
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
@@ -24,17 +26,37 @@ def save(path, content):
     tmp.replace(path)
 
 
+def search(url, *, retry_limit):
+    # Keep the token out of command lines, exceptions and logs. Never follow redirects.
+    token = os.environ.get("GH_TOKEN")
+    headers = f"Authorization: Bearer {token}\n".encode() if token else b""
+    command = ["/usr/bin/curl", "-q", "-sS", "--compressed", "--max-time", "25",
+               "--retry", "1", "--retry-max-time", "65", "--header", "@-",
+               "--write-out", "\\n%{http_code}", url]
+    for attempt in range(2):
+        raw = subprocess.check_output(command, input=headers)
+        body, _, status = raw.rpartition(b"\n")
+        if status == b"200":
+            return json.loads(body)
+        limited = status == b"429" or (status == b"403" and b"rate limit" in body.lower())
+        # curl retries 429 and transient server errors, but not GitHub's 403 rate limits.
+        if limited and status == b"403" and retry_limit and attempt == 0:
+            print("GitHub 搜索限流，等待 61 秒后重试主榜。", flush=True)
+            time.sleep(61)
+            continue
+        reason = "限流" if limited else "请求失败"
+        raise ValueError(f"GitHub 搜索{reason}（HTTP {status.decode()}）")
+
+
 def fetch(day, *, stars=">5", sort="stars", limit=30):
     # GitHub 按 UTC 的日历日期查询，包含今天。
-    query = f"created:>{day - timedelta(days=7)} stars:{stars}"
+    query = f"created:>{day - timedelta(days=7)} stars:{stars} is:public"
     if sort == "updated":
-        query += " archived:false fork:false is:public"
+        query += " archived:false fork:false"
     params = urlencode(dict(q=query,
                             sort=sort, order="desc", per_page=limit))
     url = "https://api.github.com/search/repositories?" + params
-    response = subprocess.check_output(["/usr/bin/curl", "-q", "-fsS", "--compressed", "--max-time",
-                                        "25", "--retry", "1", url])
-    return json.loads(response)
+    return search(url, retry_limit=sort == "stars")
 
 
 def metadata(repo):

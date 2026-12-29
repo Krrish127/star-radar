@@ -1,4 +1,5 @@
 import json
+from datetime import date
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -8,6 +9,40 @@ import tracker
 from tracker import compare, extract
 
 class TrackerTests(unittest.TestCase):
+    @patch.dict("os.environ", GH_TOKEN="test-only-token")
+    @patch("tracker.subprocess.check_output", return_value=b'{"items":[]}\n200')
+    def test_search_auth_public_only(self, curl):
+        for sort in ("stars", "updated"):
+            self.assertEqual(tracker.fetch(date(2026, 12, 29), sort=sort), {"items": []})
+            command = curl.call_args.args[0]
+            self.assertIn("is%3Apublic", command[-1])
+            self.assertNotIn("test-only-token", str(command))
+            self.assertIn("@-", command)
+            self.assertEqual(curl.call_args.kwargs["input"], b"Authorization: Bearer test-only-token\n")
+
+    @patch.dict("os.environ", GH_TOKEN="")
+    @patch("tracker.time.sleep")
+    @patch("tracker.subprocess.check_output")
+    def test_rate_limit_recovery_and_anonymous_mode(self, curl, sleep):
+        blocked = b'{"message":"API rate limit exceeded"}\n403'
+        curl.side_effect = [blocked, b'{"items":[1]}\n200', blocked, blocked]
+        self.assertEqual(tracker.fetch(date.today()), {"items": [1]})
+        sleep.assert_called_once_with(61)
+        self.assertEqual(curl.call_args.kwargs["input"], b"")
+        with self.assertRaisesRegex(ValueError, "限流.*403"):
+            tracker.fetch(date.today())
+        self.assertEqual(curl.call_count, 4)
+
+    @patch("tracker.time.sleep")
+    @patch("tracker.subprocess.check_output")
+    def test_no_wait_for_permission_error_or_optional_search(self, curl, sleep):
+        curl.side_effect = [b'Forbidden\n403', b'API rate limit exceeded\n403']
+        with self.assertRaisesRegex(ValueError, "请求失败.*403"):
+            tracker.fetch(date.today())
+        with self.assertRaisesRegex(ValueError, "限流.*403"):
+            tracker.fetch(date.today(), sort="updated")
+        sleep.assert_not_called()
+
     def test_delta(self):
         rows = [dict(id=i, name=str(i), stars=10) for i in range(4)]
         yesterday = [dict(id=i, stars=n) for i,n in enumerate([6,12,10])]

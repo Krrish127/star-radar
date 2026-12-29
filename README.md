@@ -121,7 +121,7 @@ python3 -m unittest -v         # 离线测试
 
 如果你 Fork 这个项目，请先在 Settings → Pages 选择 GitHub Actions 作为发布源，再手动运行一次工作流。
 
-[测试工作流](.github/workflows/tests.yml) 在推送和拉取请求时只读运行，检查单元测试及离线重建结果。GitHub 匿名搜索遇到限流时，稍后再试即可。
+[测试工作流](.github/workflows/tests.yml) 在推送和拉取请求时只读运行，检查单元测试及离线重建结果。自动采集用 GitHub Actions 自带的临时令牌搜索公开仓库。主榜收到明确的 403 限流响应时会等待 61 秒再试一次。手动运行时可通过环境变量 `GH_TOKEN` 提供令牌，未设置时仍可匿名搜索。
 
 ## 自动英译中
 
