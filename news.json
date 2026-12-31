@@ -1,7 +1,255 @@
 {
-  "checked": "2026-12-30T14:36+08:00",
+  "checked": "2026-12-31T14:31+08:00",
   "failed": [],
   "articles": [
+    {
+      "title": "花旗 2027 网安七大预测：企业被迫交“AI 税”，小众软件迎商业化爆发",
+      "url": "https://www.ithome.com/1/050/241.htm",
+      "source": "IT之家",
+      "date": "2026-12-31T14:18+08:00",
+      "excerpt": [
+        "花旗分析师 Fatima Boolani 团队昨日（12 月 30 日）发布研报，对 2027 年网络安全行业提出 7 项预测，涵盖漏洞修复、AI 智能体治理、后量子迁移、系统韧性、厂商与 AI 实验室的关系、“AI 税”以及行业并购。",
+        "该研报最核心的预测认为，2027 年 AI 在降低攻击门槛的同时，也抬高了防御成本，网络安全正在成为企业无法回避的“AI 税”。"
+      ]
+    },
+    {
+      "title": "腾讯总办新年全员信：所有核心业务站上 AI 革命最前线，开启新一轮创业",
+      "url": "https://www.ithome.com/1/050/232.htm",
+      "source": "IT之家",
+      "date": "2026-12-31T13:29+08:00",
+      "excerpt": [
+        "腾讯总办今日发布全员邮件，由马化腾、刘炽平及全体总办署名，提出让所有核心业务站在 AI 革命的最前线、开启新一轮创业。",
+        "邮件称，2026 年 AI 以前所未有的速度和深度重塑世界，腾讯核心业务在消费承压的环境下实现稳步增长，AI 新业务则在艰难的创业中突围而出，在技术与产品上赢得关键性突破。"
+      ]
+    },
+    {
+      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "url": "https://arxiv.org/abs/2612.47202",
+      "source": "arXiv",
+      "date": "2026-12-31T13:00+08:00",
+      "excerpt": [
+        "Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems.",
+        "To help agents choose simulation parameters and coordinate multiple steps without additional reinforcement learning, we provide domain-specific skills and executable recipes from a conventional workflow engine."
+      ]
+    },
+    {
+      "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+      "url": "https://arxiv.org/abs/2612.47203",
+      "source": "arXiv",
+      "date": "2026-12-31T13:00+08:00",
+      "excerpt": [
+        "How does the requirement of semantic minimality constrain the probabilistic representation of decision systems?",
+        "We investigate this question using a shared-resource decision model in which different preparation procedures can have identical operational meaning."
+      ]
+    },
+    {
+      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "url": "https://arxiv.org/abs/2612.47207",
+      "source": "arXiv",
+      "date": "2026-12-31T13:00+08:00",
+      "excerpt": [
+        "Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guideline support improves this knowledge-to-action fidelity.",
+        "Methods: We developed AMLbench, a 165-question guideline-grounded benchmark, and Guideline2Action, an executable guideline tool separating clinical findings, decision rules and actions."
+      ]
+    },
+    {
+      "title": "Machine Studying",
+      "url": "https://arxiv.org/abs/2612.47254",
+      "source": "arXiv",
+      "date": "2026-12-31T13:00+08:00",
+      "excerpt": [
+        "We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book.",
+        "Agents can always use inference scaling to turn more compute into higher accuracy, so we define their expertise as how efficiently they convert such compute into accuracy."
+      ]
+    },
+    {
+      "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+      "url": "https://arxiv.org/abs/2612.47265",
+      "source": "arXiv",
+      "date": "2026-12-31T13:00+08:00",
+      "excerpt": [
+        "Recursive self-improvement (RSI) increasingly relies on branching search over populations of self-modified agents.",
+        "We identify two structural limitations of this paradigm."
+      ]
+    },
+    {
+      "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+      "url": "https://arxiv.org/abs/2612.47277",
+      "source": "arXiv",
+      "date": "2026-12-31T13:00+08:00",
+      "excerpt": [
+        "Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment.",
+        "In this work, we present Semantic-Agent, an open-source framework that enables language model agents to work with ontologies within a shared persistent workspace across a range of ontology engineering tasks."
+      ]
+    },
+    {
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "url": "https://arxiv.org/abs/2612.47348",
+      "source": "arXiv",
+      "date": "2026-12-31T13:00+08:00",
+      "excerpt": [
+        "Classical causal discovery methods infer structure from numerical data.",
+        "Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms."
+      ]
+    },
+    {
+      "title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+      "url": "https://arxiv.org/abs/2612.47351",
+      "source": "arXiv",
+      "date": "2026-12-31T13:00+08:00",
+      "excerpt": [
+        "Large language models (LLMs) have shown strong performance in classical program repair, but quantum programs introduce challenges arising from quantum-specific operations, semantics, and programming frameworks.",
+        "We introduce QuRepair, a structured quantum-aware repair framework in which static linter diagnostics, API evidence, and quantum-semantic rules inform a structured typed diagnosis produced by a decision model (Jev)."
+      ]
+    },
+    {
+      "title": "Attention Residuals Work Better with Whole Transformer Blocks",
+      "url": "https://arxiv.org/abs/2612.47402",
+      "source": "arXiv",
+      "date": "2026-12-31T13:00+08:00",
+      "excerpt": [
+        "Attention Residuals (AttnRes) let each Transformer layer attend over earlier attention and MLP outputs instead of receiving their plain sum.",
+        "Full AttnRes gives every output its own weight, while Block AttnRes groups several outputs under one weight to save memory and computation."
+      ]
+    },
+    {
+      "title": "Unveil: Detecting Disguised Refusal Removal in Language Models",
+      "url": "https://arxiv.org/abs/2612.47488",
+      "source": "arXiv",
+      "date": "2026-12-31T13:00+08:00",
+      "excerpt": [
+        "Developers of open-weight language models invest heavily in safety training so that their models refuse harmful requests, but anyone who downloads the weights can undo it.",
+        "Existing weight-based audits compare a checkpoint with its base, but an editor can disguise the edit by reparameterising the weights without changing the model's function."
+      ]
+    },
+    {
+      "title": "An engine that derives its own scientific questions",
+      "url": "https://arxiv.org/abs/2612.47516",
+      "source": "arXiv",
+      "date": "2026-12-31T13:00+08:00",
+      "excerpt": [
+        "Machines now write code, prove theorems and fit laws to data, yet a person still chooses the question.",
+        "Here an engine derives its next question from the equations it studies, without a language model or training data."
+      ]
+    },
+    {
+      "title": "TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression",
+      "url": "https://arxiv.org/abs/2612.47526",
+      "source": "arXiv",
+      "date": "2026-12-31T13:00+08:00",
+      "excerpt": [
+        "As language agents take on increasingly complex tasks, human work shifts from execution to understanding, reviewing, and guiding how agents carry them out.",
+        "Yet linear logs of reasoning, tool calls, and outputs make it difficult to reconstruct how agents reached their decisions."
+      ]
+    },
+    {
+      "title": "8192 张昇腾芯片练出 285B AI 大模型：中国电信开源 Xing4.1-Flash，智能指数超 DeepSeek-V4.1-Flash-1017",
+      "url": "https://www.ithome.com/1/050/221.htm",
+      "source": "IT之家",
+      "date": "2026-12-31T12:25+08:00",
+      "excerpt": [
+        "中国电信人工智能科技（北京）有限公司星辰 AGI 实验室昨日（12 月 30 日）开源星辰语义大模型 Xing4.1-Flash，在国产算力与框架上训练，主打智能体与编程场景。",
+        "根据官方介绍，Xing4.1-Flash 采用稀疏混合专家（MoE）架构，使用 8,192 张昇腾 910C 芯片和国产训练框架 MindSpore 训练，总参数 2,850 亿，单次激活 170 亿，原生支持 100 万词元（Token）上下文。"
+      ]
+    },
+    {
+      "title": "曾与梁文锋共创多篇论文：前 DeepSeek 核心老将阮翀挂帅，曝元戎启行合并两大核心 AI 研发线",
+      "url": "https://www.ithome.com/1/050/217.htm",
+      "source": "IT之家",
+      "date": "2026-12-31T11:57+08:00",
+      "excerpt": [
+        "蓝鲸科技今天（12 月 31 日）发布博文，报道称智能驾驶企业元戎启行近日发出内部信，宣布启动新一轮组织架构调整。",
+        "原 Superfluid Lab（超流体实验室）与纯视觉预训练主线合并，统一推进下一代预训练基座与多平台交付演进。"
+      ]
+    },
+    {
+      "title": "腾讯 WorkBuddy 推出 DeepSeek-V4.1-Flash、GLM-5.3-Flash 大模型限免活动",
+      "url": "https://www.ithome.com/1/050/193.htm",
+      "source": "IT之家",
+      "date": "2026-12-31T11:40+08:00",
+      "excerpt": [
+        "腾讯 WorkBuddy 今日宣布，除 Hy4.1 flash 限时免费至 2027 年 1 月 31 日外，DeepSeek-V4.1-Flash、GLM-5.3-Flash 也同步开启两周限时免费至 2027 年 1 月 14 日。",
+        "WorkBuddy 个人版、企业旗舰版已全量开放限免，企业专享版也将稍后上线。"
+      ]
+    },
+    {
+      "title": "2027 年人工智能十大趋势发布，总台与 9 大高校等联合研究",
+      "url": "https://www.ithome.com/1/050/180.htm",
+      "source": "IT之家",
+      "date": "2026-12-31T11:29+08:00",
+      "excerpt": [
+        "算力结构分化：超大规模训练超集中与推理下沉并行，能源和基础设施约束日益凸显",
+        "高质量数据建设持续推进：数据体系从静态语料走向动态闭环，促进有效利用"
+      ]
+    },
+    {
+      "title": "AI 数据中心用电激增，美国下令多座老旧燃煤电厂做好“延迟退休”准备",
+      "url": "https://www.ithome.com/1/050/154.htm",
+      "source": "IT之家",
+      "date": "2026-12-31T10:57+08:00",
+      "excerpt": [
+        "美国明尼苏达州谢尔科燃煤电厂的一台机组原定于当地时间 31 日永久退役，却因美国能源部动用紧急权力，不得不继续待命至明年 3 月 31 日，随时准备发电。",
+        "据外媒 The Next Web 报道，AI 数据中心的迅速扩张，是美国能源部作出这一决定的原因之一。"
+      ]
+    },
+    {
+      "title": "OpenAI 硬件副总裁：模型正推动算力基础设施进化，不排除自建晶圆厂可能",
+      "url": "https://www.ithome.com/1/050/101.htm",
+      "source": "IT之家",
+      "date": "2026-12-31T09:40+08:00",
+      "excerpt": [
+        "据外媒 Semafor 当地时间昨日报道，OpenAI 硬件副总裁 Richard Ho 在近日接受其采访时表示，人工智能模型正推动该企业的算力物理基础设施的进化。",
+        "这位副总裁表示，AI 优化芯片设计的时代刚刚开始：OpenAI 模型已在自有 ASIC 和 AMD 处理器的改进上展现实力。"
+      ]
+    },
+    {
+      "title": "通义千问编程工具 Qwen Code v0.35.1 发布",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+      "source": "Qwen Code",
+      "date": "2026-12-31T09:38+08:00",
+      "excerpt": [
+        "TypeScript and Python SDKs now default stream-JSON sessions to Ask Permissions on supporting CLIs, with explicit modes and settings still taking precedence.",
+        "The local daemon can now schedule encrypted backups to Alibaba Cloud OSS alongside directory backups, with independent retries and redacted warnings."
+      ]
+    },
+    {
+      "title": "微软 Office 掌门人放狠话：ChatGPT 和 Claude 做的 AI 办公软件只是“玩具”",
+      "url": "https://www.ithome.com/1/050/099.htm",
+      "source": "IT之家",
+      "date": "2026-12-31T09:36+08:00",
+      "excerpt": [
+        "12 月 22 日接受 Geekwire 采访时，微软 Office 负责人苏米特 · 乔汉（Sumit Chauhan）表示，Claude 和 ChatGPT 等 AI 原生办公工具均是“玩具”，Office 应用不会消失。",
+        "Geekwire 记者 Mary Jo Foley 在采访中指出，最近几个月 AI 原生办公工具密集出现，包括 OpenAI、Anthropic 和亚马逊云科技（AWS）在内都推出了 AI 办公套件。"
+      ]
+    },
+    {
+      "title": "一芯一策针对散热：Frore 为博通 3000W AI XPU 开发定制 3D 冷板",
+      "url": "https://www.ithome.com/1/050/094.htm",
+      "source": "IT之家",
+      "date": "2026-12-31T09:19+08:00",
+      "excerpt": [
+        "散热创新企业 Frore Systems 当地时间 28 日宣布，其已与 Broadcom（博通）达成一项合作，为基于博通 3.5D XDSiP 平台的 AI XPU 提供定制的 LiquidJet 超短回路 3D 冷板。",
+        "博通与 Frore 合作设计了一款面向 3000W 超高功率芯片的 LiquidJet 冷板。"
+      ]
+    },
+    {
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "source": "GitHub",
+      "date": "2026-12-31T00:00+08:00",
+      "excerpt": [
+        "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork."
+      ]
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch",
+      "date": "2026-12-30T23:27+08:00",
+      "excerpt": [
+        "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+      ]
+    },
     {
       "title": "韩国出台公共机构 AI 智能体来电接听指南：AI 辱骂或反复来电时，客服有权挂断",
       "url": "https://www.ithome.com/1/049/673.htm",
@@ -2618,53 +2866,6 @@
       "excerpt": [
         "The new Google Finance app is now on iOS.",
         "Track portfolios with real-time data and get instant AI insights."
-      ]
-    },
-    {
-      "title": "What artists taught us about creative tools in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "source": "Google AI",
-      "date": "2026-12-17T22:00+08:00",
-      "excerpt": [
-        "Filmmakers, musicians, designers, and curators showed us what they need from creative tools.",
-        "Here are 4 takeaways from 2026."
-      ]
-    },
-    {
-      "title": "通义千问编程工具 Qwen Code v0.30.5 发布",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5",
-      "source": "Qwen Code",
-      "date": "2026-12-17T09:19+08:00",
-      "excerpt": [
-        "Qwen Code can proactively enter read-only Plan mode when scope or approach is ambiguous, then restore the previous permission after plan approval.",
-        "PostToolUse hooks can return updatedToolOutput with llmContent to replace the tool output the model sees, while tool effects and display stay unchanged."
-      ]
-    },
-    {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "source": "OpenAI",
-      "date": "2026-12-17T08:00+08:00",
-      "excerpt": [
-        "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
-      ]
-    },
-    {
-      "title": "How to use evals to make GitHub Copilot more effective",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-      "source": "GitHub",
-      "date": "2026-12-17T01:31+08:00",
-      "excerpt": [
-        "This step-by-step guide will help you make and improve the skills you use every day."
-      ]
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Google AI",
-      "date": "2026-12-17T00:00+08:00",
-      "excerpt": [
-        "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
       ]
     }
   ]
