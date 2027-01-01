@@ -1,7 +1,235 @@
 {
-  "checked": "2026-12-31T14:31+08:00",
+  "checked": "2027-01-01T15:00+08:00",
   "failed": [],
   "articles": [
+    {
+      "title": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
+      "url": "https://www.ithome.com/1/050/766.htm",
+      "source": "IT之家",
+      "date": "2027-01-01T14:37+08:00",
+      "excerpt": [
+        "2026 年 12 月 31 日晚，各大平台的跨年晚会受到广泛关注。",
+        "据极目新闻今日报道，安徽卫视跨年晚会全程使用 AI。"
+      ]
+    },
+    {
+      "title": "拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证",
+      "url": "https://www.ithome.com/1/050/761.htm",
+      "source": "IT之家",
+      "date": "2027-01-01T14:02+08:00",
+      "excerpt": [
+        "围绕 SpaceXSI 旗下 Grok 模型是否“蒸馏”Anthropic 的 Claude，马斯克在 X 平台转发了一份第三方模型能力对比分析，认同 Grok 5 并非由 Claude 蒸馏而来，并配文“完全正确”（Exactly）。",
+        "半导体与人工智能研究机构 SemiAnalysis 创始人迪伦 · 帕特尔（Dylan Patel）今天（1 月 1 日）在 X 平台发布推文，表示外界一直有声音称 Grok 5 源自 Anthropic 的模型，但在他看来事实并非如此。"
+      ]
+    },
+    {
+      "title": "刚调侃完对手“间谍软件”，OpenAI 就被曝偷传本地代码",
+      "url": "https://www.ithome.com/1/050/743.htm",
+      "source": "IT之家",
+      "date": "2027-01-01T13:19+08:00",
+      "excerpt": [
+        "在调侃 Claude Desktop 为“间谍软件”后，OpenAI 公司就被爆出偷传本地代码行为。",
+        "网络安全公司 Mooth 昨日（2026 年 12 月 31 日）发布博文，在测试 macOS 版 ChatGPT Desktop 应用之后，发现存在隐私控制失效的问题。"
+      ]
+    },
+    {
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "source": "arXiv",
+      "date": "2027-01-01T13:00+08:00",
+      "excerpt": [
+        "Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices.",
+        "However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck."
+      ]
+    },
+    {
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "source": "arXiv",
+      "date": "2027-01-01T13:00+08:00",
+      "excerpt": [
+        "Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art.",
+        "12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art."
+      ]
+    },
+    {
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "source": "arXiv",
+      "date": "2027-01-01T13:00+08:00",
+      "excerpt": [
+        "When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it?",
+        "We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value."
+      ]
+    },
+    {
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "source": "arXiv",
+      "date": "2027-01-01T13:00+08:00",
+      "excerpt": [
+        "Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts.",
+        "We used this ambiguity to test how language model agents gather evidence before reaching a conclusion."
+      ]
+    },
+    {
+      "title": "On the reliability of introspective self-reports in language models",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "source": "arXiv",
+      "date": "2027-01-01T13:00+08:00",
+      "excerpt": [
+        "Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt.",
+        "This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations."
+      ]
+    },
+    {
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "source": "arXiv",
+      "date": "2027-01-01T13:00+08:00",
+      "excerpt": [
+        "Institutional documents present data in tables, charts, maps, and dashboards.",
+        "We present an artifact-driven, human-in-the-loop methodology that develops an operational schema through explicit, evidence-preserving semantic transformations connected by intermediate knowledge artifacts."
+      ]
+    },
+    {
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "url": "https://arxiv.org/abs/2612.49312",
+      "source": "arXiv",
+      "date": "2027-01-01T13:00+08:00",
+      "excerpt": [
+        "This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop.",
+        "The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conference (FLOC)."
+      ]
+    },
+    {
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "source": "arXiv",
+      "date": "2027-01-01T13:00+08:00",
+      "excerpt": [
+        "The gate rejected three runs that won on speed and accuracy, and we show that the per-example negative-flip criterion used for regression-free model updates cannot pass stochastic agents.",
+        "It also passed a student that solved only 21% of three request types it never saw in training, so gates for specialized agents must be stratified by request type."
+      ]
+    },
+    {
+      "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+      "url": "https://arxiv.org/abs/2612.49351",
+      "source": "arXiv",
+      "date": "2027-01-01T13:00+08:00",
+      "excerpt": [
+        "Benchmark auditors are usually judged by what they find.",
+        "We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of independence."
+      ]
+    },
+    {
+      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "url": "https://arxiv.org/abs/2612.49353",
+      "source": "arXiv",
+      "date": "2027-01-01T13:00+08:00",
+      "excerpt": [
+        "Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power.",
+        "A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently."
+      ]
+    },
+    {
+      "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+      "url": "https://arxiv.org/abs/2612.49363",
+      "source": "arXiv",
+      "date": "2027-01-01T13:00+08:00",
+      "excerpt": [
+        "Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two communities.",
+        "We introduce AlignKG, an ontology-guided framework for constructing and integrating scholarly and practitioner knowledge graphs (KGs)."
+      ]
+    },
+    {
+      "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+      "url": "https://arxiv.org/abs/2612.49391",
+      "source": "arXiv",
+      "date": "2027-01-01T13:00+08:00",
+      "excerpt": [
+        "Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior.",
+        "We re-implement their method in a new domain, human mouse movement, using the SapiMouse dataset and closed-loop point-and-click play."
+      ]
+    },
+    {
+      "title": "天钡 AI 迷你主机 NEX S 上市预售：192GB 内存 + 2TB 存储，39999 元",
+      "url": "https://www.ithome.com/1/050/732.htm",
+      "source": "IT之家",
+      "date": "2027-01-01T12:15+08:00",
+      "excerpt": [
+        "天钡 (AOOSTAR) 现已启动 AI 迷你主机 NEX S 的预售。",
+        "其基于非 \"PRO\" 的 AMD 锐龙 AI Max+ 495 处理器，配备 192GB LPDDR5X-8533 内存、2TB PCIe Gen4 存储，预售价 39,999 元。"
+      ]
+    },
+    {
+      "title": "马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰",
+      "url": "https://www.ithome.com/1/050/731.htm",
+      "source": "IT之家",
+      "date": "2027-01-01T12:02+08:00",
+      "excerpt": [
+        "全球首富埃隆 · 马斯克（Elon Musk）今天（1 月 1 日）在 X 平台发布推文，Grok 5 模型开发已进入高速路，几乎每天都在快速改进，并称目前已拥有一条“通往第一的清晰路径”。",
+        "IT之家今天报道，SpaceXSI 今天发布 Grok 5 测试版，定位为面向编程、工程和知识工作的新一代前沿模型，目前已经向部分企业团队开放 API 调用。"
+      ]
+    },
+    {
+      "title": "马斯克不再独舞：美国批准第二座太空数据中心，英伟达押注、最多 8.8 万颗 AI 算力卫星",
+      "url": "https://www.ithome.com/1/050/721.htm",
+      "source": "IT之家",
+      "date": "2027-01-01T11:28+08:00",
+      "excerpt": [
+        "美国联邦通信委员会（FCC）昨日（2026 年 12 月 31 日）发布公告，批准英伟达投资的 Starcloud 公司建设太空数据中心，最多运营 8.8 万颗算力卫星。",
+        "IT之家查询公开资料，Starcloud 是 FCC 批准的第二个太空数据中心网络，首个获批企业为 SpaceX，于 2026 年 11 月获批。"
+      ]
+    },
+    {
+      "title": "挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿",
+      "url": "https://www.ithome.com/1/050/719.htm",
+      "source": "IT之家",
+      "date": "2027-01-01T11:09+08:00",
+      "excerpt": [
+        "在 2026 年最后 1 天，OpenAI 更新其 GitHub 数学研究项目，一次性公布 55 篇由内部 AI 模型生成的研究手稿，涵盖广义相对论、流体力学、牛顿引力与数论四大领域。",
+        "这批手稿分为四组：39 篇数论、6 篇广义相对论、5 篇流体力学和 5 篇牛顿多体引力。"
+      ]
+    },
+    {
+      "title": "Anthropic 工程负责人就 Claude 收集用户数据公开致歉，承诺加强隐私保护",
+      "url": "https://www.ithome.com/1/050/716.htm",
+      "source": "IT之家",
+      "date": "2027-01-01T11:03+08:00",
+      "excerpt": [
+        "Anthropic 工程负责人拉胡尔 · 帕蒂尔就旗下 Claude 系列 AI 产品涉及的隐私事件公开道歉，承诺加强隐私保护、开展审计，并加大在隐私保护方面的投入。",
+        "北京时间今天（1 日）上午，Anthropic 通过官方 X 账号发布了这份道歉声明。"
+      ]
+    },
+    {
+      "title": "蔡磊发布致渐冻症病友的 2027 新年公开信：除了胜利别无选择，将全面拥抱人工智能 +",
+      "url": "https://www.ithome.com/1/050/712.htm",
+      "source": "IT之家",
+      "date": "2027-01-01T10:48+08:00",
+      "excerpt": [
+        "今天（1 日）上午，渐冻症患者、京东前副总裁蔡磊发布《2027 年蔡磊致渐冻症病友的新年公开信：除了胜利，我们别无选择》。",
+        "蔡磊自曝已经近两年没有尝过饭菜的味道，快三年几乎没有离开过卧室。"
+      ]
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch",
+      "date": "2027-01-01T03:27+08:00",
+      "excerpt": [
+        "AI may be coming up with ideas of its own now, including a strange new kind of math."
+      ]
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch",
+      "date": "2027-01-01T02:30+08:00",
+      "excerpt": [
+        "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+      ]
+    },
     {
       "title": "花旗 2027 网安七大预测：企业被迫交“AI 税”，小众软件迎商业化爆发",
       "url": "https://www.ithome.com/1/050/241.htm",
@@ -2744,128 +2972,6 @@
       "date": "2026-12-19T00:00+08:00",
       "excerpt": [
         "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
-      ]
-    },
-    {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "source": "OpenAI",
-      "date": "2026-12-18T19:30+08:00",
-      "excerpt": [
-        "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
-      ]
-    },
-    {
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "source": "OpenAI",
-      "date": "2026-12-18T16:00+08:00",
-      "excerpt": [
-        "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
-      ]
-    },
-    {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI",
-      "date": "2026-12-18T16:00+08:00",
-      "excerpt": [
-        "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
-        "It can see what you share while listening and responding to you in real time."
-      ]
-    },
-    {
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "source": "TechCrunch",
-      "date": "2026-12-18T09:32+08:00",
-      "excerpt": [
-        "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
-      ]
-    },
-    {
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "source": "OpenAI",
-      "date": "2026-12-18T08:00+08:00",
-      "excerpt": [
-        "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
-      ]
-    },
-    {
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "source": "OpenAI",
-      "date": "2026-12-18T08:00+08:00",
-      "excerpt": [
-        "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
-      ]
-    },
-    {
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "source": "OpenAI",
-      "date": "2026-12-18T08:00+08:00",
-      "excerpt": [
-        "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
-      ]
-    },
-    {
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "source": "OpenAI",
-      "date": "2026-12-18T08:00+08:00",
-      "excerpt": [
-        "OpenAI models sped up inference on Etched chips.",
-        "In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
-      ]
-    },
-    {
-      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-      "source": "GitHub",
-      "date": "2026-12-18T07:34+08:00",
-      "excerpt": [
-        "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable."
-      ]
-    },
-    {
-      "title": "通义千问编程工具 Qwen Code v0.30.6 发布",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6",
-      "source": "Qwen Code",
-      "date": "2026-12-18T01:30+08:00",
-      "excerpt": [
-        "Clicking or tapping the context-usage ring toggles a pinned popover with View details and View snapshot actions; desktop hover still shows a preview.",
-        "Settings → Context now shows context.autoCompactThreshold as a percentage (85% by default), with Reset and a Compaction settings shortcut in the context-usage popover."
-      ]
-    },
-    {
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "source": "OpenAI",
-      "date": "2026-12-18T01:00+08:00",
-      "excerpt": [
-        "OpenAI reviews how ChatGPT helped voters find reliable information in 2026.",
-        "The report covers efforts to curb AI misuse and protect election systems."
-      ]
-    },
-    {
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "source": "Google AI",
-      "date": "2026-12-18T01:00+08:00",
-      "excerpt": [
-        "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
-      ]
-    },
-    {
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "source": "Google AI",
-      "date": "2026-12-18T01:00+08:00",
-      "excerpt": [
-        "The new Google Finance app is now on iOS.",
-        "Track portfolios with real-time data and get instant AI insights."
       ]
     }
   ]
