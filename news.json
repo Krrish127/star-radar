@@ -1,7 +1,267 @@
 {
-  "checked": "2027-01-01T15:00+08:00",
+  "checked": "2027-01-02T14:30+08:00",
   "failed": [],
   "articles": [
+    {
+      "title": "直面 AI 网络攻防战：FydeOS 将浏览器与系统更新解耦，用户可快速更新部署安全补丁",
+      "url": "https://www.ithome.com/1/050/949.htm",
+      "source": "IT之家",
+      "date": "2027-01-02T14:26+08:00",
+      "excerpt": [
+        "FydeOS 于 2026 年（去年）12 月 28 日在官网发文，宣布在 v23.2 版本中重点调整了浏览器与操作系统之间的架构关系，实现浏览器和 fyDroid Android 子系统独立于操作系统升级。",
+        "用户无需等待新版本操作系统发布，即可单独获取浏览器功能更新，以及 fyDroid 针对 Android 应用兼容性问题推出的修复。"
+      ]
+    },
+    {
+      "title": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
+      "url": "https://www.ithome.com/1/050/945.htm",
+      "source": "IT之家",
+      "date": "2027-01-02T13:49+08:00",
+      "excerpt": [
+        "特斯拉 CEO 埃隆 · 马斯克与图灵奖得主杨立昆，常常会打起“嘴仗”。",
+        "不过，时间来到北京时间 1 月 2 日，两人在 X 平台讨论人形机器人 Optimus 的技术架构时达成共识：没有任何 AI 大模型能实时控制机器人。"
+      ]
+    },
+    {
+      "title": "一键生成专属歌单：代码显示苹果正计划为 iOS 平台 Apple Music 引入 AI 荐歌功能",
+      "url": "https://www.ithome.com/1/050/943.htm",
+      "source": "IT之家",
+      "date": "2027-01-02T13:23+08:00",
+      "excerpt": [
+        "消息源 @itspdfu 在挖掘苹果 iOS 27 固件时，发现苹果正在为 Apple Music 应用引入 AI 功能，希望借助人工智能力量帮助用户推荐歌曲。",
+        "据 itspdfu 透露，苹果计划对「新发现」页面进行改版，将其重新命名为「Actually New」（真正的新内容），并引入 AI 功能，可根据用户的音乐偏好自动生成专辑歌单。"
+      ]
+    },
+    {
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "source": "arXiv",
+      "date": "2027-01-02T13:00+08:00",
+      "excerpt": [
+        "Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices.",
+        "However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck."
+      ]
+    },
+    {
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "source": "arXiv",
+      "date": "2027-01-02T13:00+08:00",
+      "excerpt": [
+        "Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art.",
+        "12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art."
+      ]
+    },
+    {
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "source": "arXiv",
+      "date": "2027-01-02T13:00+08:00",
+      "excerpt": [
+        "When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it?",
+        "We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value."
+      ]
+    },
+    {
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "source": "arXiv",
+      "date": "2027-01-02T13:00+08:00",
+      "excerpt": [
+        "Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts.",
+        "We used this ambiguity to test how language model agents gather evidence before reaching a conclusion."
+      ]
+    },
+    {
+      "title": "On the reliability of introspective self-reports in language models",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "source": "arXiv",
+      "date": "2027-01-02T13:00+08:00",
+      "excerpt": [
+        "Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt.",
+        "This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations."
+      ]
+    },
+    {
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "source": "arXiv",
+      "date": "2027-01-02T13:00+08:00",
+      "excerpt": [
+        "Institutional documents present data in tables, charts, maps, and dashboards.",
+        "We present an artifact-driven, human-in-the-loop methodology that develops an operational schema through explicit, evidence-preserving semantic transformations connected by intermediate knowledge artifacts."
+      ]
+    },
+    {
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "url": "https://arxiv.org/abs/2612.49312",
+      "source": "arXiv",
+      "date": "2027-01-02T13:00+08:00",
+      "excerpt": [
+        "This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop.",
+        "The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conference (FLOC)."
+      ]
+    },
+    {
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "source": "arXiv",
+      "date": "2027-01-02T13:00+08:00",
+      "excerpt": [
+        "The gate rejected three runs that won on speed and accuracy, and we show that the per-example negative-flip criterion used for regression-free model updates cannot pass stochastic agents.",
+        "It also passed a student that solved only 21% of three request types it never saw in training, so gates for specialized agents must be stratified by request type."
+      ]
+    },
+    {
+      "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+      "url": "https://arxiv.org/abs/2612.49351",
+      "source": "arXiv",
+      "date": "2027-01-02T13:00+08:00",
+      "excerpt": [
+        "Benchmark auditors are usually judged by what they find.",
+        "We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of independence."
+      ]
+    },
+    {
+      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "url": "https://arxiv.org/abs/2612.49353",
+      "source": "arXiv",
+      "date": "2027-01-02T13:00+08:00",
+      "excerpt": [
+        "Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power.",
+        "A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently."
+      ]
+    },
+    {
+      "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+      "url": "https://arxiv.org/abs/2612.49363",
+      "source": "arXiv",
+      "date": "2027-01-02T13:00+08:00",
+      "excerpt": [
+        "Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two communities.",
+        "We introduce AlignKG, an ontology-guided framework for constructing and integrating scholarly and practitioner knowledge graphs (KGs)."
+      ]
+    },
+    {
+      "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+      "url": "https://arxiv.org/abs/2612.49391",
+      "source": "arXiv",
+      "date": "2027-01-02T13:00+08:00",
+      "excerpt": [
+        "Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior.",
+        "We re-implement their method in a new domain, human mouse movement, using the SapiMouse dataset and closed-loop point-and-click play."
+      ]
+    },
+    {
+      "title": "砸千亿美元建数据中心还不够，印度首富阿达尼盯上 AI 模型和算力生意",
+      "url": "https://www.ithome.com/1/050/935.htm",
+      "source": "IT之家",
+      "date": "2027-01-02T12:40+08:00",
+      "excerpt": [
+        "据彭博社报道，印度亿万富翁、阿达尼集团董事长高塔姆 · 阿达尼公布了决定集团未来扩张方向的五项“跨世代押注”，其中之一便是将 AI 业务从建设数据中心拓展至对外提供 AI 模型和算力服务。",
+        "▲ 图源阿达尼集团官网"
+      ]
+    },
+    {
+      "title": "通义千问编程工具 Qwen Code v0.36.1 发布",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1",
+      "source": "Qwen Code",
+      "date": "2027-01-02T12:35+08:00",
+      "excerpt": [
+        "Artifacts now queries the selected Managed workspace and clearly discloses local daemon scope and fallback reasons when Managed artifacts are unavailable.",
+        "Managed drafts preserve worktree isolation and first-turn approval, Plan, and attachment choices, and switching away from a custom directory requires confirmation."
+      ]
+    },
+    {
+      "title": "魅族 AI 小方块搭载 5000 万像素手机级主摄三星 JN1，纯平背板镜头无突起",
+      "url": "https://www.ithome.com/1/050/877.htm",
+      "source": "IT之家",
+      "date": "2027-01-02T10:13+08:00",
+      "excerpt": [
+        "魅族 AI 小方块将于 1 月 6 日 14:30 发布，官方今日进行预热，宣布新品搭载 5000 万像素手机级主摄三星 JN1（IT之家注：1/2.76 英寸）。",
+        "此外，这款产品采用纯平背板，镜头无突起，官方宣称“不只拍照，更是 AI 视觉入口”。"
+      ]
+    },
+    {
+      "title": "从氛围编程到人肉代理：英国《卫报》教你读懂 AI 时代 40 个英文“流行语”",
+      "url": "https://www.ithome.com/1/050/871.htm",
+      "source": "IT之家",
+      "date": "2027-01-02T09:50+08:00",
+      "excerpt": [
+        "当地时间 1 月 1 日，英国《卫报》整理了一份术语表，收录了势力日益壮大的 AI 寡头们向公众灌输的“行话”，详细解释了 AI 时代流行的 40 个英语词汇的背后含义。",
+        "智能体（Agent，名词）／具备智能体能力的（Agentic，形容词）"
+      ]
+    },
+    {
+      "title": "AI 越强律师越忙，美国私营律所就业人数创近 40 年新高",
+      "url": "https://www.ithome.com/1/050/866.htm",
+      "source": "IT之家",
+      "date": "2027-01-02T09:15+08:00",
+      "excerpt": [
+        "据《华尔街日报》1 月 1 日报道，人们一度以为，人工智能的出现将让传统律师事务所成为历史。",
+        "过去一年，AI 产品越来越普及，功能也越来越强大，私营律所的就业人数却不降反升，营收大涨，律师的工作时长更是创下历史新高。"
+      ]
+    },
+    {
+      "title": "Relay 发布 AI 智能体遥控器 Relay Q：主打按键式语音交互，按住说话松开直接发邮件",
+      "url": "https://www.ithome.com/1/050/864.htm",
+      "source": "IT之家",
+      "date": "2027-01-02T09:08+08:00",
+      "excerpt": [
+        "制造商 Relay 宣布推出一款名为 Relay Q 的 AI 智能体遥控器，其主打按键式语音交互，能够将用户的口述内容转换为经过整理、润色的文字，还可以通过语音操作电脑应用，早期支持者套装售价为 150 美元（IT之家注：现汇率约合 1,002 元人民币）。",
+        "Relay 将 Relay Q 定位为键盘和鼠标之外的“第三种输入设备”，用户按住设备顶部按键即可开始说话，松开后，配套的 Relay 应用便会将语音转换为可直接使用的文本，便于复制到电子邮件、Slack、文档、聊天工具等场景。"
+      ]
+    },
+    {
+      "title": "马斯克：同行就该互帮互助，我不介意对手用 Grok 5 搞 AI 研发",
+      "url": "https://www.ithome.com/1/050/862.htm",
+      "source": "IT之家",
+      "date": "2027-01-02T08:45+08:00",
+      "excerpt": [
+        "能否拿别家的 AI 改进自家的 AI？",
+        "硅谷最近围绕这一问题争论不休。"
+      ]
+    },
+    {
+      "title": "“全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发",
+      "url": "https://www.ithome.com/1/050/858.htm",
+      "source": "IT之家",
+      "date": "2027-01-02T08:27+08:00",
+      "excerpt": [
+        "据英国《金融时报》1 月 1 日报道，即将出任美国众议院议长的民主党人哈基姆 · 杰弗里斯呼吁暂停 AI 研发。",
+        "种种迹象表明，科技巨头与民主党掌控的新一届美国国会即将迎来一场正面较量，而杰弗里斯的表态是迄今最明确的信号。"
+      ]
+    },
+    {
+      "title": "纽约州 AI 安全新法生效：重大安全事件 72 小时内必须上报州政府",
+      "url": "https://www.ithome.com/1/050/853.htm",
+      "source": "IT之家",
+      "date": "2027-01-02T07:40+08:00",
+      "excerpt": [
+        "据路透社报道，当地时间 1 月 1 日，美国纽约州州长凯茜 · 霍楚尔宣布，在纽约州开展业务的前沿 AI 开发商一旦发生重大安全事件，必须在 72 小时内上报州政府主管部门。",
+        "发布全新模型或对现有模型作出重大改动后推出新版本时，也必须公开透明度报告。"
+      ]
+    },
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch",
+      "date": "2027-01-02T02:00+08:00",
+      "excerpt": [
+        "Quitting social media is easier said than done.",
+        "But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again."
+      ]
+    },
+    {
+      "title": "通义千问编程工具 Qwen Code v0.36.0 发布",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0",
+      "source": "Qwen Code",
+      "date": "2027-01-01T15:03+08:00",
+      "excerpt": [
+        "Web Shell's Reload runtime action now applies workspace settings such as permissions, approval mode, tools, providers, hooks, and skills to existing ACP sessions.",
+        "Managed sessions now support reasoning effort controls, letting users preview and switch reasoning strength or toggle thinking in the composer."
+      ]
+    },
     {
       "title": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
       "url": "https://www.ithome.com/1/050/766.htm",
@@ -30,126 +290,6 @@
       "excerpt": [
         "在调侃 Claude Desktop 为“间谍软件”后，OpenAI 公司就被爆出偷传本地代码行为。",
         "网络安全公司 Mooth 昨日（2026 年 12 月 31 日）发布博文，在测试 macOS 版 ChatGPT Desktop 应用之后，发现存在隐私控制失效的问题。"
-      ]
-    },
-    {
-      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
-      "url": "https://arxiv.org/abs/2612.49216",
-      "source": "arXiv",
-      "date": "2027-01-01T13:00+08:00",
-      "excerpt": [
-        "Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices.",
-        "However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck."
-      ]
-    },
-    {
-      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
-      "url": "https://arxiv.org/abs/2612.49247",
-      "source": "arXiv",
-      "date": "2027-01-01T13:00+08:00",
-      "excerpt": [
-        "Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art.",
-        "12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art."
-      ]
-    },
-    {
-      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-      "url": "https://arxiv.org/abs/2612.49257",
-      "source": "arXiv",
-      "date": "2027-01-01T13:00+08:00",
-      "excerpt": [
-        "When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it?",
-        "We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value."
-      ]
-    },
-    {
-      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
-      "url": "https://arxiv.org/abs/2612.49295",
-      "source": "arXiv",
-      "date": "2027-01-01T13:00+08:00",
-      "excerpt": [
-        "Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts.",
-        "We used this ambiguity to test how language model agents gather evidence before reaching a conclusion."
-      ]
-    },
-    {
-      "title": "On the reliability of introspective self-reports in language models",
-      "url": "https://arxiv.org/abs/2612.49305",
-      "source": "arXiv",
-      "date": "2027-01-01T13:00+08:00",
-      "excerpt": [
-        "Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt.",
-        "This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations."
-      ]
-    },
-    {
-      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
-      "url": "https://arxiv.org/abs/2612.49306",
-      "source": "arXiv",
-      "date": "2027-01-01T13:00+08:00",
-      "excerpt": [
-        "Institutional documents present data in tables, charts, maps, and dashboards.",
-        "We present an artifact-driven, human-in-the-loop methodology that develops an operational schema through explicit, evidence-preserving semantic transformations connected by intermediate knowledge artifacts."
-      ]
-    },
-    {
-      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
-      "url": "https://arxiv.org/abs/2612.49312",
-      "source": "arXiv",
-      "date": "2027-01-01T13:00+08:00",
-      "excerpt": [
-        "This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop.",
-        "The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conference (FLOC)."
-      ]
-    },
-    {
-      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
-      "url": "https://arxiv.org/abs/2612.49335",
-      "source": "arXiv",
-      "date": "2027-01-01T13:00+08:00",
-      "excerpt": [
-        "The gate rejected three runs that won on speed and accuracy, and we show that the per-example negative-flip criterion used for regression-free model updates cannot pass stochastic agents.",
-        "It also passed a student that solved only 21% of three request types it never saw in training, so gates for specialized agents must be stratified by request type."
-      ]
-    },
-    {
-      "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
-      "url": "https://arxiv.org/abs/2612.49351",
-      "source": "arXiv",
-      "date": "2027-01-01T13:00+08:00",
-      "excerpt": [
-        "Benchmark auditors are usually judged by what they find.",
-        "We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of independence."
-      ]
-    },
-    {
-      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
-      "url": "https://arxiv.org/abs/2612.49353",
-      "source": "arXiv",
-      "date": "2027-01-01T13:00+08:00",
-      "excerpt": [
-        "Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power.",
-        "A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently."
-      ]
-    },
-    {
-      "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
-      "url": "https://arxiv.org/abs/2612.49363",
-      "source": "arXiv",
-      "date": "2027-01-01T13:00+08:00",
-      "excerpt": [
-        "Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two communities.",
-        "We introduce AlignKG, an ontology-guided framework for constructing and integrating scholarly and practitioner knowledge graphs (KGs)."
-      ]
-    },
-    {
-      "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
-      "url": "https://arxiv.org/abs/2612.49391",
-      "source": "arXiv",
-      "date": "2027-01-01T13:00+08:00",
-      "excerpt": [
-        "Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior.",
-        "We re-implement their method in a new domain, human mouse movement, using the SapiMouse dataset and closed-loop point-and-click play."
       ]
     },
     {
@@ -2927,51 +3067,6 @@
       "date": "2026-12-20T04:05+08:00",
       "excerpt": [
         "Anthropic said, \"We expect this approach to be unpopular.\""
-      ]
-    },
-    {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "source": "TechCrunch",
-      "date": "2026-12-19T07:43+08:00",
-      "excerpt": [
-        "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
-      ]
-    },
-    {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "source": "TechCrunch",
-      "date": "2026-12-19T06:19+08:00",
-      "excerpt": [
-        "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
-      ]
-    },
-    {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch",
-      "date": "2026-12-19T04:48+08:00",
-      "excerpt": [
-        "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
-      ]
-    },
-    {
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google AI",
-      "date": "2026-12-19T00:00+08:00",
-      "excerpt": [
-        "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
-      ]
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TechCrunch",
-      "date": "2026-12-19T00:00+08:00",
-      "excerpt": [
-        "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
       ]
     }
   ]
